@@ -1,81 +1,72 @@
-# 🛡️ ARGOS CTI Digest — 28 novembre 2026
+# 🛡️ ARGOS CTI Digest — 29 novembre 2026
 
-> Généré le 28/11/2026 à 03:00 UTC  ·  50 items analysés  ·  10 sélectionnés  ·  23 sources actives
+> Généré le 29/11/2026 à 03:00 UTC  ·  22 items analysés  ·  9 sélectionnés  ·  23 sources actives
 
 ---
 
 ## 🔴 Vulnérabilités critiques
 
-### [New NFS2ROOT Linux flaw can let attackers gain root privileges](https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/)
-**Source :** Bleeping Computer  **Publié :** 27/11/2026 03:06 UTC  **CVE :** `CVE-2026-99362`
-`cve` `vulnerability`
-Une vulnérabilité critique dans le serveur NFS du Linux, datant de 12 ans et codée CVE-2026-99362, permet aux attaquants distants d'obtenir des privilèges root.
-
----
+*Aucune vulnérabilité critique détectée dans la fenêtre de 24h.*
 
 ## 🟠 Campagnes & groupes actifs
 
-### [CH de Cadillac](https://frenchbreaches.com/alertes/ch-de-cadillac-mwzhbpgeo1lkqo0x1g)
-**Source :** FrenchBreaches  **Publié :** 27/11/2026 22:10 UTC
+### [🏴‍☠️ Rhysida has just published a new victim : Gibson Hill, P.C. law firm (Houston, Texas)](https://www.ransomware.live/id/R2lic29uIEhpbGwsIFAuQy4gbGF3IGZpcm0gKEhvdXN0b24sIFRleGFzKUByaHlzaWRh)
+**Source :** Ransomware.live News  **Publié :** 28/11/2026 22:42 UTC
+`ransomware`
+La société de droit Gibson Hill, P.C. (Houston, Texas) a été victime d'une cyberattaque avec exposition de fichiers médicaux et financiers.
+
+---
+
+### [Bébé 9](https://frenchbreaches.com/alertes/b-b-9-mx0wximnp2rfv3uf4l)
+**Source :** FrenchBreaches  **Publié :** 28/11/2026 22:14 UTC
 `malware`
-Le centre hospitalier de Cadillac, en France, a subi une cyberattaque qui a entraîné la mise en place d'un dispositif de crise.
+Le site Bébé 9 a été piraté exposant des informations personnelles de clients.
 
 ---
 
-### [Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign](https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html)
-**Source :** The Hacker News  **Publié :** 27/11/2026 22:06 UTC
-`apt`
-Un groupe hacker soutenu au Vietnam cible des organisations militaires et gouvernementales sud-sédaoises pour recueillir des informations sur la défense de la mer du Sud.
-
----
-
-### [Friday Squid Blogging: Giant Squid in Newfoundland](https://www.schneier.com/blog/archives/2026/11/friday-squid-blogging-giant-squid-in-newfoundland.html)
-**Source :** Schneier on Security  **Publié :** 27/11/2026 22:01 UTC
-`malware`
-<p>The two have an <a href="https://theconversation.com/what-lurks-below-newfoundland-waters-a-marine-biologist-explains-the-science-behind-the-show-295615">interesting history</a>.</p>
-<p>As usual, you can also use this squid post to talk about the security stories in the news that I haven&#8217;t
-
----
-
-### [Interservices](https://frenchbreaches.com/alertes/interservices-mwzgv6ijdu9au08bzil)
-**Source :** FrenchBreaches  **Publié :** 27/11/2026 21:57 UTC
-`malware`
-Interservices, une coopérative française, informe ses clients d'une cyberattaque chez un de ses prestataires informatiques exposant des données personnelles.
-
----
-
-### [Transports publics genevois (TPG)](https://frenchbreaches.com/alertes/transports-publics-genevois-tpg-mwzgkl02ntydadgyx2o)
-**Source :** FrenchBreaches  **Publié :** 27/11/2026 21:50 UTC
+### [Pourquoi Docteur](https://frenchbreaches.com/alertes/pourquoi-docteur-mx0tr4df2vdxaxymdru)
+**Source :** FrenchBreaches  **Publié :** 28/11/2026 20:48 UTC
 `breach` `malware`
-Les Transports publics genevois (TPG) confirment une cyberattaque qui a compromis les données personnelles de voyageurs.
+Pourquoi Docteur, un média spécialisé en santé, a subi une attaque informatique compromettant les données d'environ 270 000 personnes.
 
 ---
 
-### [MEETT](https://frenchbreaches.com/alertes/meett-mwz859tb4pp7h5a6wc)
-**Source :** FrenchBreaches  **Publié :** 27/11/2026 17:54 UTC
+### [🏴‍☠️ Puppeteer has just published a new victim : netprevencion.app](https://www.ransomware.live/id/bmV0cHJldmVuY2lvbi5hcHBAUHVwcGV0ZWVy)
+**Source :** Ransomware.live News  **Publié :** 28/11/2026 16:54 UTC
 `malware`
-Le MEETT à Toulouse a signalé la fuite de données personnelles après une cyberattaque touchant l'un de ses prestataires de billetterie.
+N/A
+
+---
+
+### [🏴‍☠️ Rhysida has just published a new victim : Chaparral Software](https://www.ransomware.live/id/Q2hhcGFycmFsIFNvZnR3YXJlQHJoeXNpZGE)
+**Source :** Ransomware.live News  **Publié :** 28/11/2026 16:08 UTC
+`ransomware`
+L'entreprise Chaparral Software, une firme d'audit et de conseil en AI basée à Agoura Hills, a été la cible d'une cyberattaque.
+
+---
+
+### [Génération Robots](https://frenchbreaches.com/alertes/g-n-ration-robots-mx0ik4ufn8jww2f3s8p)
+**Source :** FrenchBreaches  **Publié :** 28/11/2026 15:37 UTC
+`malware`
+Le site Génération Robots est victime d'une fuite de données comprenant 100 000 enregistrements clients.
 
 ---
 
 ## 📖 Top 3 à lire
 
-### 1. [Japan’s education ministry discloses breach of government procurement system](https://therecord.media/japan-education-ministry-cyberattack)
-**Source :** The Record  **Publié :** 27/11/2026 14:15 UTC  **Score :** 35
-`breach`
-Le ministère japonais de l'Éducation a divulgué qu'il y avait eu une brèche dans son système de commande publique, potentiellement exposant des informations commerciales et des adresses électroniques.
+### 1. [CominGaïa](https://frenchbreaches.com/alertes/cominga-a-mx0xpanhnbyuv3qc5c)
+**Source :** FrenchBreaches  **Publié :** 28/11/2026 22:54 UTC  **Score :** 5
+Plus de 2 100 fichiers KYC, contenant des informations personnelles, ont été exposés dans une attaque sur CominGaïa.
 
-### 2. [Drupal warns of new site takeover flaw exploited in attacks](https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/)
-**Source :** Bleeping Computer  **Publié :** 27/11/2026 05:10 UTC  **Score :** 25
-`breach` `cve` `vulnerability`
-Le groupe Drupal avertit que les attaquants exploitent une nouvelle vulnérabilité critique permettant de prendre le contrôle de sites web non patchés.
+### 2. [pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts](https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html)
+**Source :** The Hacker News  **Publié :** 28/11/2026 13:38 UTC  **Score :** 5
+Le gestionnaire de mots de passe pCloud Pass a subi un cyberattaque exposant des adresses email et tentatives de connexion à des comptes.
 
-### 3. [SAP confirms security incident after suspicious GitHub activity](https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/)
-**Source :** Bleeping Computer  **Publié :** 27/11/2026 04:56 UTC  **Score :** 25
-`breach`
-SAP confirme qu'elle a pris des mesures d'urgence après avoir détecté une activité suspecte dans son environnement IT, touchant ses clients.
+### 3. [🏴‍☠️ Black-eris has just published a new victim : Coming Soon ... (test.org)](https://www.ransomware.live/id/Q29taW5nIFNvb24gLi4uICh0ZXN0Lm9yZylAQmxhY2stRXJpcw)
+**Source :** Ransomware.live News  **Publié :** 28/11/2026 20:50 UTC  **Score :** 0
+This is a test post. Check ‘About Us’ to understand how we work and what happens if you ignore us | Industry: test | Ransom: 10.0000000 | Status: DATA PUBLISHED
 
 ---
 
 *ARGOS CTI Digest · Defence Intelligence · [defintelligence.fr](https://defintelligence.fr)*  
-*Archivé dans `/archive/2026-11/digest-2026-11-28.md`*
+*Archivé dans `/archive/2026-11/digest-2026-11-29.md`*
