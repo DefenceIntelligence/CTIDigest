@@ -1,72 +1,80 @@
-# 🛡️ ARGOS CTI Digest — 29 novembre 2026
+# 🛡️ ARGOS CTI Digest — 30 novembre 2026
 
-> Généré le 29/11/2026 à 03:00 UTC  ·  22 items analysés  ·  9 sélectionnés  ·  23 sources actives
+> Généré le 30/11/2026 à 03:00 UTC  ·  34 items analysés  ·  10 sélectionnés  ·  23 sources actives
 
 ---
 
 ## 🔴 Vulnérabilités critiques
 
-*Aucune vulnérabilité critique détectée dans la fenêtre de 24h.*
+### [Wireshark 4.6.10 Released, (Sun, Nov 29th)](https://isc.sans.edu/diary/rss/33540)
+**Source :** SANS ISC  **Publié :** 29/11/2026 09:21 UTC
+`vulnerability`
+Wireshark 4.6.10 a été lancé, résolvant 39 vulnérabilités et 14 bugs.
+
+---
 
 ## 🟠 Campagnes & groupes actifs
 
-### [🏴‍☠️ Rhysida has just published a new victim : Gibson Hill, P.C. law firm (Houston, Texas)](https://www.ransomware.live/id/R2lic29uIEhpbGwsIFAuQy4gbGF3IGZpcm0gKEhvdXN0b24sIFRleGFzKUByaHlzaWRh)
-**Source :** Ransomware.live News  **Publié :** 28/11/2026 22:42 UTC
-`ransomware`
-La société de droit Gibson Hill, P.C. (Houston, Texas) a été victime d'une cyberattaque avec exposition de fichiers médicaux et financiers.
-
----
-
-### [Bébé 9](https://frenchbreaches.com/alertes/b-b-9-mx0wximnp2rfv3uf4l)
-**Source :** FrenchBreaches  **Publié :** 28/11/2026 22:14 UTC
+### [Comité Champagne](https://frenchbreaches.com/alertes/comit-champagne-mx2jg9pfigc1dp5wlgn)
+**Source :** FrenchBreaches  **Publié :** 30/11/2026 01:34 UTC
 `malware`
-Le site Bébé 9 a été piraté exposant des informations personnelles de clients.
+Le Comité Champagne est victime d'un piratage potentiellement exposant des données de ses membres.
 
 ---
 
-### [Pourquoi Docteur](https://frenchbreaches.com/alertes/pourquoi-docteur-mx0tr4df2vdxaxymdru)
-**Source :** FrenchBreaches  **Publié :** 28/11/2026 20:48 UTC
-`breach` `malware`
-Pourquoi Docteur, un média spécialisé en santé, a subi une attaque informatique compromettant les données d'environ 270 000 personnes.
-
----
-
-### [🏴‍☠️ Puppeteer has just published a new victim : netprevencion.app](https://www.ransomware.live/id/bmV0cHJldmVuY2lvbi5hcHBAUHVwcGV0ZWVy)
-**Source :** Ransomware.live News  **Publié :** 28/11/2026 16:54 UTC
+### [MonSiteAssuré (Entoria)](https://frenchbreaches.com/alertes/monsiteassur-entoria-mx2jcr5p46n2djyvzks)
+**Source :** FrenchBreaches  **Publié :** 30/11/2026 01:31 UTC
 `malware`
-N/A
+MonSiteAssuré a été piraté, révélant des informations personnelles et financières de milliers de clients.
 
 ---
 
-### [🏴‍☠️ Rhysida has just published a new victim : Chaparral Software](https://www.ransomware.live/id/Q2hhcGFycmFsIFNvZnR3YXJlQHJoeXNpZGE)
-**Source :** Ransomware.live News  **Publié :** 28/11/2026 16:08 UTC
-`ransomware`
-L'entreprise Chaparral Software, une firme d'audit et de conseil en AI basée à Agoura Hills, a été la cible d'une cyberattaque.
-
----
-
-### [Génération Robots](https://frenchbreaches.com/alertes/g-n-ration-robots-mx0ik4ufn8jww2f3s8p)
-**Source :** FrenchBreaches  **Publié :** 28/11/2026 15:37 UTC
+### [🏴‍☠️ Incransom has just published a new victim : Koba Kensetsu Co., Ltd.](https://www.ransomware.live/id/S29iYSBLZW5zZXRzdSBDby4sIEx0ZC5AaW5jcmFuc29t)
+**Source :** Ransomware.live News  **Publié :** 30/11/2026 00:55 UTC
 `malware`
-Le site Génération Robots est victime d'une fuite de données comprenant 100 000 enregistrements clients.
+Incransom pirate Koba Kensetsu Co., Ltd., une entreprise de construction générale japonaise.
+
+---
+
+### [🏴‍☠️ Incransom has just published a new victim : Arrows Corporation Co., Ltd.](https://www.ransomware.live/id/QXJyb3dzIENvcnBvcmF0aW9uIENvLiwgTHRkLkBpbmNyYW5zb20)
+**Source :** Ransomware.live News  **Publié :** 30/11/2026 00:54 UTC
+`apt` `malware` `ransomware`
+Arrows Corporation, une entreprise japonaise diversifiée, est victime d'un piratage, mais aucune information technique n'est disponible.
+
+---
+
+### [Arobases (Colab)](https://frenchbreaches.com/alertes/arobases-colab-mx2h3aiccbhu89yml8g)
+**Source :** FrenchBreaches  **Publié :** 30/11/2026 00:27 UTC
+`malware` `ransomware`
+Arobases a été piraté, divulguant des e-mails et des documents clients.
+
+---
+
+### [CHU de Bordeaux](https://frenchbreaches.com/alertes/chu-de-bordeaux-rw_WTJoMUxXSnZjbVJsWVhWNExtWnlRRk5qWVhKc1pYUjBaM0p2ZFhB)
+**Source :** FrenchBreaches  **Publié :** 30/11/2026 00:20 UTC
+`malware`
+CHU de Bordeaux fait l'objet d'une cyberattaque, avec des données administratives exposées.
 
 ---
 
 ## 📖 Top 3 à lire
 
-### 1. [CominGaïa](https://frenchbreaches.com/alertes/cominga-a-mx0xpanhnbyuv3qc5c)
-**Source :** FrenchBreaches  **Publié :** 28/11/2026 22:54 UTC  **Score :** 5
-Plus de 2 100 fichiers KYC, contenant des informations personnelles, ont été exposés dans une attaque sur CominGaïa.
+### 1. [Staycation](https://frenchbreaches.com/alertes/staycation-mx1sglr8gy38ispo645)
+**Source :** FrenchBreaches  **Publié :** 29/11/2026 12:59 UTC  **Score :** 25
+`breach`
+Staycation a été victime d'un piratage, révélant les informations de ses clients.
 
-### 2. [pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts](https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html)
-**Source :** The Hacker News  **Publié :** 28/11/2026 13:38 UTC  **Score :** 5
-Le gestionnaire de mots de passe pCloud Pass a subi un cyberattaque exposant des adresses email et tentatives de connexion à des comptes.
+### 2. [New Balance Japan suffers breach exposing 3.7 million customer records](https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/)
+**Source :** Bleeping Computer  **Publié :** 29/11/2026 10:16 UTC  **Score :** 25
+`breach`
+New Balance Japan a subi un braquage exposant des données personnelles de 3,74 millions de clients.
 
-### 3. [🏴‍☠️ Black-eris has just published a new victim : Coming Soon ... (test.org)](https://www.ransomware.live/id/Q29taW5nIFNvb24gLi4uICh0ZXN0Lm9yZylAQmxhY2stRXJpcw)
-**Source :** Ransomware.live News  **Publié :** 28/11/2026 20:50 UTC  **Score :** 0
-This is a test post. Check ‘About Us’ to understand how we work and what happens if you ignore us | Industry: test | Ransom: 10.0000000 | Status: DATA PUBLISHED
+### 3. [Webz.io launches self-service dark web APIs with free monthly credits](https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/)
+**Source :** Bleeping Computer  **Publié :** 29/11/2026 09:20 UTC  **Score :** 25
+`breach`
+Webz.io lance des APIs dark web gratuits pour aider les équipes de sécurité à détecter des comptes volés et des discussions menaçantes.
 
 ---
 
 *ARGOS CTI Digest · Defence Intelligence · [defintelligence.fr](https://defintelligence.fr)*  
-*Archivé dans `/archive/2026-11/digest-2026-11-29.md`*
+*Archivé dans `/archive/2026-11/digest-2026-11-30.md`*
