@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T03:00:54.103568+00:00",
+  "github": {},
+  "sections": {
+    "vulnerabilities": [
+      {
+        "guid": "f0e0a687d9e4956b",
+        "title": "Wireshark 4.6.10 Released, (Sun, Nov 29th)",
+        "url": "https://isc.sans.edu/diary/rss/33540",
+        "source": "SANS ISC",
+        "category": "Vulnérabilités",
+        "cve": [],
+        "tags": [
+          "vulnerability"
+        ],
+        "summary": "Wireshark 4.6.10 a été lancé, résolvant 39 vulnérabilités et 14 bugs.",
+        "published_at": "2026-11-29T09:21:14",
+        "score": 0
+      }
+    ],
+    "campaigns": [
+      {
+        "guid": "8bb5eb56da71bd38",
+        "title": "Comité Champagne",
+        "url": "https://frenchbreaches.com/alertes/comit-champagne-mx2jg9pfigc1dp5wlgn",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "Le Comité Champagne est victime d'un piratage potentiellement exposant des données de ses membres.",
+        "published_at": "2026-11-30T01:34:00",
+        "score": 17
+      },
+      {
+        "guid": "829f76f0f5eb046b",
+        "title": "MonSiteAssuré (Entoria)",
+        "url": "https://frenchbreaches.com/alertes/monsiteassur-entoria-mx2jcr5p46n2djyvzks",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "MonSiteAssuré a été piraté, révélant des informations personnelles et financières de milliers de clients.",
+        "published_at": "2026-11-30T01:31:00",
+        "score": 17
+      },
+      {
+        "guid": "b6be834075731373",
+        "title": "🏴‍☠️ Incransom has just published a new victim : Koba Kensetsu Co., Ltd.",
+        "url": "https://www.ransomware.live/id/S29iYSBLZW5zZXRzdSBDby4sIEx0ZC5AaW5jcmFuc29t",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "Incransom pirate Koba Kensetsu Co., Ltd., une entreprise de construction générale japonaise.",
+        "published_at": "2026-11-30T00:55:51",
+        "score": 12
+      },
+      {
+        "guid": "34023487d708b017",
+        "title": "🏴‍☠️ Incransom has just published a new victim : Arrows Corporation Co., Ltd.",
+        "url": "https://www.ransomware.live/id/QXJyb3dzIENvcnBvcmF0aW9uIENvLiwgTHRkLkBpbmNyYW5zb20",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "apt",
+          "malware",
+          "ransomware"
+        ],
+        "summary": "Arrows Corporation, une entreprise japonaise diversifiée, est victime d'un piratage, mais aucune information technique n'est disponible.",
+        "published_at": "2026-11-30T00:54:54",
+        "score": 12
+      },
+      {
+        "guid": "3b2626852fe9f336",
+        "title": "Arobases (Colab)",
+        "url": "https://frenchbreaches.com/alertes/arobases-colab-mx2h3aiccbhu89yml8g",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "malware",
+          "ransomware"
+        ],
+        "summary": "Arobases a été piraté, divulguant des e-mails et des documents clients.",
+        "published_at": "2026-11-30T00:27:00",
+        "score": 17
+      },
+      {
+        "guid": "5b485a56b15d65f2",
+        "title": "CHU de Bordeaux",
+        "url": "https://frenchbreaches.com/alertes/chu-de-bordeaux-rw_WTJoMUxXSnZjbVJsWVhWNExtWnlRRk5qWVhKc1pYUjBaM0p2ZFhB",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "CHU de Bordeaux fait l'objet d'une cyberattaque, avec des données administratives exposées.",
+        "published_at": "2026-11-30T00:20:00",
+        "score": 17
+      }
+    ],
+    "top_reads": [
+      {
+        "guid": "33d44a47cf3ff376",
+        "title": "Staycation",
+        "url": "https://frenchbreaches.com/alertes/staycation-mx1sglr8gy38ispo645",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach"
+        ],
+        "summary": "Staycation a été victime d'un piratage, révélant les informations de ses clients.",
+        "published_at": "2026-11-29T12:59:00",
+        "score": 25,
+        "rank": 1
+      },
+      {
+        "guid": "f6e9074979e2baf1",
+        "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+        "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+        "source": "Bleeping Computer",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach"
+        ],
+        "summary": "New Balance Japan a subi un braquage exposant des données personnelles de 3,74 millions de clients.",
+        "published_at": "2026-11-29T10:16:42",
+        "score": 25,
+        "rank": 2
+      },
+      {
+        "guid": "9bd16cd56f337b85",
+        "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+        "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+        "source": "Bleeping Computer",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach"
+        ],
+        "summary": "Webz.io lance des APIs dark web gratuits pour aider les équipes de sécurité à détecter des comptes volés et des discussions menaçantes.",
+        "published_at": "2026-11-29T09:20:29",
+        "score": 25,
+        "rank": 3
+      }
+    ]
+  },
+  "meta": {
+    "items_analyzed": 34,
+    "items_selected": 10,
+    "window_hours": 24,
+    "sources_active": 23,
+    "cves_total": 0,
+    "llm_provider": "ollama",
+    "llm_rejected": 0,
+    "argos_version": "2.0.0"
+  }
+}
