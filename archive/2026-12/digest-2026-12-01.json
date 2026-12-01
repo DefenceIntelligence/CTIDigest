@@ -1,0 +1,210 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T03:01:16.759377+00:00",
+  "github": {},
+  "sections": {
+    "vulnerabilities": [
+      {
+        "guid": "0a39dc0286c48a8b",
+        "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+        "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+        "source": "Bleeping Computer",
+        "category": "Général",
+        "cve": [
+          "CVE-2026-125812"
+        ],
+        "tags": [
+          "breach",
+          "cve",
+          "vulnerability"
+        ],
+        "summary": "Des hackers exploitent une faille critique dans WP Rocket, permettant l'exécution de code PHP arbitraire sur les sites WordPress.",
+        "published_at": "2026-11-30T11:20:14",
+        "score": 40
+      },
+      {
+        "guid": "4953d8da5bba5e6e",
+        "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+        "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [
+          "CVE-2026-124286"
+        ],
+        "tags": [
+          "cve",
+          "vulnerability"
+        ],
+        "summary": "Une vulnérabilité grave dans Erlang/OTP SSH pourrait permettre à un attaquant d'intercepter la communication chiffrée en se faisant passer pour un serveur légitime.",
+        "published_at": "2026-11-30T11:16:07",
+        "score": 20
+      },
+      {
+        "guid": "8e944bee628e385a",
+        "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
+        "source": "CISA Advisories",
+        "category": "Vulnérabilités",
+        "cve": [],
+        "tags": [
+          "apt",
+          "breach",
+          "cve",
+          "malware",
+          "patch",
+          "ransomware",
+          "vulnerability"
+        ],
+        "summary": "CISA observe l'utilisation de frameworks agentiels offensifs (AOFs) par des acteurs cybercriminels, augmentant la vitesse et l'échelle des intrusions.",
+        "published_at": "2026-11-30T12:00:00",
+        "score": 32
+      }
+    ],
+    "campaigns": [
+      {
+        "guid": "fa7e0b628272f900",
+        "title": "Kubii",
+        "url": "https://frenchbreaches.com/alertes/kubii-mx3yeomui20good3di",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "Kubii, une enseigne en ligne de matériel informatique, a été victime d'une cyberattaque compromettant les données personnelles et financières de ses clients.",
+        "published_at": "2026-12-01T01:17:00",
+        "score": 17
+      },
+      {
+        "guid": "2cc931ae4d61047e",
+        "title": "Direct Optic (via OpsysWeb)",
+        "url": "https://frenchbreaches.com/alertes/direct-optic-via-opsysweb-mx3xvwik003qar6n361iw",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "Direct Optic, une opticienne en ligne, a signalé une fuite de données après le piratage de la plateforme OpsysWeb d'EssilorLuxottica.",
+        "published_at": "2026-12-01T01:10:00",
+        "score": 17
+      },
+      {
+        "guid": "d5a853161fc5e07f",
+        "title": "Entoria (MonSiteAssuré)",
+        "url": "https://frenchbreaches.com/alertes/entoria-monsiteassur-mx2jcr5p46n2djyvzks",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "cve",
+          "malware"
+        ],
+        "summary": "Entoria, courtier en assurances, a confirmé une fuite de données de santé et d'identifiants SSN après une cyberattaque.",
+        "published_at": "2026-12-01T00:20:00",
+        "score": 17
+      },
+      {
+        "guid": "cc60d2b5e272b38b",
+        "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+        "url": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "La technique Weight2Shell peut provoquer des comportements différents chez deux machines exécutant le même modèle AI et chargées de mêmes poids.",
+        "published_at": "2026-11-30T23:23:41",
+        "score": 17
+      },
+      {
+        "guid": "5e0c166de91a313e",
+        "title": "🏴‍☠️ Silentransomgroup has just published a new victim : Burns White",
+        "url": "https://www.ransomware.live/id/QnVybnMgV2hpdGVAU2lsZW50UmFuc29tR3JvdXA",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "[AI generated] Burns White LLC is a full-service law firm based in the United States, headquartered in Pittsburgh, Pennsylvania. It provides legal services across practice areas including litigation, insurance defense, corporate law, healthcare law, labor and employment, and professional liability. The firm operates multiple offices throughout the northeastern and mid-Atlantic United States, serving corporate clients, insurers, and institutions. Industry: legal services.",
+        "published_at": "2026-11-30T22:27:50",
+        "score": 12
+      },
+      {
+        "guid": "d5a12c9650c26864",
+        "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+        "url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "cve",
+          "malware"
+        ],
+        "summary": "Le botnet GreedyRat a piraté des boîtes TV Android bon marché pour vendre l'accès à leur bande passante via des applications de partage légitimes.",
+        "published_at": "2026-11-30T22:08:52",
+        "score": 17
+      }
+    ],
+    "top_reads": [
+      {
+        "guid": "c845bce2883ee26c",
+        "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+        "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach"
+        ],
+        "summary": "easyDNS a été victime d'une attaque exposant les clés AWS et les hashes de mot de passe du service easyMail, avec un usage inapproprié signalé.",
+        "published_at": "2026-11-30T21:32:56",
+        "score": 25,
+        "rank": 1
+      },
+      {
+        "guid": "e5187089fafdd16f",
+        "title": "German drugstore dm discloses Bazaarvoice customer data breach",
+        "url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
+        "source": "Bleeping Computer",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach"
+        ],
+        "summary": "La chaîne allemande de pharmacies dm a informé ses clients d'une fuite de données chez Bazaarvoice, un service tiers utilisant ses informations personnelles.",
+        "published_at": "2026-11-30T15:18:59",
+        "score": 25,
+        "rank": 2
+      },
+      {
+        "guid": "fe674dbc49005fc2",
+        "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
+        "url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
+        "source": "Bleeping Computer",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach"
+        ],
+        "summary": "Un campagnon automatisé React2Keys, alimenté par l'intelligence artificielle, a volé plus de 50 000 identifiants d'ici 19 000 hôtes dans 400 organisations.",
+        "published_at": "2026-11-30T07:39:54",
+        "score": 25,
+        "rank": 3
+      }
+    ]
+  },
+  "meta": {
+    "items_analyzed": 103,
+    "items_selected": 12,
+    "window_hours": 24,
+    "sources_active": 23,
+    "cves_total": 2,
+    "llm_provider": "ollama",
+    "llm_rejected": 1,
+    "argos_version": "2.0.0"
+  }
+}
