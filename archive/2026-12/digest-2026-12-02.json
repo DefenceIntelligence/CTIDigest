@@ -1,0 +1,256 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T03:01:22.285661+00:00",
+  "github": {},
+  "sections": {
+    "vulnerabilities": [
+      {
+        "guid": "baa83b3248cce197",
+        "title": "OFFIS DCMTK (DICOM Toolkit)",
+        "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
+        "source": "CISA Advisories",
+        "category": "Vulnérabilités",
+        "cve": [
+          "CVE-2026-126500",
+          "CVE-2026-125130"
+        ],
+        "tags": [
+          "cve",
+          "vulnerability"
+        ],
+        "summary": "Les versions >=3.5.4 <3.7.0 de OFFIS DCMTK sont affectées par des vulnérabilités potentiellement dangereuses pour l'intégrité et la disponibilité du produit.",
+        "published_at": "2026-12-01T12:00:00",
+        "score": 15
+      },
+      {
+        "guid": "885532e5f92352fb",
+        "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+        "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [
+          "CVE-2026-97631"
+        ],
+        "tags": [
+          "cve",
+          "malware",
+          "vulnerability"
+        ],
+        "summary": "Des failles critiques dans EDK II, utilisée par des IA de Google et Anthropic, permettent d'exécuter du code avant que l'OS ne s'installe.",
+        "published_at": "2026-12-01T22:01:45",
+        "score": 32
+      },
+      {
+        "guid": "0c0edc02b0dfcbef",
+        "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+        "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [
+          "CVE-2026-125812"
+        ],
+        "tags": [
+          "apt",
+          "cve",
+          "malware",
+          "vulnerability"
+        ],
+        "summary": "Un vulnérabilité grave (CVE-2026-125812) dans WP Rocket permet une exécution de code non authentifié à distance. Elle affecte toutes les versions antérieures à 3.24.2.",
+        "published_at": "2026-12-01T11:50:22",
+        "score": 32
+      },
+      {
+        "guid": "9134d4fb054c9a9a",
+        "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [
+          "CVE-2026-61500"
+        ],
+        "tags": [
+          "cve",
+          "malware",
+          "vulnerability"
+        ],
+        "summary": "CISA a ajouté deux vulnérabilités de Rejetto HFS et TYPO3 à son catalogue KEV en raison de leur exploitation active. CVE-2026-61500 présente un score CVSS v4 de 9.3.",
+        "published_at": "2026-12-01T10:40:24",
+        "score": 32
+      },
+      {
+        "guid": "0f8327b57490a17c",
+        "title": "Cyber Brief 26-12 - November 2026",
+        "url": "https://cert.europa.eu/publications/threat-intelligence/cb26-12/",
+        "source": "CERT-EU",
+        "category": "Officiel",
+        "cve": [],
+        "tags": [
+          "cve"
+        ],
+        "summary": "Les Cyber Briefs sont des rapports mensuels présentant les développements clés en matière de cybersécurité basés sur des sources ouvertes, destinés à informer la direction politique et le management.",
+        "published_at": "2026-12-01T15:10:00",
+        "score": 20
+      },
+      {
+        "guid": "53fa3cc0d0913bc1",
+        "title": "When a \"significant\" cryptographic weakness is not a critical cyber security issue, (Tue, Dec 1st)",
+        "url": "https://isc.sans.edu/diary/rss/33562",
+        "source": "SANS ISC",
+        "category": "Vulnérabilités",
+        "cve": [],
+        "tags": [
+          "cve",
+          "vulnerability"
+        ],
+        "summary": "L'existence d'une faiblesse cryptographique n'est pas nécessairement un problème de cybersécurité critique, selon des recherches assistées par l'IA.",
+        "published_at": "2026-12-01T08:46:04",
+        "score": 0
+      }
+    ],
+    "campaigns": [
+      {
+        "guid": "f2520257ec7980f5",
+        "title": "🏴‍☠️ Falcon has just published a new victim : Waters Corporation",
+        "url": "https://www.ransomware.live/id/V2F0ZXJzIENvcnBvcmF0aW9uQEZhbGNvbg",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "L'entreprise Waters Corporation est victime d'une nouvelle campagne de phishing. Des actions rapides sont recommandées pour éviter la publication de données sensibles.",
+        "published_at": "2026-12-02T00:51:44",
+        "score": 12
+      },
+      {
+        "guid": "8aab2544fee84c3f",
+        "title": "Famille de Dingue (via Arobases)",
+        "url": "https://frenchbreaches.com/alertes/famille-de-dingue-via-arobases-mx3xsyrk22z1a12iil8",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "La boutique en ligne Famille de Dingue a subi une fuite de 248 000 numéros de téléphone et 227 000 adresses e-mail potentiellement compromis.",
+        "published_at": "2026-12-02T00:41:00",
+        "score": 17
+      },
+      {
+        "guid": "36f8d0adb2d049de",
+        "title": "Naoli Bijoux",
+        "url": "https://frenchbreaches.com/alertes/naoli-bijoux-mx5cftvpho3iafqp6af",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach",
+          "malware"
+        ],
+        "summary": "Un cyberattaque a compromis les données personnelles et factures de clients chez Naoli Bijoux, avec la divulgation d'environ 76 000 adresses e-mail.",
+        "published_at": "2026-12-02T00:41:00",
+        "score": 37
+      },
+      {
+        "guid": "f3912951d7f96ca7",
+        "title": "Pharmacie Rolland (via Arobases)",
+        "url": "https://frenchbreaches.com/alertes/pharmacie-rolland-via-arobases-mx5cajpyb60zyv96jss",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "La Pharmacie Rolland a été victime d'une cyberattaque, avec la divulgation de données personnelles et factures de clients.",
+        "published_at": "2026-12-02T00:38:00",
+        "score": 17
+      },
+      {
+        "guid": "33122b5d0cbe8b00",
+        "title": "Holly Party (via Arobases)",
+        "url": "https://frenchbreaches.com/alertes/holly-party-via-arobases-mx5c7v72463uk0npd4",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "Holly Party, une enseigne française de fêtes et décoration, a été victime d'une cyberattaque potentiellement compromettant les données de 33 000 clients.",
+        "published_at": "2026-12-02T00:35:00",
+        "score": 17
+      },
+      {
+        "guid": "e6688599c8b75241",
+        "title": "Biotyfull Box",
+        "url": "https://frenchbreaches.com/alertes/biotyfull-box-mx5c4kow2blh1rjwbeq",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "Biotyfull Box, spécialisée dans les box beauté naturelles, a subi un piratage informatique exposant potentiellement 117 000 données client.",
+        "published_at": "2026-12-02T00:33:00",
+        "score": 17
+      }
+    ],
+    "top_reads": [
+      {
+        "guid": "23373f5fc346a9d7",
+        "title": "Vendée Habitat (via Flatchr)",
+        "url": "https://frenchbreaches.com/alertes/vend-e-habitat-via-flatchr-mx510r4n10xrb7km019j",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach"
+        ],
+        "summary": "Vendée Habitat, bailleur social vendéen, informe les candidats d'un incident de sécurité chez son prestataire Flatchr.",
+        "published_at": "2026-12-01T19:21:00",
+        "score": 25,
+        "rank": 1
+      },
+      {
+        "guid": "ec420ae0d9ae661e",
+        "title": "MaxOutil",
+        "url": "https://frenchbreaches.com/alertes/maxoutil-mx4o7k0jlq7vtg18nb",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach"
+        ],
+        "summary": "MaxOutil, site de vente en ligne d'outillage, alerte ses clients après une tentative de cyberattaque compromettant potentiellement leurs données personnelles.",
+        "published_at": "2026-12-01T13:24:00",
+        "score": 25,
+        "rank": 2
+      },
+      {
+        "guid": "6e6b2f5346b11875",
+        "title": "Canada says AI-driven attack breached its export permit system",
+        "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+        "source": "Bleeping Computer",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach"
+        ],
+        "summary": "Le système canadien NEXCOL a été compromise par des hackers utilisant des outils AI, obligeant le gouvernement à l'arrêter.",
+        "published_at": "2026-12-01T13:07:57",
+        "score": 25,
+        "rank": 3
+      }
+    ]
+  },
+  "meta": {
+    "items_analyzed": 130,
+    "items_selected": 15,
+    "window_hours": 24,
+    "sources_active": 23,
+    "cves_total": 5,
+    "llm_provider": "ollama",
+    "llm_rejected": 0,
+    "argos_version": "2.0.0"
+  }
+}
