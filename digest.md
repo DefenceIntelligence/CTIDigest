@@ -1,94 +1,115 @@
-# 🛡️ ARGOS CTI Digest — 1 décembre 2026
+# 🛡️ ARGOS CTI Digest — 2 décembre 2026
 
-> Généré le 01/12/2026 à 03:01 UTC  ·  103 items analysés  ·  12 sélectionnés  ·  23 sources actives
+> Généré le 02/12/2026 à 03:01 UTC  ·  130 items analysés  ·  15 sélectionnés  ·  23 sources actives
 
 ---
 
 ## 🔴 Vulnérabilités critiques
 
-### [Hackers exploit critical WordPress WP Rocket flaw to breach sites](https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/)
-**Source :** Bleeping Computer  **Publié :** 30/11/2026 11:20 UTC  **CVE :** `CVE-2026-125812`
-`breach` `cve` `vulnerability`
-Des hackers exploitent une faille critique dans WP Rocket, permettant l'exécution de code PHP arbitraire sur les sites WordPress.
-
----
-
-### [Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic](https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html)
-**Source :** The Hacker News  **Publié :** 30/11/2026 11:16 UTC  **CVE :** `CVE-2026-124286`
+### [OFFIS DCMTK (DICOM Toolkit)](https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02)
+**Source :** CISA Advisories  **Publié :** 01/12/2026 12:00 UTC  **CVE :** `CVE-2026-126500`, `CVE-2026-125130`
 `cve` `vulnerability`
-Une vulnérabilité grave dans Erlang/OTP SSH pourrait permettre à un attaquant d'intercepter la communication chiffrée en se faisant passer pour un serveur légitime.
+Les versions >=3.5.4 <3.7.0 de OFFIS DCMTK sont affectées par des vulnérabilités potentiellement dangereuses pour l'intégrité et la disponibilité du produit.
 
 ---
 
-### [Defending Against Malicious Use of Agentic Offensive Frameworks](https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks)
-**Source :** CISA Advisories  **Publié :** 30/11/2026 12:00 UTC
-`apt` `breach` `cve` `malware` `patch`
-CISA observe l'utilisation de frameworks agentiels offensifs (AOFs) par des acteurs cybercriminels, augmentant la vitesse et l'échelle des intrusions.
+### [Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot](https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html)
+**Source :** The Hacker News  **Publié :** 01/12/2026 22:01 UTC  **CVE :** `CVE-2026-97631`
+`cve` `malware` `vulnerability`
+Des failles critiques dans EDK II, utilisée par des IA de Google et Anthropic, permettent d'exécuter du code avant que l'OS ne s'installe.
+
+---
+
+### [Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution](https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html)
+**Source :** The Hacker News  **Publié :** 01/12/2026 11:50 UTC  **CVE :** `CVE-2026-125812`
+`apt` `cve` `malware` `vulnerability`
+Un vulnérabilité grave (CVE-2026-125812) dans WP Rocket permet une exécution de code non authentifié à distance. Elle affecte toutes les versions antérieures à 3.24.2.
+
+---
+
+### [Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws](https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html)
+**Source :** The Hacker News  **Publié :** 01/12/2026 10:40 UTC  **CVE :** `CVE-2026-61500`
+`cve` `malware` `vulnerability`
+CISA a ajouté deux vulnérabilités de Rejetto HFS et TYPO3 à son catalogue KEV en raison de leur exploitation active. CVE-2026-61500 présente un score CVSS v4 de 9.3.
+
+---
+
+### [Cyber Brief 26-12 - November 2026](https://cert.europa.eu/publications/threat-intelligence/cb26-12/)
+**Source :** CERT-EU  **Publié :** 01/12/2026 15:10 UTC
+`cve`
+Les Cyber Briefs sont des rapports mensuels présentant les développements clés en matière de cybersécurité basés sur des sources ouvertes, destinés à informer la direction politique et le management.
+
+---
+
+### [When a "significant" cryptographic weakness is not a critical cyber security issue, (Tue, Dec 1st)](https://isc.sans.edu/diary/rss/33562)
+**Source :** SANS ISC  **Publié :** 01/12/2026 08:46 UTC
+`cve` `vulnerability`
+L'existence d'une faiblesse cryptographique n'est pas nécessairement un problème de cybersécurité critique, selon des recherches assistées par l'IA.
 
 ---
 
 ## 🟠 Campagnes & groupes actifs
 
-### [Kubii](https://frenchbreaches.com/alertes/kubii-mx3yeomui20good3di)
-**Source :** FrenchBreaches  **Publié :** 01/12/2026 01:17 UTC
+### [🏴‍☠️ Falcon has just published a new victim : Waters Corporation](https://www.ransomware.live/id/V2F0ZXJzIENvcnBvcmF0aW9uQEZhbGNvbg)
+**Source :** Ransomware.live News  **Publié :** 02/12/2026 00:51 UTC
 `malware`
-Kubii, une enseigne en ligne de matériel informatique, a été victime d'une cyberattaque compromettant les données personnelles et financières de ses clients.
+L'entreprise Waters Corporation est victime d'une nouvelle campagne de phishing. Des actions rapides sont recommandées pour éviter la publication de données sensibles.
 
 ---
 
-### [Direct Optic (via OpsysWeb)](https://frenchbreaches.com/alertes/direct-optic-via-opsysweb-mx3xvwik003qar6n361iw)
-**Source :** FrenchBreaches  **Publié :** 01/12/2026 01:10 UTC
+### [Famille de Dingue (via Arobases)](https://frenchbreaches.com/alertes/famille-de-dingue-via-arobases-mx3xsyrk22z1a12iil8)
+**Source :** FrenchBreaches  **Publié :** 02/12/2026 00:41 UTC
 `malware`
-Direct Optic, une opticienne en ligne, a signalé une fuite de données après le piratage de la plateforme OpsysWeb d'EssilorLuxottica.
+La boutique en ligne Famille de Dingue a subi une fuite de 248 000 numéros de téléphone et 227 000 adresses e-mail potentiellement compromis.
 
 ---
 
-### [Entoria (MonSiteAssuré)](https://frenchbreaches.com/alertes/entoria-monsiteassur-mx2jcr5p46n2djyvzks)
-**Source :** FrenchBreaches  **Publié :** 01/12/2026 00:20 UTC
-`cve` `malware`
-Entoria, courtier en assurances, a confirmé une fuite de données de santé et d'identifiants SSN après une cyberattaque.
+### [Naoli Bijoux](https://frenchbreaches.com/alertes/naoli-bijoux-mx5cftvpho3iafqp6af)
+**Source :** FrenchBreaches  **Publié :** 02/12/2026 00:41 UTC
+`breach` `malware`
+Un cyberattaque a compromis les données personnelles et factures de clients chez Naoli Bijoux, avec la divulgation d'environ 76 000 adresses e-mail.
 
 ---
 
-### [New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware](https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html)
-**Source :** The Hacker News  **Publié :** 30/11/2026 23:23 UTC
+### [Pharmacie Rolland (via Arobases)](https://frenchbreaches.com/alertes/pharmacie-rolland-via-arobases-mx5cajpyb60zyv96jss)
+**Source :** FrenchBreaches  **Publié :** 02/12/2026 00:38 UTC
 `malware`
-La technique Weight2Shell peut provoquer des comportements différents chez deux machines exécutant le même modèle AI et chargées de mêmes poids.
+La Pharmacie Rolland a été victime d'une cyberattaque, avec la divulgation de données personnelles et factures de clients.
 
 ---
 
-### [🏴‍☠️ Silentransomgroup has just published a new victim : Burns White](https://www.ransomware.live/id/QnVybnMgV2hpdGVAU2lsZW50UmFuc29tR3JvdXA)
-**Source :** Ransomware.live News  **Publié :** 30/11/2026 22:27 UTC
+### [Holly Party (via Arobases)](https://frenchbreaches.com/alertes/holly-party-via-arobases-mx5c7v72463uk0npd4)
+**Source :** FrenchBreaches  **Publié :** 02/12/2026 00:35 UTC
 `malware`
-[AI generated] Burns White LLC is a full-service law firm based in the United States, headquartered in Pittsburgh, Pennsylvania. It provides legal services across practice areas including litigation, insurance defense, corporate law, healthcare law, labor and employment, and professional liability.
+Holly Party, une enseigne française de fêtes et décoration, a été victime d'une cyberattaque potentiellement compromettant les données de 33 000 clients.
 
 ---
 
-### [GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps](https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html)
-**Source :** The Hacker News  **Publié :** 30/11/2026 22:08 UTC
-`cve` `malware`
-Le botnet GreedyRat a piraté des boîtes TV Android bon marché pour vendre l'accès à leur bande passante via des applications de partage légitimes.
+### [Biotyfull Box](https://frenchbreaches.com/alertes/biotyfull-box-mx5c4kow2blh1rjwbeq)
+**Source :** FrenchBreaches  **Publié :** 02/12/2026 00:33 UTC
+`malware`
+Biotyfull Box, spécialisée dans les box beauté naturelles, a subi un piratage informatique exposant potentiellement 117 000 données client.
 
 ---
 
 ## 📖 Top 3 à lire
 
-### 1. [easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported](https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html)
-**Source :** The Hacker News  **Publié :** 30/11/2026 21:32 UTC  **Score :** 25
+### 1. [Vendée Habitat (via Flatchr)](https://frenchbreaches.com/alertes/vend-e-habitat-via-flatchr-mx510r4n10xrb7km019j)
+**Source :** FrenchBreaches  **Publié :** 01/12/2026 19:21 UTC  **Score :** 25
 `breach`
-easyDNS a été victime d'une attaque exposant les clés AWS et les hashes de mot de passe du service easyMail, avec un usage inapproprié signalé.
+Vendée Habitat, bailleur social vendéen, informe les candidats d'un incident de sécurité chez son prestataire Flatchr.
 
-### 2. [German drugstore dm discloses Bazaarvoice customer data breach](https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/)
-**Source :** Bleeping Computer  **Publié :** 30/11/2026 15:18 UTC  **Score :** 25
+### 2. [MaxOutil](https://frenchbreaches.com/alertes/maxoutil-mx4o7k0jlq7vtg18nb)
+**Source :** FrenchBreaches  **Publié :** 01/12/2026 13:24 UTC  **Score :** 25
 `breach`
-La chaîne allemande de pharmacies dm a informé ses clients d'une fuite de données chez Bazaarvoice, un service tiers utilisant ses informations personnelles.
+MaxOutil, site de vente en ligne d'outillage, alerte ses clients après une tentative de cyberattaque compromettant potentiellement leurs données personnelles.
 
-### 3. [AI-powered React2Keys campaign steals secrets from 400 organizations](https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/)
-**Source :** Bleeping Computer  **Publié :** 30/11/2026 07:39 UTC  **Score :** 25
+### 3. [Canada says AI-driven attack breached its export permit system](https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/)
+**Source :** Bleeping Computer  **Publié :** 01/12/2026 13:07 UTC  **Score :** 25
 `breach`
-Un campagnon automatisé React2Keys, alimenté par l'intelligence artificielle, a volé plus de 50 000 identifiants d'ici 19 000 hôtes dans 400 organisations.
+Le système canadien NEXCOL a été compromise par des hackers utilisant des outils AI, obligeant le gouvernement à l'arrêter.
 
 ---
 
 *ARGOS CTI Digest · Defence Intelligence · [defintelligence.fr](https://defintelligence.fr)*  
-*Archivé dans `/archive/2026-12/digest-2026-12-01.md`*
+*Archivé dans `/archive/2026-12/digest-2026-12-02.md`*
