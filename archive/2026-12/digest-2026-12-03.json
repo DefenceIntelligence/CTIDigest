@@ -1,0 +1,208 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T03:01:12.570938+00:00",
+  "github": {},
+  "sections": {
+    "vulnerabilities": [
+      {
+        "guid": "d98651781d61140b",
+        "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
+        "url": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [
+          "CVE-2026-137285"
+        ],
+        "tags": [
+          "cve",
+          "malware",
+          "patch",
+          "vulnerability"
+        ],
+        "summary": "HPE a corrigé deux vulnérabilités critiques dans Networking Central On-Premises (COP) qui pourraient permettre à un attaquant de prendre le contrôle total des appareils et d'accéder à des informations sensibles.",
+        "published_at": "2026-12-02T20:27:04",
+        "score": 32
+      },
+      {
+        "guid": "4d8b7f0aaead1d59",
+        "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+        "url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [
+          "CVE-2026-124827"
+        ],
+        "tags": [
+          "cve",
+          "vulnerability"
+        ],
+        "summary": "Django a publié des mises à jour pour corriger sept vulnérabilités, dont Django4Shell qui permettrait l'exécution de code distant si exploité.",
+        "published_at": "2026-12-02T19:00:23",
+        "score": 20
+      },
+      {
+        "guid": "1cc457e68c0033e5",
+        "title": "Defense Critical Infrastructure Community Coordination Guide",
+        "url": "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide",
+        "source": "CISA Advisories",
+        "category": "Vulnérabilités",
+        "cve": [],
+        "tags": [
+          "breach",
+          "cve",
+          "malware"
+        ],
+        "summary": "Le guide de coordination a été développé par l'US Army et CISA pour améliorer la collaboration entre les installations militaires, les propriétaires d'infrastructure critique et le gouvernement local.",
+        "published_at": "2026-12-02T12:00:00",
+        "score": 32
+      }
+    ],
+    "campaigns": [
+      {
+        "guid": "591e9abc1b33d695",
+        "title": "🏴‍☠️ Inception has just published a new victim : Delta Air Lines, Inc.",
+        "url": "https://www.ransomware.live/id/RGVsdGEgQWlyIExpbmVzLCBJbmMuQEluY2VwdGlvbg",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "apt",
+          "malware"
+        ],
+        "summary": "Delta Air Lines a été victime d'une attaque ransomware, exposant des données personnelles de 433 000 clients et des informations financières de 109 793 comptes.",
+        "published_at": "2026-12-02T23:53:07",
+        "score": 12
+      },
+      {
+        "guid": "4445018ec9909e26",
+        "title": "🏴‍☠️ Inception has just published a new victim : Hilton Hotels & Resorts",
+        "url": "https://www.ransomware.live/id/SGlsdG9uIEhvdGVscyAmIFJlc29ydHNASW5jZXB0aW9u",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "cve",
+          "malware"
+        ],
+        "summary": "Hilton Hotels & Resorts a été victime d'une attaque, exposant des données personnelles d'employés et de documents internes importants.",
+        "published_at": "2026-12-02T23:52:48",
+        "score": 12
+      },
+      {
+        "guid": "56302cf782e01854",
+        "title": "🏴‍☠️ Inception has just published a new victim : Texas Roadhouse",
+        "url": "https://www.ransomware.live/id/VGV4YXMgUm9hZGhvdXNlQEluY2VwdGlvbg",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "Texas Roadhouse a subi une fuite massive de données comprenant 57 millions de commandes et des informations personnelles de clients.",
+        "published_at": "2026-12-02T23:52:08",
+        "score": 12
+      },
+      {
+        "guid": "82cb62f796174144",
+        "title": "EasyPara (via Shipup)",
+        "url": "https://frenchbreaches.com/alertes/easypara-via-shipup-mx6jjjtyzlla3zmzys",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach",
+          "cve",
+          "malware"
+        ],
+        "summary": "EasyPara, une entreprise de parapharmacie en ligne, a été victime d'une cyberattaque, compromettant les données des clients.",
+        "published_at": "2026-12-02T20:48:00",
+        "score": 37
+      },
+      {
+        "guid": "9eb9f7f62d8e622c",
+        "title": "LifeStance - 1,683,676 breached accounts",
+        "url": "https://haveibeenpwned.com/Breach/LifeStance",
+        "source": "Have I Been Pwned",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach",
+          "ransomware"
+        ],
+        "summary": "LifeStance Health a eu 1,7 million de comptes exposés dans une fuite de données attribuée au groupe de ransomware Redwire.",
+        "published_at": "2026-12-02T20:04:17",
+        "score": 25
+      },
+      {
+        "guid": "125e618a6eb3c735",
+        "title": "MaCompta",
+        "url": "https://frenchbreaches.com/alertes/macompta-mx6frsu50b15w19fzirw",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "MaCompta.fr, un éditeur français de logiciels de comptabilité, a été victime d'une cyberattaque, exposant 56 000 IBAN et des millions de factures.",
+        "published_at": "2026-12-02T19:00:00",
+        "score": 17
+      }
+    ],
+    "top_reads": [
+      {
+        "guid": "2645c60674d3d63e",
+        "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
+        "url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
+        "source": "Bleeping Computer",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach"
+        ],
+        "summary": "Osaic Wealth, une entreprise de conseil financier, a informé ses clients d'une fuite de données exposant des informations personnelles de 3,3 millions de personnes.",
+        "published_at": "2026-12-02T17:32:39",
+        "score": 25,
+        "rank": 1
+      },
+      {
+        "guid": "66ea402c8fab4588",
+        "title": "BreachForums (2026) - 711,462 breached accounts",
+        "url": "https://haveibeenpwned.com/Breach/BreachForums2026",
+        "source": "Have I Been Pwned",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach"
+        ],
+        "summary": "En décembre 2026, le forum de piratage BreachForums a été compromise par un autre forum et ses données ont été rendues publiques, incluant les adresses e-mail d'environ 711 000 utilisateurs.",
+        "published_at": "2026-12-02T06:50:23",
+        "score": 25,
+        "rank": 2
+      },
+      {
+        "guid": "8cf2e69874c95e2a",
+        "title": "Flock announces major staff reduction amid ongoing backlash",
+        "url": "https://therecord.media/flock-safety-cameras-layoffs",
+        "source": "The Record",
+        "category": "Éditorial",
+        "cve": [],
+        "tags": [],
+        "summary": "Flock Safety réduit son effectif de 28% après des accusations de surveillance par ses caméras de plaques d'immatriculation automatiques, ce qui cause une forte réaction publique contre l'entreprise.",
+        "published_at": "2026-12-02T21:30:00",
+        "score": 15,
+        "rank": 3
+      }
+    ]
+  },
+  "meta": {
+    "items_analyzed": 113,
+    "items_selected": 12,
+    "window_hours": 24,
+    "sources_active": 23,
+    "cves_total": 2,
+    "llm_provider": "ollama",
+    "llm_rejected": 0,
+    "argos_version": "2.0.0"
+  }
+}
