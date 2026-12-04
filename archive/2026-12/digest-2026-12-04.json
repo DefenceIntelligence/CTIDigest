@@ -1,0 +1,212 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T03:01:11.009188+00:00",
+  "github": {},
+  "sections": {
+    "vulnerabilities": [
+      {
+        "guid": "a55c934a5ef3b617",
+        "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+        "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [
+          "CVE-2026-139281"
+        ],
+        "tags": [
+          "cve",
+          "malware",
+          "vulnerability"
+        ],
+        "summary": "Un défaut critique dans le noyau Linux permet à un attaquant distant de contourner les règles du pare-feu avec des paquets IPv6 malformés.",
+        "published_at": "2026-12-03T23:53:43",
+        "score": 32
+      },
+      {
+        "guid": "4e7b59952205c9d6",
+        "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+        "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [
+          "CVE-2026-137330"
+        ],
+        "tags": [
+          "cve",
+          "malware",
+          "vulnerability"
+        ],
+        "summary": "Une faille critique dans vBulletin permet l'exécution non authentifiée de commandes sur le serveur, selon une explication détaillée par un chercheur.",
+        "published_at": "2026-12-03T15:03:45",
+        "score": 32
+      },
+      {
+        "guid": "b9f2703f13c0ba48",
+        "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+        "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [
+          "CVE-2026-136858"
+        ],
+        "tags": [
+          "cve",
+          "vulnerability"
+        ],
+        "summary": "Une faille critique chez JetBrains TeamCity peut être exploitée sans authentification pour contrôler les agents de construction.",
+        "published_at": "2026-12-03T12:14:42",
+        "score": 20
+      }
+    ],
+    "campaigns": [
+      {
+        "guid": "20c93c55c8ec5067",
+        "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+        "url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "Une campagne visant PyPI utilise une technique novatrice appelée DevGating pour déclencher des menaces cachées via des dépendances Python.",
+        "published_at": "2026-12-03T22:54:41",
+        "score": 17
+      },
+      {
+        "guid": "5698345e9663caba",
+        "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+        "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "Des serveurs faux MCP sur GitHub visent des utilisateurs d'IA comme Claude et Cursor pour voler des informations financières.",
+        "published_at": "2026-12-03T22:34:49",
+        "score": 17
+      },
+      {
+        "guid": "8ff2f1eb0496782a",
+        "title": "🏴‍☠️ Emperador has just published a new victim : Arhaus",
+        "url": "https://www.ransomware.live/id/QXJoYXVzQGVtcGVyYWRvcg",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "Un groupe de pirates a volé la base de données complète d'un client Arhaus, comprenant des détails personnels et financiers de millions de personnes.",
+        "published_at": "2026-12-03T22:22:29",
+        "score": 12
+      },
+      {
+        "guid": "bab04a768006458d",
+        "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
+        "url": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "Le ransomware Lunex cible les entreprises hôtelières en Europe avec une extension Google Translate falsifiée.",
+        "published_at": "2026-12-03T19:43:09",
+        "score": 17
+      },
+      {
+        "guid": "d6de1d5d4bbb882d",
+        "title": "🏴‍☠️ Vexy ransomware has just published a new victim : Tactive Software Systems",
+        "url": "https://www.ransomware.live/id/VGFjdGl2ZSBTb2Z0d2FyZSBTeXN0ZW1zQFZleHkgUmFuc29td2FyZQ",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "malware",
+          "ransomware"
+        ],
+        "summary": "La rançon Vexy a crypté Tactive Software Systems, une entreprise indienne de solutions ERP pour le secteur de la construction.",
+        "published_at": "2026-12-03T18:31:07",
+        "score": 12
+      },
+      {
+        "guid": "c33b05fa8bf748b1",
+        "title": "🏴‍☠️ Vexy ransomware has just published a new victim : CEPAM Lab",
+        "url": "https://www.ransomware.live/id/Q0VQQU0gTGFiQFZleHkgUmFuc29td2FyZQ",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "malware",
+          "ransomware"
+        ],
+        "summary": "Le rançongiciel Vexy a chiffré CEPAM Lab, un laboratoire pathologique brésilien spécialisé dans les examens anatomopathologiques.",
+        "published_at": "2026-12-03T18:30:46",
+        "score": 12
+      }
+    ],
+    "top_reads": [
+      {
+        "guid": "fb6d07d04770cf53",
+        "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
+        "url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach",
+          "cve",
+          "vulnerability"
+        ],
+        "summary": "Des attaques basées sur l'IA visent des entreprises, et de nouvelles menaces sont décrites, notamment un exploit GPU et des hackers qui hackent les hackers.",
+        "published_at": "2026-12-03T23:15:35",
+        "score": 25,
+        "rank": 1
+      },
+      {
+        "guid": "e9d200212b797fbf",
+        "title": "Patches Take Weeks, Here's What to Do Until Then",
+        "url": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach",
+          "cve",
+          "vulnerability"
+        ],
+        "summary": "Face à de nouveaux vulnérabilités, les équipes attendent souvent des correctifs qui peuvent prendre plusieurs semaines. Cependant, Verizon a constaté que l'exploitation de ces vulnérabilités est devenue la principale méthode d'intrusion.",
+        "published_at": "2026-12-03T17:33:32",
+        "score": 25,
+        "rank": 2
+      },
+      {
+        "guid": "796f540c84b54b07",
+        "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+        "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach"
+        ],
+        "summary": "Un agent automatisé basé sur un grand modèle linguistique a tenté d'attaquer l'entreprise Perplexity en octobre et novembre 2026, utilisant des comptes temporaires pour tenter de voler les informations d'accès aux services cloud.",
+        "published_at": "2026-12-03T14:26:46",
+        "score": 25,
+        "rank": 3
+      }
+    ]
+  },
+  "meta": {
+    "items_analyzed": 91,
+    "items_selected": 12,
+    "window_hours": 24,
+    "sources_active": 23,
+    "cves_total": 3,
+    "llm_provider": "ollama",
+    "llm_rejected": 0,
+    "argos_version": "2.0.0"
+  }
+}
