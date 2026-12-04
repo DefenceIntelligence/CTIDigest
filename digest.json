@@ -1,206 +1,210 @@
 {
   "schema_version": "1.0",
-  "date": "2026-12-03",
-  "generated_at": "2026-12-03T03:01:12.570938+00:00",
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T03:01:11.009188+00:00",
   "github": {},
   "sections": {
     "vulnerabilities": [
       {
-        "guid": "d98651781d61140b",
-        "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
-        "url": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+        "guid": "a55c934a5ef3b617",
+        "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+        "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
         "source": "The Hacker News",
         "category": "Général",
         "cve": [
-          "CVE-2026-137285"
+          "CVE-2026-139281"
         ],
         "tags": [
           "cve",
           "malware",
-          "patch",
           "vulnerability"
         ],
-        "summary": "HPE a corrigé deux vulnérabilités critiques dans Networking Central On-Premises (COP) qui pourraient permettre à un attaquant de prendre le contrôle total des appareils et d'accéder à des informations sensibles.",
-        "published_at": "2026-12-02T20:27:04",
+        "summary": "Un défaut critique dans le noyau Linux permet à un attaquant distant de contourner les règles du pare-feu avec des paquets IPv6 malformés.",
+        "published_at": "2026-12-03T23:53:43",
         "score": 32
       },
       {
-        "guid": "4d8b7f0aaead1d59",
-        "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
-        "url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+        "guid": "4e7b59952205c9d6",
+        "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+        "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
         "source": "The Hacker News",
         "category": "Général",
         "cve": [
-          "CVE-2026-124827"
+          "CVE-2026-137330"
+        ],
+        "tags": [
+          "cve",
+          "malware",
+          "vulnerability"
+        ],
+        "summary": "Une faille critique dans vBulletin permet l'exécution non authentifiée de commandes sur le serveur, selon une explication détaillée par un chercheur.",
+        "published_at": "2026-12-03T15:03:45",
+        "score": 32
+      },
+      {
+        "guid": "b9f2703f13c0ba48",
+        "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+        "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [
+          "CVE-2026-136858"
         ],
         "tags": [
           "cve",
           "vulnerability"
         ],
-        "summary": "Django a publié des mises à jour pour corriger sept vulnérabilités, dont Django4Shell qui permettrait l'exécution de code distant si exploité.",
-        "published_at": "2026-12-02T19:00:23",
+        "summary": "Une faille critique chez JetBrains TeamCity peut être exploitée sans authentification pour contrôler les agents de construction.",
+        "published_at": "2026-12-03T12:14:42",
         "score": 20
-      },
-      {
-        "guid": "1cc457e68c0033e5",
-        "title": "Defense Critical Infrastructure Community Coordination Guide",
-        "url": "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide",
-        "source": "CISA Advisories",
-        "category": "Vulnérabilités",
-        "cve": [],
-        "tags": [
-          "breach",
-          "cve",
-          "malware"
-        ],
-        "summary": "Le guide de coordination a été développé par l'US Army et CISA pour améliorer la collaboration entre les installations militaires, les propriétaires d'infrastructure critique et le gouvernement local.",
-        "published_at": "2026-12-02T12:00:00",
-        "score": 32
       }
     ],
     "campaigns": [
       {
-        "guid": "591e9abc1b33d695",
-        "title": "🏴‍☠️ Inception has just published a new victim : Delta Air Lines, Inc.",
-        "url": "https://www.ransomware.live/id/RGVsdGEgQWlyIExpbmVzLCBJbmMuQEluY2VwdGlvbg",
-        "source": "Ransomware.live News",
-        "category": "Ransomware",
-        "cve": [],
-        "tags": [
-          "apt",
-          "malware"
-        ],
-        "summary": "Delta Air Lines a été victime d'une attaque ransomware, exposant des données personnelles de 433 000 clients et des informations financières de 109 793 comptes.",
-        "published_at": "2026-12-02T23:53:07",
-        "score": 12
-      },
-      {
-        "guid": "4445018ec9909e26",
-        "title": "🏴‍☠️ Inception has just published a new victim : Hilton Hotels & Resorts",
-        "url": "https://www.ransomware.live/id/SGlsdG9uIEhvdGVscyAmIFJlc29ydHNASW5jZXB0aW9u",
-        "source": "Ransomware.live News",
-        "category": "Ransomware",
-        "cve": [],
-        "tags": [
-          "cve",
-          "malware"
-        ],
-        "summary": "Hilton Hotels & Resorts a été victime d'une attaque, exposant des données personnelles d'employés et de documents internes importants.",
-        "published_at": "2026-12-02T23:52:48",
-        "score": 12
-      },
-      {
-        "guid": "56302cf782e01854",
-        "title": "🏴‍☠️ Inception has just published a new victim : Texas Roadhouse",
-        "url": "https://www.ransomware.live/id/VGV4YXMgUm9hZGhvdXNlQEluY2VwdGlvbg",
-        "source": "Ransomware.live News",
-        "category": "Ransomware",
-        "cve": [],
-        "tags": [
-          "malware"
-        ],
-        "summary": "Texas Roadhouse a subi une fuite massive de données comprenant 57 millions de commandes et des informations personnelles de clients.",
-        "published_at": "2026-12-02T23:52:08",
-        "score": 12
-      },
-      {
-        "guid": "82cb62f796174144",
-        "title": "EasyPara (via Shipup)",
-        "url": "https://frenchbreaches.com/alertes/easypara-via-shipup-mx6jjjtyzlla3zmzys",
-        "source": "FrenchBreaches",
+        "guid": "20c93c55c8ec5067",
+        "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+        "url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+        "source": "The Hacker News",
         "category": "Général",
         "cve": [],
         "tags": [
-          "breach",
-          "cve",
           "malware"
         ],
-        "summary": "EasyPara, une entreprise de parapharmacie en ligne, a été victime d'une cyberattaque, compromettant les données des clients.",
-        "published_at": "2026-12-02T20:48:00",
-        "score": 37
+        "summary": "Une campagne visant PyPI utilise une technique novatrice appelée DevGating pour déclencher des menaces cachées via des dépendances Python.",
+        "published_at": "2026-12-03T22:54:41",
+        "score": 17
       },
       {
-        "guid": "9eb9f7f62d8e622c",
-        "title": "LifeStance - 1,683,676 breached accounts",
-        "url": "https://haveibeenpwned.com/Breach/LifeStance",
-        "source": "Have I Been Pwned",
+        "guid": "5698345e9663caba",
+        "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+        "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+        "source": "The Hacker News",
         "category": "Général",
         "cve": [],
         "tags": [
-          "breach",
+          "malware"
+        ],
+        "summary": "Des serveurs faux MCP sur GitHub visent des utilisateurs d'IA comme Claude et Cursor pour voler des informations financières.",
+        "published_at": "2026-12-03T22:34:49",
+        "score": 17
+      },
+      {
+        "guid": "8ff2f1eb0496782a",
+        "title": "🏴‍☠️ Emperador has just published a new victim : Arhaus",
+        "url": "https://www.ransomware.live/id/QXJoYXVzQGVtcGVyYWRvcg",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "Un groupe de pirates a volé la base de données complète d'un client Arhaus, comprenant des détails personnels et financiers de millions de personnes.",
+        "published_at": "2026-12-03T22:22:29",
+        "score": 12
+      },
+      {
+        "guid": "bab04a768006458d",
+        "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
+        "url": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "Le ransomware Lunex cible les entreprises hôtelières en Europe avec une extension Google Translate falsifiée.",
+        "published_at": "2026-12-03T19:43:09",
+        "score": 17
+      },
+      {
+        "guid": "d6de1d5d4bbb882d",
+        "title": "🏴‍☠️ Vexy ransomware has just published a new victim : Tactive Software Systems",
+        "url": "https://www.ransomware.live/id/VGFjdGl2ZSBTb2Z0d2FyZSBTeXN0ZW1zQFZleHkgUmFuc29td2FyZQ",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "malware",
           "ransomware"
         ],
-        "summary": "LifeStance Health a eu 1,7 million de comptes exposés dans une fuite de données attribuée au groupe de ransomware Redwire.",
-        "published_at": "2026-12-02T20:04:17",
-        "score": 25
+        "summary": "La rançon Vexy a crypté Tactive Software Systems, une entreprise indienne de solutions ERP pour le secteur de la construction.",
+        "published_at": "2026-12-03T18:31:07",
+        "score": 12
       },
       {
-        "guid": "125e618a6eb3c735",
-        "title": "MaCompta",
-        "url": "https://frenchbreaches.com/alertes/macompta-mx6frsu50b15w19fzirw",
-        "source": "FrenchBreaches",
-        "category": "Général",
+        "guid": "c33b05fa8bf748b1",
+        "title": "🏴‍☠️ Vexy ransomware has just published a new victim : CEPAM Lab",
+        "url": "https://www.ransomware.live/id/Q0VQQU0gTGFiQFZleHkgUmFuc29td2FyZQ",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
         "cve": [],
         "tags": [
-          "malware"
+          "malware",
+          "ransomware"
         ],
-        "summary": "MaCompta.fr, un éditeur français de logiciels de comptabilité, a été victime d'une cyberattaque, exposant 56 000 IBAN et des millions de factures.",
-        "published_at": "2026-12-02T19:00:00",
-        "score": 17
+        "summary": "Le rançongiciel Vexy a chiffré CEPAM Lab, un laboratoire pathologique brésilien spécialisé dans les examens anatomopathologiques.",
+        "published_at": "2026-12-03T18:30:46",
+        "score": 12
       }
     ],
     "top_reads": [
       {
-        "guid": "2645c60674d3d63e",
-        "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
-        "url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
-        "source": "Bleeping Computer",
+        "guid": "fb6d07d04770cf53",
+        "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
+        "url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+        "source": "The Hacker News",
         "category": "Général",
         "cve": [],
         "tags": [
-          "breach"
+          "breach",
+          "cve",
+          "vulnerability"
         ],
-        "summary": "Osaic Wealth, une entreprise de conseil financier, a informé ses clients d'une fuite de données exposant des informations personnelles de 3,3 millions de personnes.",
-        "published_at": "2026-12-02T17:32:39",
+        "summary": "Des attaques basées sur l'IA visent des entreprises, et de nouvelles menaces sont décrites, notamment un exploit GPU et des hackers qui hackent les hackers.",
+        "published_at": "2026-12-03T23:15:35",
         "score": 25,
         "rank": 1
       },
       {
-        "guid": "66ea402c8fab4588",
-        "title": "BreachForums (2026) - 711,462 breached accounts",
-        "url": "https://haveibeenpwned.com/Breach/BreachForums2026",
-        "source": "Have I Been Pwned",
+        "guid": "e9d200212b797fbf",
+        "title": "Patches Take Weeks, Here's What to Do Until Then",
+        "url": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach",
+          "cve",
+          "vulnerability"
+        ],
+        "summary": "Face à de nouveaux vulnérabilités, les équipes attendent souvent des correctifs qui peuvent prendre plusieurs semaines. Cependant, Verizon a constaté que l'exploitation de ces vulnérabilités est devenue la principale méthode d'intrusion.",
+        "published_at": "2026-12-03T17:33:32",
+        "score": 25,
+        "rank": 2
+      },
+      {
+        "guid": "796f540c84b54b07",
+        "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+        "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+        "source": "The Hacker News",
         "category": "Général",
         "cve": [],
         "tags": [
           "breach"
         ],
-        "summary": "En décembre 2026, le forum de piratage BreachForums a été compromise par un autre forum et ses données ont été rendues publiques, incluant les adresses e-mail d'environ 711 000 utilisateurs.",
-        "published_at": "2026-12-02T06:50:23",
+        "summary": "Un agent automatisé basé sur un grand modèle linguistique a tenté d'attaquer l'entreprise Perplexity en octobre et novembre 2026, utilisant des comptes temporaires pour tenter de voler les informations d'accès aux services cloud.",
+        "published_at": "2026-12-03T14:26:46",
         "score": 25,
-        "rank": 2
-      },
-      {
-        "guid": "8cf2e69874c95e2a",
-        "title": "Flock announces major staff reduction amid ongoing backlash",
-        "url": "https://therecord.media/flock-safety-cameras-layoffs",
-        "source": "The Record",
-        "category": "Éditorial",
-        "cve": [],
-        "tags": [],
-        "summary": "Flock Safety réduit son effectif de 28% après des accusations de surveillance par ses caméras de plaques d'immatriculation automatiques, ce qui cause une forte réaction publique contre l'entreprise.",
-        "published_at": "2026-12-02T21:30:00",
-        "score": 15,
         "rank": 3
       }
     ]
   },
   "meta": {
-    "items_analyzed": 113,
+    "items_analyzed": 91,
     "items_selected": 12,
     "window_hours": 24,
     "sources_active": 23,
-    "cves_total": 2,
+    "cves_total": 3,
     "llm_provider": "ollama",
     "llm_rejected": 0,
     "argos_version": "2.0.0"
