@@ -1,93 +1,94 @@
-# 🛡️ ARGOS CTI Digest — 3 décembre 2026
+# 🛡️ ARGOS CTI Digest — 4 décembre 2026
 
-> Généré le 03/12/2026 à 03:01 UTC  ·  113 items analysés  ·  12 sélectionnés  ·  23 sources actives
+> Généré le 04/12/2026 à 03:01 UTC  ·  91 items analysés  ·  12 sélectionnés  ·  23 sources actives
 
 ---
 
 ## 🔴 Vulnérabilités critiques
 
-### [HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access](https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html)
-**Source :** The Hacker News  **Publié :** 02/12/2026 20:27 UTC  **CVE :** `CVE-2026-137285`
-`cve` `malware` `patch` `vulnerability`
-HPE a corrigé deux vulnérabilités critiques dans Networking Central On-Premises (COP) qui pourraient permettre à un attaquant de prendre le contrôle total des appareils et d'accéder à des informations sensibles.
+### [Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets](https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html)
+**Source :** The Hacker News  **Publié :** 03/12/2026 23:53 UTC  **CVE :** `CVE-2026-139281`
+`cve` `malware` `vulnerability`
+Un défaut critique dans le noyau Linux permet à un attaquant distant de contourner les règles du pare-feu avec des paquets IPv6 malformés.
 
 ---
 
-### [New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation](https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html)
-**Source :** The Hacker News  **Publié :** 02/12/2026 19:00 UTC  **CVE :** `CVE-2026-124827`
+### [Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution](https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html)
+**Source :** The Hacker News  **Publié :** 03/12/2026 15:03 UTC  **CVE :** `CVE-2026-137330`
+`cve` `malware` `vulnerability`
+Une faille critique dans vBulletin permet l'exécution non authentifiée de commandes sur le serveur, selon une explication détaillée par un chercheur.
+
+---
+
+### [Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication](https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html)
+**Source :** The Hacker News  **Publié :** 03/12/2026 12:14 UTC  **CVE :** `CVE-2026-136858`
 `cve` `vulnerability`
-Django a publié des mises à jour pour corriger sept vulnérabilités, dont Django4Shell qui permettrait l'exécution de code distant si exploité.
-
----
-
-### [Defense Critical Infrastructure Community Coordination Guide](https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide)
-**Source :** CISA Advisories  **Publié :** 02/12/2026 12:00 UTC
-`breach` `cve` `malware`
-Le guide de coordination a été développé par l'US Army et CISA pour améliorer la collaboration entre les installations militaires, les propriétaires d'infrastructure critique et le gouvernement local.
+Une faille critique chez JetBrains TeamCity peut être exploitée sans authentification pour contrôler les agents de construction.
 
 ---
 
 ## 🟠 Campagnes & groupes actifs
 
-### [🏴‍☠️ Inception has just published a new victim : Delta Air Lines, Inc.](https://www.ransomware.live/id/RGVsdGEgQWlyIExpbmVzLCBJbmMuQEluY2VwdGlvbg)
-**Source :** Ransomware.live News  **Publié :** 02/12/2026 23:53 UTC
-`apt` `malware`
-Delta Air Lines a été victime d'une attaque ransomware, exposant des données personnelles de 433 000 clients et des informations financières de 109 793 comptes.
-
----
-
-### [🏴‍☠️ Inception has just published a new victim : Hilton Hotels & Resorts](https://www.ransomware.live/id/SGlsdG9uIEhvdGVscyAmIFJlc29ydHNASW5jZXB0aW9u)
-**Source :** Ransomware.live News  **Publié :** 02/12/2026 23:52 UTC
-`cve` `malware`
-Hilton Hotels & Resorts a été victime d'une attaque, exposant des données personnelles d'employés et de documents internes importants.
-
----
-
-### [🏴‍☠️ Inception has just published a new victim : Texas Roadhouse](https://www.ransomware.live/id/VGV4YXMgUm9hZGhvdXNlQEluY2VwdGlvbg)
-**Source :** Ransomware.live News  **Publié :** 02/12/2026 23:52 UTC
+### [8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware](https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html)
+**Source :** The Hacker News  **Publié :** 03/12/2026 22:54 UTC
 `malware`
-Texas Roadhouse a subi une fuite massive de données comprenant 57 millions de commandes et des informations personnelles de clients.
+Une campagne visant PyPI utilise une technique novatrice appelée DevGating pour déclencher des menaces cachées via des dépendances Python.
 
 ---
 
-### [EasyPara (via Shipup)](https://frenchbreaches.com/alertes/easypara-via-shipup-mx6jjjtyzlla3zmzys)
-**Source :** FrenchBreaches  **Publié :** 02/12/2026 20:48 UTC
-`breach` `cve` `malware`
-EasyPara, une entreprise de parapharmacie en ligne, a été victime d'une cyberattaque, compromettant les données des clients.
-
----
-
-### [LifeStance - 1,683,676 breached accounts](https://haveibeenpwned.com/Breach/LifeStance)
-**Source :** Have I Been Pwned  **Publié :** 02/12/2026 20:04 UTC
-`breach` `ransomware`
-LifeStance Health a eu 1,7 million de comptes exposés dans une fuite de données attribuée au groupe de ransomware Redwire.
-
----
-
-### [MaCompta](https://frenchbreaches.com/alertes/macompta-mx6frsu50b15w19fzirw)
-**Source :** FrenchBreaches  **Publié :** 02/12/2026 19:00 UTC
+### [Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware](https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html)
+**Source :** The Hacker News  **Publié :** 03/12/2026 22:34 UTC
 `malware`
-MaCompta.fr, un éditeur français de logiciels de comptabilité, a été victime d'une cyberattaque, exposant 56 000 IBAN et des millions de factures.
+Des serveurs faux MCP sur GitHub visent des utilisateurs d'IA comme Claude et Cursor pour voler des informations financières.
+
+---
+
+### [🏴‍☠️ Emperador has just published a new victim : Arhaus](https://www.ransomware.live/id/QXJoYXVzQGVtcGVyYWRvcg)
+**Source :** Ransomware.live News  **Publié :** 03/12/2026 22:22 UTC
+`malware`
+Un groupe de pirates a volé la base de données complète d'un client Arhaus, comprenant des détails personnels et financiers de millions de personnes.
+
+---
+
+### [Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension](https://thehackernews.com/2026/12/lunex-stealer-targets-european.html)
+**Source :** The Hacker News  **Publié :** 03/12/2026 19:43 UTC
+`malware`
+Le ransomware Lunex cible les entreprises hôtelières en Europe avec une extension Google Translate falsifiée.
+
+---
+
+### [🏴‍☠️ Vexy ransomware has just published a new victim : Tactive Software Systems](https://www.ransomware.live/id/VGFjdGl2ZSBTb2Z0d2FyZSBTeXN0ZW1zQFZleHkgUmFuc29td2FyZQ)
+**Source :** Ransomware.live News  **Publié :** 03/12/2026 18:31 UTC
+`malware` `ransomware`
+La rançon Vexy a crypté Tactive Software Systems, une entreprise indienne de solutions ERP pour le secteur de la construction.
+
+---
+
+### [🏴‍☠️ Vexy ransomware has just published a new victim : CEPAM Lab](https://www.ransomware.live/id/Q0VQQU0gTGFiQFZleHkgUmFuc29td2FyZQ)
+**Source :** Ransomware.live News  **Publié :** 03/12/2026 18:30 UTC
+`malware` `ransomware`
+Le rançongiciel Vexy a chiffré CEPAM Lab, un laboratoire pathologique brésilien spécialisé dans les examens anatomopathologiques.
 
 ---
 
 ## 📖 Top 3 à lire
 
-### 1. [Osaic Wealth data breach impacts personal info of 3.3 million people](https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/)
-**Source :** Bleeping Computer  **Publié :** 02/12/2026 17:32 UTC  **Score :** 25
-`breach`
-Osaic Wealth, une entreprise de conseil financier, a informé ses clients d'une fuite de données exposant des informations personnelles de 3,3 millions de personnes.
+### 1. [ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories](https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html)
+**Source :** The Hacker News  **Publié :** 03/12/2026 23:15 UTC  **Score :** 25
+`breach` `cve` `vulnerability`
+Des attaques basées sur l'IA visent des entreprises, et de nouvelles menaces sont décrites, notamment un exploit GPU et des hackers qui hackent les hackers.
 
-### 2. [BreachForums (2026) - 711,462 breached accounts](https://haveibeenpwned.com/Breach/BreachForums2026)
-**Source :** Have I Been Pwned  **Publié :** 02/12/2026 06:50 UTC  **Score :** 25
-`breach`
-En décembre 2026, le forum de piratage BreachForums a été compromise par un autre forum et ses données ont été rendues publiques, incluant les adresses e-mail d'environ 711 000 utilisateurs.
+### 2. [Patches Take Weeks, Here's What to Do Until Then](https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html)
+**Source :** The Hacker News  **Publié :** 03/12/2026 17:33 UTC  **Score :** 25
+`breach` `cve` `vulnerability`
+Face à de nouveaux vulnérabilités, les équipes attendent souvent des correctifs qui peuvent prendre plusieurs semaines. Cependant, Verizon a constaté que l'exploitation de ces vulnérabilités est devenue la principale méthode d'intrusion.
 
-### 3. [Flock announces major staff reduction amid ongoing backlash](https://therecord.media/flock-safety-cameras-layoffs)
-**Source :** The Record  **Publié :** 02/12/2026 21:30 UTC  **Score :** 15
-Flock Safety réduit son effectif de 28% après des accusations de surveillance par ses caméras de plaques d'immatriculation automatiques, ce qui cause une forte réaction publique contre l'entreprise.
+### 3. [Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies](https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html)
+**Source :** The Hacker News  **Publié :** 03/12/2026 14:26 UTC  **Score :** 25
+`breach`
+Un agent automatisé basé sur un grand modèle linguistique a tenté d'attaquer l'entreprise Perplexity en octobre et novembre 2026, utilisant des comptes temporaires pour tenter de voler les informations d'accès aux services cloud.
 
 ---
 
 *ARGOS CTI Digest · Defence Intelligence · [defintelligence.fr](https://defintelligence.fr)*  
-*Archivé dans `/archive/2026-12/digest-2026-12-03.md`*
+*Archivé dans `/archive/2026-12/digest-2026-12-04.md`*
