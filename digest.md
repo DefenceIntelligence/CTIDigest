@@ -1,94 +1,94 @@
-# 🛡️ ARGOS CTI Digest — 4 décembre 2026
+# 🛡️ ARGOS CTI Digest — 5 décembre 2026
 
-> Généré le 04/12/2026 à 03:01 UTC  ·  91 items analysés  ·  12 sélectionnés  ·  23 sources actives
+> Généré le 05/12/2026 à 03:01 UTC  ·  114 items analysés  ·  12 sélectionnés  ·  23 sources actives
 
 ---
 
 ## 🔴 Vulnérabilités critiques
 
-### [Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets](https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html)
-**Source :** The Hacker News  **Publié :** 03/12/2026 23:53 UTC  **CVE :** `CVE-2026-139281`
-`cve` `malware` `vulnerability`
-Un défaut critique dans le noyau Linux permet à un attaquant distant de contourner les règles du pare-feu avec des paquets IPv6 malformés.
-
----
-
-### [Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution](https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html)
-**Source :** The Hacker News  **Publié :** 03/12/2026 15:03 UTC  **CVE :** `CVE-2026-137330`
-`cve` `malware` `vulnerability`
-Une faille critique dans vBulletin permet l'exécution non authentifiée de commandes sur le serveur, selon une explication détaillée par un chercheur.
-
----
-
-### [Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication](https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html)
-**Source :** The Hacker News  **Publié :** 03/12/2026 12:14 UTC  **CVE :** `CVE-2026-136858`
+### [Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)](https://isc.sans.edu/diary/rss/33576)
+**Source :** SANS ISC  **Publié :** 04/12/2026 17:26 UTC  **CVE :** `CVE-2026-114938`
 `cve` `vulnerability`
-Une faille critique chez JetBrains TeamCity peut être exploitée sans authentification pour contrôler les agents de construction.
+Le vulnérabilité Java4Shell (CVE-2026-114938) a été exploitée sur un serveur Keycloak exposé à Internet.
+
+---
+
+### [Critical JetBrains TeamCity flaw exploited to hijack build agents](https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/)
+**Source :** Bleeping Computer  **Publié :** 04/12/2026 14:18 UTC  **CVE :** `CVE-2026-136858`
+`cve` `vulnerability`
+Une vulnérabilité critique dans JetBrains TeamCity est exploitée pour prendre le contrôle des agents de construction.
+
+---
+
+### [Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign](https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html)
+**Source :** The Hacker News  **Publié :** 04/12/2026 09:49 UTC  **CVE :** `CVE-2026-87887`
+`cve` `vulnerability`
+Le plugin Acronis Backup pour cPanel/WHM et Plesk est exploité activement, avec un CVE-2026-87887 de gravité élevée.
 
 ---
 
 ## 🟠 Campagnes & groupes actifs
 
-### [8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware](https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html)
-**Source :** The Hacker News  **Publié :** 03/12/2026 22:54 UTC
+### [Infomaniak](https://frenchbreaches.com/alertes/infomaniak-mx9jj4pp8u8nknjb2oj)
+**Source :** FrenchBreaches  **Publié :** 04/12/2026 23:11 UTC
 `malware`
-Une campagne visant PyPI utilise une technique novatrice appelée DevGating pour déclencher des menaces cachées via des dépendances Python.
+Infomaniak confirme la détection d'une fuite de données chez un de ses clients hébergés.
 
 ---
 
-### [Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware](https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html)
-**Source :** The Hacker News  **Publié :** 03/12/2026 22:34 UTC
+### [Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin](https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html)
+**Source :** The Hacker News  **Publié :** 04/12/2026 21:46 UTC
 `malware`
-Des serveurs faux MCP sur GitHub visent des utilisateurs d'IA comme Claude et Cursor pour voler des informations financières.
+Le backdoor EAGERBEE avec plugin HiveMind est utilisé pour espionner des entités russes et biélorusiennes depuis 2024.
 
 ---
 
-### [🏴‍☠️ Emperador has just published a new victim : Arhaus](https://www.ransomware.live/id/QXJoYXVzQGVtcGVyYWRvcg)
-**Source :** Ransomware.live News  **Publié :** 03/12/2026 22:22 UTC
+### [American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days](https://therecord.media/american-bar-extended-website-outage-ai-attacks)
+**Source :** The Record  **Publié :** 04/12/2026 21:00 UTC
 `malware`
-Un groupe de pirates a volé la base de données complète d'un client Arhaus, comprenant des détails personnels et financiers de millions de personnes.
+Le site Web de l'American Bar Association est victime d'une activité malveillante basée sur l'IA depuis le 24 novembre.
 
 ---
 
-### [Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension](https://thehackernews.com/2026/12/lunex-stealer-targets-european.html)
-**Source :** The Hacker News  **Publié :** 03/12/2026 19:43 UTC
+### [Naolib](https://frenchbreaches.com/alertes/naolib-mx9dvmslafg2zl2ps55)
+**Source :** FrenchBreaches  **Publié :** 04/12/2026 20:34 UTC
 `malware`
-Le ransomware Lunex cible les entreprises hôtelières en Europe avec une extension Google Translate falsifiée.
+Des données personnelles de clients des transports Nantais ont été compromises après un piratage.
 
 ---
 
-### [🏴‍☠️ Vexy ransomware has just published a new victim : Tactive Software Systems](https://www.ransomware.live/id/VGFjdGl2ZSBTb2Z0d2FyZSBTeXN0ZW1zQFZleHkgUmFuc29td2FyZQ)
-**Source :** Ransomware.live News  **Publié :** 03/12/2026 18:31 UTC
+### [Yazio](https://frenchbreaches.com/alertes/yazio-mx9cqbcayoe78u8omtc)
+**Source :** FrenchBreaches  **Publié :** 04/12/2026 20:01 UTC
+`breach` `malware`
+L'application Yazio a subi une cyberattaque, compromettant les informations intimes de ses utilisateurs.
+
+---
+
+### [🏴‍☠️ Thegentlemen has just published a new victim : Serena](https://www.ransomware.live/id/U2VyZW5hQHRoZWdlbnRsZW1lbg)
+**Source :** Ransomware.live News  **Publié :** 04/12/2026 19:38 UTC
 `malware` `ransomware`
-La rançon Vexy a crypté Tactive Software Systems, une entreprise indienne de solutions ERP pour le secteur de la construction.
-
----
-
-### [🏴‍☠️ Vexy ransomware has just published a new victim : CEPAM Lab](https://www.ransomware.live/id/Q0VQQU0gTGFiQFZleHkgUmFuc29td2FyZQ)
-**Source :** Ransomware.live News  **Publié :** 03/12/2026 18:30 UTC
-`malware` `ransomware`
-Le rançongiciel Vexy a chiffré CEPAM Lab, un laboratoire pathologique brésilien spécialisé dans les examens anatomopathologiques.
+serenaservizi.it Serena S.r.l. (Serena Servizi) — Italian integrated facility services company founded 1987 in Caserta (Campania), SGS-ISO 9001 certified, nationwide operations with cleaning, disinfection, pest control, gardening, maintenance, porterage and hotel services. Revenue €1.25M (2024), dow
 
 ---
 
 ## 📖 Top 3 à lire
 
-### 1. [ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories](https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html)
-**Source :** The Hacker News  **Publié :** 03/12/2026 23:15 UTC  **Score :** 25
-`breach` `cve` `vulnerability`
-Des attaques basées sur l'IA visent des entreprises, et de nouvelles menaces sont décrites, notamment un exploit GPU et des hackers qui hackent les hackers.
+### 1. [Polish public health institute restricts IT access after cyber incident](https://therecord.media/polish-national-public-health-institute-cyber-disruption)
+**Source :** The Record  **Publié :** 04/12/2026 14:13 UTC  **Score :** 35
+`breach` `cve`
+L'Institut national de santé publique polonais a restricté l'accès à ses systèmes après une incident cyber.
 
-### 2. [Patches Take Weeks, Here's What to Do Until Then](https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html)
-**Source :** The Hacker News  **Publié :** 03/12/2026 17:33 UTC  **Score :** 25
-`breach` `cve` `vulnerability`
-Face à de nouveaux vulnérabilités, les équipes attendent souvent des correctifs qui peuvent prendre plusieurs semaines. Cependant, Verizon a constaté que l'exploitation de ces vulnérabilités est devenue la principale méthode d'intrusion.
-
-### 3. [Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies](https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html)
-**Source :** The Hacker News  **Publié :** 03/12/2026 14:26 UTC  **Score :** 25
+### 2. [Woolworths discloses data breach affecting 14 million Australians](https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/)
+**Source :** Bleeping Computer  **Publié :** 04/12/2026 03:38 UTC  **Score :** 25
 `breach`
-Un agent automatisé basé sur un grand modèle linguistique a tenté d'attaquer l'entreprise Perplexity en octobre et novembre 2026, utilisant des comptes temporaires pour tenter de voler les informations d'accès aux services cloud.
+Woolworths a révélé un vol de données affectant 14 millions d'Australiens.
+
+### 3. [🏴‍☠️ H4x0r laab has just published a new victim : Mooney S.P.A. - MyMooney](https://www.ransomware.live/id/TW9vbmV5IFMuUC5BLiAtIE15TW9vbmV5QGg0eDByIExBYUI)
+**Source :** Ransomware.live News  **Publié :** 04/12/2026 18:34 UTC  **Score :** 20
+`breach` `cve`
+H4x0r laab a visé Mooney S.P.A. avec une fuite comprenant des informations personnelles de plus de 100 000 personnes.
 
 ---
 
 *ARGOS CTI Digest · Defence Intelligence · [defintelligence.fr](https://defintelligence.fr)*  
-*Archivé dans `/archive/2026-12/digest-2026-12-04.md`*
+*Archivé dans `/archive/2026-12/digest-2026-12-05.md`*
