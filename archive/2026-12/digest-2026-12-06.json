@@ -1,0 +1,189 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T03:01:06.200342+00:00",
+  "github": {},
+  "sections": {
+    "vulnerabilities": [
+      {
+        "guid": "bfac6a8a4aa5222b",
+        "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [
+          "CVE-2026-58072"
+        ],
+        "tags": [
+          "cve",
+          "malware",
+          "vulnerability"
+        ],
+        "summary": "Le Centre canadien de la sécurité des télécommunications a prévenu que deux vulnérabilités de Veeam et OpenEMR exploitées actuellement ont été corrigées dans la version 9.3.0.35057.",
+        "published_at": "2026-12-05T16:34:59",
+        "score": 32
+      },
+      {
+        "guid": "3339581b2e963fbd",
+        "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+        "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [
+          "CVE-2026-80325"
+        ],
+        "tags": [
+          "cve",
+          "vulnerability"
+        ],
+        "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7, 2026, to patch them.\n\nThe vulnerabilities are listed below -\n\n\n  CVE-2026-80325 (CVSS score: 9.3)",
+        "published_at": "2026-12-05T11:21:09",
+        "score": 20
+      }
+    ],
+    "campaigns": [
+      {
+        "guid": "4598aefa56ab724b",
+        "title": "ADEENA (via OdiCE)",
+        "url": "https://frenchbreaches.com/alertes/adeena-via-odice-mxb28depnqzbxcq2wy",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "ADEENA a été piratée et des données personnelles de bénéficiaires potentiels de primes d'isolation thermique pourraient être exposées.",
+        "published_at": "2026-12-06T00:41:00",
+        "score": 17
+      },
+      {
+        "guid": "040aa7e80132f48f",
+        "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+        "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "malware",
+          "vulnerability"
+        ],
+        "summary": "OpenAI et Anthropic ont découvert des faiblesses cryptographiques dans leurs modèles d'IA, affectant certaines technologies du web selon un avertissement gouvernemental américain.",
+        "published_at": "2026-12-05T23:42:30",
+        "score": 17
+      },
+      {
+        "guid": "7997cd49f8230496",
+        "title": "Hotelnet",
+        "url": "https://frenchbreaches.com/alertes/hotelnet-mxaxuxg8zoxxhjadd3",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "Des voyageurs sont ciblés par des arnaques sur WhatsApp après le piratage de Hotelnet, invités à confirmer leurs réservations ou à effectuer des paiements.",
+        "published_at": "2026-12-05T22:41:00",
+        "score": 17
+      },
+      {
+        "guid": "8d0c9d5f8f9bb54e",
+        "title": "D-EDGE",
+        "url": "https://frenchbreaches.com/alertes/d-edge-mxaxtm70xpo0booj2jp",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "Des données d'hôteliers sont fuitées après une cyberattaque contre D-EDGE, filiale du groupe Accor, exposant les voyageurs à des escroqueries.",
+        "published_at": "2026-12-05T22:36:00",
+        "score": 17
+      },
+      {
+        "guid": "c5d94801c7427b68",
+        "title": "🏴‍☠️ Lamashtu has just published a new victim : Mudajaya Group Berhad",
+        "url": "https://www.ransomware.live/id/TXVkYWpheWEgR3JvdXAgQmVyaGFkQGxhbWFzaHR1",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "Lamashtu a piraté la société malaysienne Mudajaya Group Berhad, impliquée dans le secteur de la construction et des infrastructures.",
+        "published_at": "2026-12-05T19:40:31",
+        "score": 12
+      },
+      {
+        "guid": "9243b21afd5851d1",
+        "title": "Un Jour un Homme (via Arobases)",
+        "url": "https://frenchbreaches.com/alertes/un-jour-un-homme-via-arobases-mxao8x0ohagbyc7yrmw",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "Plus de 37 000 adresses e-mail sont exposées après le piratage d'Arobases, boutique en ligne spécialisée dans les produits pour hommes.",
+        "published_at": "2026-12-05T18:11:00",
+        "score": 17
+      }
+    ],
+    "top_reads": [
+      {
+        "guid": "b4b6eace2b77e96c",
+        "title": "Beauty Success",
+        "url": "https://frenchbreaches.com/alertes/beauty-success-mxan7aj43mmofkfhzw6",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach"
+        ],
+        "summary": "Beauty Success a potentiellement compromis les données personnelles de près de 2 000 clients après une fuite de données attribuée à un cybercriminel.",
+        "published_at": "2026-12-05T17:42:00",
+        "score": 25,
+        "rank": 1
+      },
+      {
+        "guid": "1d22f3e002b45a2f",
+        "title": "GL.iNet admits using reverse shells on routers during breach response",
+        "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+        "source": "Bleeping Computer",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach"
+        ],
+        "summary": "GL.iNet a reconnu avoir utilisé des reverse shells sur les routeurs clients pendant la réponse au piratage de novembre, utilisant une adresse IP précédemment signalée comme suspecte.",
+        "published_at": "2026-12-05T10:05:15",
+        "score": 25,
+        "rank": 2
+      },
+      {
+        "guid": "e6dd3c53b9210513",
+        "title": "🏴‍☠️ Interlock has just published a new victim : Cleveland Independent School District",
+        "url": "https://www.ransomware.live/id/Q2xldmVsYW5kIEluZGVwZW5kZW50IFNjaG9vbCBEaXN0cmljdEBpbnRlcmxvY2s",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "breach"
+        ],
+        "summary": "Le district scolaire indépendant de Cleveland a été compromise malgré l'opportunité d'une résolution pacifique. Sa cupidité a exposé ses élèves et compromis sa réputation.",
+        "published_at": "2026-12-05T16:35:18",
+        "score": 20,
+        "rank": 3
+      }
+    ]
+  },
+  "meta": {
+    "items_analyzed": 40,
+    "items_selected": 11,
+    "window_hours": 24,
+    "sources_active": 23,
+    "cves_total": 2,
+    "llm_provider": "ollama",
+    "llm_rejected": 1,
+    "argos_version": "2.0.0"
+  }
+}
