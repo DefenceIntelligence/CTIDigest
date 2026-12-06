@@ -1,94 +1,87 @@
-# 🛡️ ARGOS CTI Digest — 5 décembre 2026
+# 🛡️ ARGOS CTI Digest — 6 décembre 2026
 
-> Généré le 05/12/2026 à 03:01 UTC  ·  114 items analysés  ·  12 sélectionnés  ·  23 sources actives
+> Généré le 06/12/2026 à 03:01 UTC  ·  40 items analysés  ·  11 sélectionnés  ·  23 sources actives
 
 ---
 
 ## 🔴 Vulnérabilités critiques
 
-### [Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)](https://isc.sans.edu/diary/rss/33576)
-**Source :** SANS ISC  **Publié :** 04/12/2026 17:26 UTC  **CVE :** `CVE-2026-114938`
-`cve` `vulnerability`
-Le vulnérabilité Java4Shell (CVE-2026-114938) a été exploitée sur un serveur Keycloak exposé à Internet.
+### [Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks](https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html)
+**Source :** The Hacker News  **Publié :** 05/12/2026 16:34 UTC  **CVE :** `CVE-2026-58072`
+`cve` `malware` `vulnerability`
+Le Centre canadien de la sécurité des télécommunications a prévenu que deux vulnérabilités de Veeam et OpenEMR exploitées actuellement ont été corrigées dans la version 9.3.0.35057.
 
 ---
 
-### [Critical JetBrains TeamCity flaw exploited to hijack build agents](https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/)
-**Source :** Bleeping Computer  **Publié :** 04/12/2026 14:18 UTC  **CVE :** `CVE-2026-136858`
+### [CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation](https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html)
+**Source :** The Hacker News  **Publié :** 05/12/2026 11:21 UTC  **CVE :** `CVE-2026-80325`
 `cve` `vulnerability`
-Une vulnérabilité critique dans JetBrains TeamCity est exploitée pour prendre le contrôle des agents de construction.
-
----
-
-### [Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign](https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html)
-**Source :** The Hacker News  **Publié :** 04/12/2026 09:49 UTC  **CVE :** `CVE-2026-87887`
-`cve` `vulnerability`
-Le plugin Acronis Backup pour cPanel/WHM et Plesk est exploité activement, avec un CVE-2026-87887 de gravité élevée.
+The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7,
 
 ---
 
 ## 🟠 Campagnes & groupes actifs
 
-### [Infomaniak](https://frenchbreaches.com/alertes/infomaniak-mx9jj4pp8u8nknjb2oj)
-**Source :** FrenchBreaches  **Publié :** 04/12/2026 23:11 UTC
+### [ADEENA (via OdiCE)](https://frenchbreaches.com/alertes/adeena-via-odice-mxb28depnqzbxcq2wy)
+**Source :** FrenchBreaches  **Publié :** 06/12/2026 00:41 UTC
 `malware`
-Infomaniak confirme la détection d'une fuite de données chez un de ses clients hébergés.
+ADEENA a été piratée et des données personnelles de bénéficiaires potentiels de primes d'isolation thermique pourraient être exposées.
 
 ---
 
-### [Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin](https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html)
-**Source :** The Hacker News  **Publié :** 04/12/2026 21:46 UTC
+### [OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing](https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html)
+**Source :** The Hacker News  **Publié :** 05/12/2026 23:42 UTC
+`malware` `vulnerability`
+OpenAI et Anthropic ont découvert des faiblesses cryptographiques dans leurs modèles d'IA, affectant certaines technologies du web selon un avertissement gouvernemental américain.
+
+---
+
+### [Hotelnet](https://frenchbreaches.com/alertes/hotelnet-mxaxuxg8zoxxhjadd3)
+**Source :** FrenchBreaches  **Publié :** 05/12/2026 22:41 UTC
 `malware`
-Le backdoor EAGERBEE avec plugin HiveMind est utilisé pour espionner des entités russes et biélorusiennes depuis 2024.
+Des voyageurs sont ciblés par des arnaques sur WhatsApp après le piratage de Hotelnet, invités à confirmer leurs réservations ou à effectuer des paiements.
 
 ---
 
-### [American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days](https://therecord.media/american-bar-extended-website-outage-ai-attacks)
-**Source :** The Record  **Publié :** 04/12/2026 21:00 UTC
+### [D-EDGE](https://frenchbreaches.com/alertes/d-edge-mxaxtm70xpo0booj2jp)
+**Source :** FrenchBreaches  **Publié :** 05/12/2026 22:36 UTC
 `malware`
-Le site Web de l'American Bar Association est victime d'une activité malveillante basée sur l'IA depuis le 24 novembre.
+Des données d'hôteliers sont fuitées après une cyberattaque contre D-EDGE, filiale du groupe Accor, exposant les voyageurs à des escroqueries.
 
 ---
 
-### [Naolib](https://frenchbreaches.com/alertes/naolib-mx9dvmslafg2zl2ps55)
-**Source :** FrenchBreaches  **Publié :** 04/12/2026 20:34 UTC
+### [🏴‍☠️ Lamashtu has just published a new victim : Mudajaya Group Berhad](https://www.ransomware.live/id/TXVkYWpheWEgR3JvdXAgQmVyaGFkQGxhbWFzaHR1)
+**Source :** Ransomware.live News  **Publié :** 05/12/2026 19:40 UTC
 `malware`
-Des données personnelles de clients des transports Nantais ont été compromises après un piratage.
+Lamashtu a piraté la société malaysienne Mudajaya Group Berhad, impliquée dans le secteur de la construction et des infrastructures.
 
 ---
 
-### [Yazio](https://frenchbreaches.com/alertes/yazio-mx9cqbcayoe78u8omtc)
-**Source :** FrenchBreaches  **Publié :** 04/12/2026 20:01 UTC
-`breach` `malware`
-L'application Yazio a subi une cyberattaque, compromettant les informations intimes de ses utilisateurs.
-
----
-
-### [🏴‍☠️ Thegentlemen has just published a new victim : Serena](https://www.ransomware.live/id/U2VyZW5hQHRoZWdlbnRsZW1lbg)
-**Source :** Ransomware.live News  **Publié :** 04/12/2026 19:38 UTC
-`malware` `ransomware`
-serenaservizi.it Serena S.r.l. (Serena Servizi) — Italian integrated facility services company founded 1987 in Caserta (Campania), SGS-ISO 9001 certified, nationwide operations with cleaning, disinfection, pest control, gardening, maintenance, porterage and hotel services. Revenue €1.25M (2024), dow
+### [Un Jour un Homme (via Arobases)](https://frenchbreaches.com/alertes/un-jour-un-homme-via-arobases-mxao8x0ohagbyc7yrmw)
+**Source :** FrenchBreaches  **Publié :** 05/12/2026 18:11 UTC
+`malware`
+Plus de 37 000 adresses e-mail sont exposées après le piratage d'Arobases, boutique en ligne spécialisée dans les produits pour hommes.
 
 ---
 
 ## 📖 Top 3 à lire
 
-### 1. [Polish public health institute restricts IT access after cyber incident](https://therecord.media/polish-national-public-health-institute-cyber-disruption)
-**Source :** The Record  **Publié :** 04/12/2026 14:13 UTC  **Score :** 35
-`breach` `cve`
-L'Institut national de santé publique polonais a restricté l'accès à ses systèmes après une incident cyber.
-
-### 2. [Woolworths discloses data breach affecting 14 million Australians](https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/)
-**Source :** Bleeping Computer  **Publié :** 04/12/2026 03:38 UTC  **Score :** 25
+### 1. [Beauty Success](https://frenchbreaches.com/alertes/beauty-success-mxan7aj43mmofkfhzw6)
+**Source :** FrenchBreaches  **Publié :** 05/12/2026 17:42 UTC  **Score :** 25
 `breach`
-Woolworths a révélé un vol de données affectant 14 millions d'Australiens.
+Beauty Success a potentiellement compromis les données personnelles de près de 2 000 clients après une fuite de données attribuée à un cybercriminel.
 
-### 3. [🏴‍☠️ H4x0r laab has just published a new victim : Mooney S.P.A. - MyMooney](https://www.ransomware.live/id/TW9vbmV5IFMuUC5BLiAtIE15TW9vbmV5QGg0eDByIExBYUI)
-**Source :** Ransomware.live News  **Publié :** 04/12/2026 18:34 UTC  **Score :** 20
-`breach` `cve`
-H4x0r laab a visé Mooney S.P.A. avec une fuite comprenant des informations personnelles de plus de 100 000 personnes.
+### 2. [GL.iNet admits using reverse shells on routers during breach response](https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/)
+**Source :** Bleeping Computer  **Publié :** 05/12/2026 10:05 UTC  **Score :** 25
+`breach`
+GL.iNet a reconnu avoir utilisé des reverse shells sur les routeurs clients pendant la réponse au piratage de novembre, utilisant une adresse IP précédemment signalée comme suspecte.
+
+### 3. [🏴‍☠️ Interlock has just published a new victim : Cleveland Independent School District](https://www.ransomware.live/id/Q2xldmVsYW5kIEluZGVwZW5kZW50IFNjaG9vbCBEaXN0cmljdEBpbnRlcmxvY2s)
+**Source :** Ransomware.live News  **Publié :** 05/12/2026 16:35 UTC  **Score :** 20
+`breach`
+Le district scolaire indépendant de Cleveland a été compromise malgré l'opportunité d'une résolution pacifique. Sa cupidité a exposé ses élèves et compromis sa réputation.
 
 ---
 
 *ARGOS CTI Digest · Defence Intelligence · [defintelligence.fr](https://defintelligence.fr)*  
-*Archivé dans `/archive/2026-12/digest-2026-12-05.md`*
+*Archivé dans `/archive/2026-12/digest-2026-12-06.md`*
