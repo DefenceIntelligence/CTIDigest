@@ -1,189 +1,157 @@
 {
   "schema_version": "1.0",
-  "date": "2026-12-06",
-  "generated_at": "2026-12-06T03:01:06.200342+00:00",
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T03:00:52.803886+00:00",
   "github": {},
   "sections": {
-    "vulnerabilities": [
-      {
-        "guid": "bfac6a8a4aa5222b",
-        "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
-        "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
-        "source": "The Hacker News",
-        "category": "Général",
-        "cve": [
-          "CVE-2026-58072"
-        ],
-        "tags": [
-          "cve",
-          "malware",
-          "vulnerability"
-        ],
-        "summary": "Le Centre canadien de la sécurité des télécommunications a prévenu que deux vulnérabilités de Veeam et OpenEMR exploitées actuellement ont été corrigées dans la version 9.3.0.35057.",
-        "published_at": "2026-12-05T16:34:59",
-        "score": 32
-      },
-      {
-        "guid": "3339581b2e963fbd",
-        "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-        "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-        "source": "The Hacker News",
-        "category": "Général",
-        "cve": [
-          "CVE-2026-80325"
-        ],
-        "tags": [
-          "cve",
-          "vulnerability"
-        ],
-        "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7, 2026, to patch them.\n\nThe vulnerabilities are listed below -\n\n\n  CVE-2026-80325 (CVSS score: 9.3)",
-        "published_at": "2026-12-05T11:21:09",
-        "score": 20
-      }
-    ],
+    "vulnerabilities": [],
     "campaigns": [
       {
-        "guid": "4598aefa56ab724b",
-        "title": "ADEENA (via OdiCE)",
-        "url": "https://frenchbreaches.com/alertes/adeena-via-odice-mxb28depnqzbxcq2wy",
+        "guid": "ac94b09ed34ebbb5",
+        "title": "Couleurs Tropiques (via Arobases)",
+        "url": "https://frenchbreaches.com/alertes/couleurs-tropiques-via-arobases-mxciu2valuzv0tqscf",
         "source": "FrenchBreaches",
-        "category": "Général",
-        "cve": [],
-        "tags": [
-          "malware"
-        ],
-        "summary": "ADEENA a été piratée et des données personnelles de bénéficiaires potentiels de primes d'isolation thermique pourraient être exposées.",
-        "published_at": "2026-12-06T00:41:00",
-        "score": 17
-      },
-      {
-        "guid": "040aa7e80132f48f",
-        "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
-        "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
-        "source": "The Hacker News",
         "category": "Général",
         "cve": [],
         "tags": [
           "malware",
-          "vulnerability"
+          "ransomware"
         ],
-        "summary": "OpenAI et Anthropic ont découvert des faiblesses cryptographiques dans leurs modèles d'IA, affectant certaines technologies du web selon un avertissement gouvernemental américain.",
-        "published_at": "2026-12-05T23:42:30",
+        "summary": "Couleur Tropiques a été piratée et 634 Mo de données des clients en ligne ont été divulguées.",
+        "published_at": "2026-12-07T01:16:00",
         "score": 17
       },
       {
-        "guid": "7997cd49f8230496",
-        "title": "Hotelnet",
-        "url": "https://frenchbreaches.com/alertes/hotelnet-mxaxuxg8zoxxhjadd3",
+        "guid": "3c888785feac6dc4",
+        "title": "Educagri",
+        "url": "https://frenchbreaches.com/alertes/educagri-mxcfv6op4ki3a707k7e",
         "source": "FrenchBreaches",
         "category": "Général",
         "cve": [],
         "tags": [
+          "breach",
           "malware"
         ],
-        "summary": "Des voyageurs sont ciblés par des arnaques sur WhatsApp après le piratage de Hotelnet, invités à confirmer leurs réservations ou à effectuer des paiements.",
-        "published_at": "2026-12-05T22:41:00",
-        "score": 17
+        "summary": "Educagri, une institution agricole française, a été victime d’une fuite de données personnelles de plus de 101 000 individus.",
+        "published_at": "2026-12-06T23:52:00",
+        "score": 37
       },
       {
-        "guid": "8d0c9d5f8f9bb54e",
-        "title": "D-EDGE",
-        "url": "https://frenchbreaches.com/alertes/d-edge-mxaxtm70xpo0booj2jp",
+        "guid": "4fa4a5dfc6de7251",
+        "title": "Ma Cave à Vin",
+        "url": "https://frenchbreaches.com/alertes/ma-cave-vin-mxcejjl7cyys00d1715",
         "source": "FrenchBreaches",
         "category": "Général",
         "cve": [],
         "tags": [
+          "breach",
           "malware"
         ],
-        "summary": "Des données d'hôteliers sont fuitées après une cyberattaque contre D-EDGE, filiale du groupe Accor, exposant les voyageurs à des escroqueries.",
-        "published_at": "2026-12-05T22:36:00",
-        "score": 17
+        "summary": "Ma Cave à Vin a été piratée et les informations de plus de 91 000 clients pourraient être compromises.",
+        "published_at": "2026-12-06T23:16:00",
+        "score": 37
       },
       {
-        "guid": "c5d94801c7427b68",
-        "title": "🏴‍☠️ Lamashtu has just published a new victim : Mudajaya Group Berhad",
-        "url": "https://www.ransomware.live/id/TXVkYWpheWEgR3JvdXAgQmVyaGFkQGxhbWFzaHR1",
+        "guid": "429400e7794f96b4",
+        "title": "🏴‍☠️ Emperador has just published a new victim : Nestle",
+        "url": "https://www.ransomware.live/id/TmVzdGxlQGVtcGVyYWRvcg",
         "source": "Ransomware.live News",
         "category": "Ransomware",
         "cve": [],
         "tags": [
           "malware"
         ],
-        "summary": "Lamashtu a piraté la société malaysienne Mudajaya Group Berhad, impliquée dans le secteur de la construction et des infrastructures.",
-        "published_at": "2026-12-05T19:40:31",
+        "summary": "Nestlé, une entreprise mondiale, a été victime d’un piratage qui a compromis des données personnelles de 987 909 employés et plus.",
+        "published_at": "2026-12-06T21:51:58",
         "score": 12
       },
       {
-        "guid": "9243b21afd5851d1",
-        "title": "Un Jour un Homme (via Arobases)",
-        "url": "https://frenchbreaches.com/alertes/un-jour-un-homme-via-arobases-mxao8x0ohagbyc7yrmw",
-        "source": "FrenchBreaches",
-        "category": "Général",
+        "guid": "bcf41031ac98eb10",
+        "title": "🏴‍☠️ Vexy ransomware has just published a new victim : Unknown - Spain",
+        "url": "https://www.ransomware.live/id/VW5rbm93biAtIFNwYWluQFZleHkgUmFuc29td2FyZQ",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
         "cve": [],
         "tags": [
-          "malware"
+          "ransomware"
         ],
-        "summary": "Plus de 37 000 adresses e-mail sont exposées après le piratage d'Arobases, boutique en ligne spécialisée dans les produits pour hommes.",
-        "published_at": "2026-12-05T18:11:00",
-        "score": 17
+        "summary": "Des données non liées à une entreprise ou une organisation ont été victimes du ransomware Vexy.",
+        "published_at": "2026-12-06T21:03:14",
+        "score": 0
+      },
+      {
+        "guid": "16e12daaa804faf6",
+        "title": "🏴‍☠️ Vexy ransomware has just published a new victim : Unknown - Belgium",
+        "url": "https://www.ransomware.live/id/VW5rbm93biAtIEJlbGdpdW1AVmV4eSBSYW5zb213YXJl",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "ransomware"
+        ],
+        "summary": "Le ransomware Vexy a piraté un utilisateur inconnu en Belgique et a divulgué des données non liées à une organisation.",
+        "published_at": "2026-12-06T21:02:54",
+        "score": 0
       }
     ],
     "top_reads": [
       {
-        "guid": "b4b6eace2b77e96c",
-        "title": "Beauty Success",
-        "url": "https://frenchbreaches.com/alertes/beauty-success-mxan7aj43mmofkfhzw6",
+        "guid": "8837dc3115c7445a",
+        "title": "Université de Brest (UBO)",
+        "url": "https://frenchbreaches.com/alertes/universit-de-brest-ubo-mxcipaefdrzci5k7hcb",
         "source": "FrenchBreaches",
         "category": "Général",
         "cve": [],
         "tags": [
           "breach"
         ],
-        "summary": "Beauty Success a potentiellement compromis les données personnelles de près de 2 000 clients après une fuite de données attribuée à un cybercriminel.",
-        "published_at": "2026-12-05T17:42:00",
+        "summary": "L’Université de Brest a été victime d’une fuite de données personnelles de plus de 30 000 étudiants.",
+        "published_at": "2026-12-07T01:12:00",
         "score": 25,
         "rank": 1
       },
       {
-        "guid": "1d22f3e002b45a2f",
-        "title": "GL.iNet admits using reverse shells on routers during breach response",
-        "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+        "guid": "5bd93664aaee8f9b",
+        "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+        "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+        "source": "Bleeping Computer",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach",
+          "cve",
+          "vulnerability"
+        ],
+        "summary": "ArtexPot, un honeypot open-source, a exploité une faille dans ARTEX AI pour pirater l’attaqueur et compromettre son environnement.",
+        "published_at": "2026-12-06T16:27:55",
+        "score": 25,
+        "rank": 2
+      },
+      {
+        "guid": "b355d6203b322917",
+        "title": "Liberty Mutual investigates data breach after hackers email customers",
+        "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
         "source": "Bleeping Computer",
         "category": "Général",
         "cve": [],
         "tags": [
           "breach"
         ],
-        "summary": "GL.iNet a reconnu avoir utilisé des reverse shells sur les routeurs clients pendant la réponse au piratage de novembre, utilisant une adresse IP précédemment signalée comme suspecte.",
-        "published_at": "2026-12-05T10:05:15",
+        "summary": "Liberty Mutual enquête sur un éventuel breaching de données après qu’un groupe de rançon logicielle a contacté des clients avec des preuves prétendues d’une fuite de leurs informations personnelles.",
+        "published_at": "2026-12-06T16:01:30",
         "score": 25,
-        "rank": 2
-      },
-      {
-        "guid": "e6dd3c53b9210513",
-        "title": "🏴‍☠️ Interlock has just published a new victim : Cleveland Independent School District",
-        "url": "https://www.ransomware.live/id/Q2xldmVsYW5kIEluZGVwZW5kZW50IFNjaG9vbCBEaXN0cmljdEBpbnRlcmxvY2s",
-        "source": "Ransomware.live News",
-        "category": "Ransomware",
-        "cve": [],
-        "tags": [
-          "breach"
-        ],
-        "summary": "Le district scolaire indépendant de Cleveland a été compromise malgré l'opportunité d'une résolution pacifique. Sa cupidité a exposé ses élèves et compromis sa réputation.",
-        "published_at": "2026-12-05T16:35:18",
-        "score": 20,
         "rank": 3
       }
     ]
   },
   "meta": {
-    "items_analyzed": 40,
-    "items_selected": 11,
+    "items_analyzed": 39,
+    "items_selected": 9,
     "window_hours": 24,
     "sources_active": 23,
-    "cves_total": 2,
+    "cves_total": 0,
     "llm_provider": "ollama",
-    "llm_rejected": 1,
+    "llm_rejected": 0,
     "argos_version": "2.0.0"
   }
 }
