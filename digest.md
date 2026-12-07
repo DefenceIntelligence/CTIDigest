@@ -1,87 +1,75 @@
-# 🛡️ ARGOS CTI Digest — 6 décembre 2026
+# 🛡️ ARGOS CTI Digest — 7 décembre 2026
 
-> Généré le 06/12/2026 à 03:01 UTC  ·  40 items analysés  ·  11 sélectionnés  ·  23 sources actives
+> Généré le 07/12/2026 à 03:00 UTC  ·  39 items analysés  ·  9 sélectionnés  ·  23 sources actives
 
 ---
 
 ## 🔴 Vulnérabilités critiques
 
-### [Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks](https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html)
-**Source :** The Hacker News  **Publié :** 05/12/2026 16:34 UTC  **CVE :** `CVE-2026-58072`
-`cve` `malware` `vulnerability`
-Le Centre canadien de la sécurité des télécommunications a prévenu que deux vulnérabilités de Veeam et OpenEMR exploitées actuellement ont été corrigées dans la version 9.3.0.35057.
-
----
-
-### [CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation](https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html)
-**Source :** The Hacker News  **Publié :** 05/12/2026 11:21 UTC  **CVE :** `CVE-2026-80325`
-`cve` `vulnerability`
-The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7,
-
----
+*Aucune vulnérabilité critique détectée dans la fenêtre de 24h.*
 
 ## 🟠 Campagnes & groupes actifs
 
-### [ADEENA (via OdiCE)](https://frenchbreaches.com/alertes/adeena-via-odice-mxb28depnqzbxcq2wy)
-**Source :** FrenchBreaches  **Publié :** 06/12/2026 00:41 UTC
-`malware`
-ADEENA a été piratée et des données personnelles de bénéficiaires potentiels de primes d'isolation thermique pourraient être exposées.
+### [Couleurs Tropiques (via Arobases)](https://frenchbreaches.com/alertes/couleurs-tropiques-via-arobases-mxciu2valuzv0tqscf)
+**Source :** FrenchBreaches  **Publié :** 07/12/2026 01:16 UTC
+`malware` `ransomware`
+Couleur Tropiques a été piratée et 634 Mo de données des clients en ligne ont été divulguées.
 
 ---
 
-### [OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing](https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html)
-**Source :** The Hacker News  **Publié :** 05/12/2026 23:42 UTC
-`malware` `vulnerability`
-OpenAI et Anthropic ont découvert des faiblesses cryptographiques dans leurs modèles d'IA, affectant certaines technologies du web selon un avertissement gouvernemental américain.
+### [Educagri](https://frenchbreaches.com/alertes/educagri-mxcfv6op4ki3a707k7e)
+**Source :** FrenchBreaches  **Publié :** 06/12/2026 23:52 UTC
+`breach` `malware`
+Educagri, une institution agricole française, a été victime d’une fuite de données personnelles de plus de 101 000 individus.
 
 ---
 
-### [Hotelnet](https://frenchbreaches.com/alertes/hotelnet-mxaxuxg8zoxxhjadd3)
-**Source :** FrenchBreaches  **Publié :** 05/12/2026 22:41 UTC
-`malware`
-Des voyageurs sont ciblés par des arnaques sur WhatsApp après le piratage de Hotelnet, invités à confirmer leurs réservations ou à effectuer des paiements.
+### [Ma Cave à Vin](https://frenchbreaches.com/alertes/ma-cave-vin-mxcejjl7cyys00d1715)
+**Source :** FrenchBreaches  **Publié :** 06/12/2026 23:16 UTC
+`breach` `malware`
+Ma Cave à Vin a été piratée et les informations de plus de 91 000 clients pourraient être compromises.
 
 ---
 
-### [D-EDGE](https://frenchbreaches.com/alertes/d-edge-mxaxtm70xpo0booj2jp)
-**Source :** FrenchBreaches  **Publié :** 05/12/2026 22:36 UTC
+### [🏴‍☠️ Emperador has just published a new victim : Nestle](https://www.ransomware.live/id/TmVzdGxlQGVtcGVyYWRvcg)
+**Source :** Ransomware.live News  **Publié :** 06/12/2026 21:51 UTC
 `malware`
-Des données d'hôteliers sont fuitées après une cyberattaque contre D-EDGE, filiale du groupe Accor, exposant les voyageurs à des escroqueries.
+Nestlé, une entreprise mondiale, a été victime d’un piratage qui a compromis des données personnelles de 987 909 employés et plus.
 
 ---
 
-### [🏴‍☠️ Lamashtu has just published a new victim : Mudajaya Group Berhad](https://www.ransomware.live/id/TXVkYWpheWEgR3JvdXAgQmVyaGFkQGxhbWFzaHR1)
-**Source :** Ransomware.live News  **Publié :** 05/12/2026 19:40 UTC
-`malware`
-Lamashtu a piraté la société malaysienne Mudajaya Group Berhad, impliquée dans le secteur de la construction et des infrastructures.
+### [🏴‍☠️ Vexy ransomware has just published a new victim : Unknown - Spain](https://www.ransomware.live/id/VW5rbm93biAtIFNwYWluQFZleHkgUmFuc29td2FyZQ)
+**Source :** Ransomware.live News  **Publié :** 06/12/2026 21:03 UTC
+`ransomware`
+Des données non liées à une entreprise ou une organisation ont été victimes du ransomware Vexy.
 
 ---
 
-### [Un Jour un Homme (via Arobases)](https://frenchbreaches.com/alertes/un-jour-un-homme-via-arobases-mxao8x0ohagbyc7yrmw)
-**Source :** FrenchBreaches  **Publié :** 05/12/2026 18:11 UTC
-`malware`
-Plus de 37 000 adresses e-mail sont exposées après le piratage d'Arobases, boutique en ligne spécialisée dans les produits pour hommes.
+### [🏴‍☠️ Vexy ransomware has just published a new victim : Unknown - Belgium](https://www.ransomware.live/id/VW5rbm93biAtIEJlbGdpdW1AVmV4eSBSYW5zb213YXJl)
+**Source :** Ransomware.live News  **Publié :** 06/12/2026 21:02 UTC
+`ransomware`
+Le ransomware Vexy a piraté un utilisateur inconnu en Belgique et a divulgué des données non liées à une organisation.
 
 ---
 
 ## 📖 Top 3 à lire
 
-### 1. [Beauty Success](https://frenchbreaches.com/alertes/beauty-success-mxan7aj43mmofkfhzw6)
-**Source :** FrenchBreaches  **Publié :** 05/12/2026 17:42 UTC  **Score :** 25
+### 1. [Université de Brest (UBO)](https://frenchbreaches.com/alertes/universit-de-brest-ubo-mxcipaefdrzci5k7hcb)
+**Source :** FrenchBreaches  **Publié :** 07/12/2026 01:12 UTC  **Score :** 25
 `breach`
-Beauty Success a potentiellement compromis les données personnelles de près de 2 000 clients après une fuite de données attribuée à un cybercriminel.
+L’Université de Brest a été victime d’une fuite de données personnelles de plus de 30 000 étudiants.
 
-### 2. [GL.iNet admits using reverse shells on routers during breach response](https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/)
-**Source :** Bleeping Computer  **Publié :** 05/12/2026 10:05 UTC  **Score :** 25
-`breach`
-GL.iNet a reconnu avoir utilisé des reverse shells sur les routeurs clients pendant la réponse au piratage de novembre, utilisant une adresse IP précédemment signalée comme suspecte.
+### 2. [ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers](https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/)
+**Source :** Bleeping Computer  **Publié :** 06/12/2026 16:27 UTC  **Score :** 25
+`breach` `cve` `vulnerability`
+ArtexPot, un honeypot open-source, a exploité une faille dans ARTEX AI pour pirater l’attaqueur et compromettre son environnement.
 
-### 3. [🏴‍☠️ Interlock has just published a new victim : Cleveland Independent School District](https://www.ransomware.live/id/Q2xldmVsYW5kIEluZGVwZW5kZW50IFNjaG9vbCBEaXN0cmljdEBpbnRlcmxvY2s)
-**Source :** Ransomware.live News  **Publié :** 05/12/2026 16:35 UTC  **Score :** 20
+### 3. [Liberty Mutual investigates data breach after hackers email customers](https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/)
+**Source :** Bleeping Computer  **Publié :** 06/12/2026 16:01 UTC  **Score :** 25
 `breach`
-Le district scolaire indépendant de Cleveland a été compromise malgré l'opportunité d'une résolution pacifique. Sa cupidité a exposé ses élèves et compromis sa réputation.
+Liberty Mutual enquête sur un éventuel breaching de données après qu’un groupe de rançon logicielle a contacté des clients avec des preuves prétendues d’une fuite de leurs informations personnelles.
 
 ---
 
 *ARGOS CTI Digest · Defence Intelligence · [defintelligence.fr](https://defintelligence.fr)*  
-*Archivé dans `/archive/2026-12/digest-2026-12-06.md`*
+*Archivé dans `/archive/2026-12/digest-2026-12-07.md`*
