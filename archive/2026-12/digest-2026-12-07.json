@@ -1,0 +1,157 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T03:00:52.803886+00:00",
+  "github": {},
+  "sections": {
+    "vulnerabilities": [],
+    "campaigns": [
+      {
+        "guid": "ac94b09ed34ebbb5",
+        "title": "Couleurs Tropiques (via Arobases)",
+        "url": "https://frenchbreaches.com/alertes/couleurs-tropiques-via-arobases-mxciu2valuzv0tqscf",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "malware",
+          "ransomware"
+        ],
+        "summary": "Couleur Tropiques a été piratée et 634 Mo de données des clients en ligne ont été divulguées.",
+        "published_at": "2026-12-07T01:16:00",
+        "score": 17
+      },
+      {
+        "guid": "3c888785feac6dc4",
+        "title": "Educagri",
+        "url": "https://frenchbreaches.com/alertes/educagri-mxcfv6op4ki3a707k7e",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach",
+          "malware"
+        ],
+        "summary": "Educagri, une institution agricole française, a été victime d’une fuite de données personnelles de plus de 101 000 individus.",
+        "published_at": "2026-12-06T23:52:00",
+        "score": 37
+      },
+      {
+        "guid": "4fa4a5dfc6de7251",
+        "title": "Ma Cave à Vin",
+        "url": "https://frenchbreaches.com/alertes/ma-cave-vin-mxcejjl7cyys00d1715",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach",
+          "malware"
+        ],
+        "summary": "Ma Cave à Vin a été piratée et les informations de plus de 91 000 clients pourraient être compromises.",
+        "published_at": "2026-12-06T23:16:00",
+        "score": 37
+      },
+      {
+        "guid": "429400e7794f96b4",
+        "title": "🏴‍☠️ Emperador has just published a new victim : Nestle",
+        "url": "https://www.ransomware.live/id/TmVzdGxlQGVtcGVyYWRvcg",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "Nestlé, une entreprise mondiale, a été victime d’un piratage qui a compromis des données personnelles de 987 909 employés et plus.",
+        "published_at": "2026-12-06T21:51:58",
+        "score": 12
+      },
+      {
+        "guid": "bcf41031ac98eb10",
+        "title": "🏴‍☠️ Vexy ransomware has just published a new victim : Unknown - Spain",
+        "url": "https://www.ransomware.live/id/VW5rbm93biAtIFNwYWluQFZleHkgUmFuc29td2FyZQ",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "ransomware"
+        ],
+        "summary": "Des données non liées à une entreprise ou une organisation ont été victimes du ransomware Vexy.",
+        "published_at": "2026-12-06T21:03:14",
+        "score": 0
+      },
+      {
+        "guid": "16e12daaa804faf6",
+        "title": "🏴‍☠️ Vexy ransomware has just published a new victim : Unknown - Belgium",
+        "url": "https://www.ransomware.live/id/VW5rbm93biAtIEJlbGdpdW1AVmV4eSBSYW5zb213YXJl",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "ransomware"
+        ],
+        "summary": "Le ransomware Vexy a piraté un utilisateur inconnu en Belgique et a divulgué des données non liées à une organisation.",
+        "published_at": "2026-12-06T21:02:54",
+        "score": 0
+      }
+    ],
+    "top_reads": [
+      {
+        "guid": "8837dc3115c7445a",
+        "title": "Université de Brest (UBO)",
+        "url": "https://frenchbreaches.com/alertes/universit-de-brest-ubo-mxcipaefdrzci5k7hcb",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach"
+        ],
+        "summary": "L’Université de Brest a été victime d’une fuite de données personnelles de plus de 30 000 étudiants.",
+        "published_at": "2026-12-07T01:12:00",
+        "score": 25,
+        "rank": 1
+      },
+      {
+        "guid": "5bd93664aaee8f9b",
+        "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+        "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+        "source": "Bleeping Computer",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach",
+          "cve",
+          "vulnerability"
+        ],
+        "summary": "ArtexPot, un honeypot open-source, a exploité une faille dans ARTEX AI pour pirater l’attaqueur et compromettre son environnement.",
+        "published_at": "2026-12-06T16:27:55",
+        "score": 25,
+        "rank": 2
+      },
+      {
+        "guid": "b355d6203b322917",
+        "title": "Liberty Mutual investigates data breach after hackers email customers",
+        "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+        "source": "Bleeping Computer",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach"
+        ],
+        "summary": "Liberty Mutual enquête sur un éventuel breaching de données après qu’un groupe de rançon logicielle a contacté des clients avec des preuves prétendues d’une fuite de leurs informations personnelles.",
+        "published_at": "2026-12-06T16:01:30",
+        "score": 25,
+        "rank": 3
+      }
+    ]
+  },
+  "meta": {
+    "items_analyzed": 39,
+    "items_selected": 9,
+    "window_hours": 24,
+    "sources_active": 23,
+    "cves_total": 0,
+    "llm_provider": "ollama",
+    "llm_rejected": 0,
+    "argos_version": "2.0.0"
+  }
+}
