@@ -1,75 +1,115 @@
-# 🛡️ ARGOS CTI Digest — 7 décembre 2026
+# 🛡️ ARGOS CTI Digest — 8 décembre 2026
 
-> Généré le 07/12/2026 à 03:00 UTC  ·  39 items analysés  ·  9 sélectionnés  ·  23 sources actives
+> Généré le 08/12/2026 à 03:01 UTC  ·  114 items analysés  ·  15 sélectionnés  ·  23 sources actives
 
 ---
 
 ## 🔴 Vulnérabilités critiques
 
-*Aucune vulnérabilité critique détectée dans la fenêtre de 24h.*
+### [TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution](https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html)
+**Source :** The Hacker News  **Publié :** 07/12/2026 18:26 UTC  **CVE :** `CVE-2026-125690`
+`cve` `patch` `vulnerability`
+TeamViewer a publié des mises à jour de sécurité pour corriger une vulnérabilité critique (CVE-2026-125690) pouvant permettre l'exécution de code sur des appareils par un attaquant.
+
+---
+
+### [Linux corrige une faille de pare-feu vieille de 20 ans](https://www.zataz.com/linux-corrige-une-faille-de-pare-feu-vieille-de-20-ans/)
+**Source :** ZATAZ  **Publié :** 07/12/2026 12:58 UTC  **CVE :** `CVE-2026-139281`
+`cve`
+Linux a corrigé une vulnérabilité ancienne (CVE-2026-139281) permettant de contourner le pare-feu via IPv6.
+
+---
+
+### [New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available](https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html)
+**Source :** The Hacker News  **Publié :** 07/12/2026 11:46 UTC  **CVE :** `CVE-2026-145693`
+`cve` `vulnerability`
+Microsoft Exchange est affecté par une faille non patchée (CVE-2026-145693) exploitable par des emails malveillants.
+
+---
+
+### [Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned](https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html)
+**Source :** The Hacker News  **Publié :** 07/12/2026 11:12 UTC  **CVE :** `CVE-2026-129817`
+`cve` `malware` `vulnerability`
+Apache a signalé une vulnérabilité critique (CVE-2026-129817) dans Submarine pouvant contester les restrictions d'accès API.
+
+---
+
+### [CISA warns of Microsoft Azure vulnerability exploited in attacks](https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/)
+**Source :** Bleeping Computer  **Publié :** 07/12/2026 04:34 UTC  **CVE :** `CVE-2026-139934`
+`cve` `vulnerability`
+CISA a alerté sur une vulnérabilité Microsoft Azure exploitée pour voler des identifiants API (CVE-2026-139934).
+
+---
+
+### [CISA warns of actively exploited Microsoft Azure vulnerability](https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/)
+**Source :** Bleeping Computer  **Publié :** 07/12/2026 04:34 UTC  **CVE :** `CVE-2026-139934`
+`cve` `vulnerability`
+CISA a recommandé d'atténuer une vulnérabilité Microsoft Azure exploitée pour voler des identifiants API (CVE-2026-139934).
+
+---
 
 ## 🟠 Campagnes & groupes actifs
 
-### [Couleurs Tropiques (via Arobases)](https://frenchbreaches.com/alertes/couleurs-tropiques-via-arobases-mxciu2valuzv0tqscf)
-**Source :** FrenchBreaches  **Publié :** 07/12/2026 01:16 UTC
-`malware` `ransomware`
-Couleur Tropiques a été piratée et 634 Mo de données des clients en ligne ont été divulguées.
-
----
-
-### [Educagri](https://frenchbreaches.com/alertes/educagri-mxcfv6op4ki3a707k7e)
-**Source :** FrenchBreaches  **Publié :** 06/12/2026 23:52 UTC
-`breach` `malware`
-Educagri, une institution agricole française, a été victime d’une fuite de données personnelles de plus de 101 000 individus.
-
----
-
-### [Ma Cave à Vin](https://frenchbreaches.com/alertes/ma-cave-vin-mxcejjl7cyys00d1715)
-**Source :** FrenchBreaches  **Publié :** 06/12/2026 23:16 UTC
-`breach` `malware`
-Ma Cave à Vin a été piratée et les informations de plus de 91 000 clients pourraient être compromises.
-
----
-
-### [🏴‍☠️ Emperador has just published a new victim : Nestle](https://www.ransomware.live/id/TmVzdGxlQGVtcGVyYWRvcg)
-**Source :** Ransomware.live News  **Publié :** 06/12/2026 21:51 UTC
+### [Selvi & Cie](https://frenchbreaches.com/alertes/selvi-cie-mxdw73hxk1dww8xzb48)
+**Source :** FrenchBreaches  **Publié :** 08/12/2026 00:17 UTC
 `malware`
-Nestlé, une entreprise mondiale, a été victime d’un piratage qui a compromis des données personnelles de 987 909 employés et plus.
+Selvi & Cie a été victime d'une cyberattaque présumée, des dossiers clients et documents financiers ont été dérobés.
 
 ---
 
-### [🏴‍☠️ Vexy ransomware has just published a new victim : Unknown - Spain](https://www.ransomware.live/id/VW5rbm93biAtIFNwYWluQFZleHkgUmFuc29td2FyZQ)
-**Source :** Ransomware.live News  **Publié :** 06/12/2026 21:03 UTC
-`ransomware`
-Des données non liées à une entreprise ou une organisation ont été victimes du ransomware Vexy.
+### [AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets](https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html)
+**Source :** The Hacker News  **Publié :** 07/12/2026 23:20 UTC
+`apt` `breach` `malware`
+Un attaquant a utilisé une IA pour compromettre les serveurs Apereo CAS, volant environ 9 000 secrets d'authentification multifactorielle.
 
 ---
 
-### [🏴‍☠️ Vexy ransomware has just published a new victim : Unknown - Belgium](https://www.ransomware.live/id/VW5rbm93biAtIEJlbGdpdW1AVmV4eSBSYW5zb213YXJl)
-**Source :** Ransomware.live News  **Publié :** 06/12/2026 21:02 UTC
-`ransomware`
-Le ransomware Vexy a piraté un utilisateur inconnu en Belgique et a divulgué des données non liées à une organisation.
+### [🏴‍☠️ 2027 dataleaks has just published a new victim : Cabrini Health Australia](https://www.ransomware.live/id/Q2FicmluaSBIZWFsdGggQXVzdHJhbGlhQDIwMjcgRGF0YWxlYWtz)
+**Source :** Ransomware.live News  **Publié :** 07/12/2026 21:53 UTC
+`malware`
+2027 dataleaks a révélé des données personnelles de Cabrini Health Australia, exposant des informations sur patients et employés.
+
+---
+
+### [🏴‍☠️ 2027 dataleaks has just published a new victim : Mind Australia](https://www.ransomware.live/id/TWluZCBBdXN0cmFsaWFAMjAyNyBEYXRhbGVha3M)
+**Source :** Ransomware.live News  **Publié :** 07/12/2026 21:53 UTC
+`cve` `malware` `vulnerability`
+2027 dataleaks a publié des données sensibles de Mind Australia, mettant à jour les informations de clients et employés du groupe.
+
+---
+
+### [🏴‍☠️ 2027 dataleaks has just published a new victim : Regis Healthcare](https://www.ransomware.live/id/UmVnaXMgSGVhbHRoY2FyZUAyMDI3IERhdGFsZWFrcw)
+**Source :** Ransomware.live News  **Publié :** 07/12/2026 21:52 UTC
+`breach` `cve` `malware` `vulnerability`
+Regis Healthcare a été victime d'une fuite de données exposant des informations personnelles sur 11,888 utilisateurs et 16,193 employés.
+
+---
+
+### [🏴‍☠️ 2027 dataleaks has just published a new victim : 4Cyte Pathology](https://www.ransomware.live/id/NEN5dGUgUGF0aG9sb2d5QDIwMjcgRGF0YWxlYWtz)
+**Source :** Ransomware.live News  **Publié :** 07/12/2026 21:51 UTC
+`cve` `malware`
+4Cyte Pathology a subi une fuite de données personnelles sur ses employés et des informations de laboratoire concernant 11,504 cas.
 
 ---
 
 ## 📖 Top 3 à lire
 
-### 1. [Université de Brest (UBO)](https://frenchbreaches.com/alertes/universit-de-brest-ubo-mxcipaefdrzci5k7hcb)
-**Source :** FrenchBreaches  **Publié :** 07/12/2026 01:12 UTC  **Score :** 25
+### 1. [UN Refugee Agency says 660,000 impacted by data breach](https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees)
+**Source :** The Record  **Publié :** 07/12/2026 16:22 UTC  **Score :** 35
 `breach`
-L’Université de Brest a été victime d’une fuite de données personnelles de plus de 30 000 étudiants.
+660,000 personnes sont touchées par une fuite de données chez l'Agence des Nations unies pour les réfugiés.
 
-### 2. [ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers](https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/)
-**Source :** Bleeping Computer  **Publié :** 06/12/2026 16:27 UTC  **Score :** 25
+### 2. [Clinique de Bizet](https://frenchbreaches.com/alertes/clinique-de-bizet-mxdl5svrplpjg9iziy)
+**Source :** FrenchBreaches  **Publié :** 07/12/2026 19:08 UTC  **Score :** 25
+`breach`
+La clinique Bizet en France est confrontée à un incident informatique majeur affectant son fonctionnement opérationnel.
+
+### 3. [Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach](https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/)
+**Source :** Bleeping Computer  **Publié :** 07/12/2026 17:15 UTC  **Score :** 25
 `breach` `cve` `vulnerability`
-ArtexPot, un honeypot open-source, a exploité une faille dans ARTEX AI pour pirater l’attaqueur et compromettre son environnement.
-
-### 3. [Liberty Mutual investigates data breach after hackers email customers](https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/)
-**Source :** Bleeping Computer  **Publié :** 06/12/2026 16:01 UTC  **Score :** 25
-`breach`
-Liberty Mutual enquête sur un éventuel breaching de données après qu’un groupe de rançon logicielle a contacté des clients avec des preuves prétendues d’une fuite de leurs informations personnelles.
+NHN Cloud a confirmé une fuite de données liée à des failles dans les pilotes NVIDIA GPU exploitées par des hackers.
 
 ---
 
 *ARGOS CTI Digest · Defence Intelligence · [defintelligence.fr](https://defintelligence.fr)*  
-*Archivé dans `/archive/2026-12/digest-2026-12-07.md`*
+*Archivé dans `/archive/2026-12/digest-2026-12-08.md`*
