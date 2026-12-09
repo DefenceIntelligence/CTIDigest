@@ -1,264 +1,304 @@
 {
   "schema_version": "1.0",
-  "date": "2026-12-08",
-  "generated_at": "2026-12-08T03:01:23.291781+00:00",
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T03:01:36.308686+00:00",
   "github": {},
   "sections": {
     "vulnerabilities": [
       {
-        "guid": "35b0cec5a61168bf",
-        "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
-        "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
-        "source": "The Hacker News",
-        "category": "Général",
+        "guid": "35552065aceb990a",
+        "title": "Hitachi Energy RTU500 series CMU",
+        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03",
+        "source": "CISA Advisories",
+        "category": "Vulnérabilités",
         "cve": [
-          "CVE-2026-125690"
+          "CVE-2026-41080",
+          "CVE-2026-124754",
+          "CVE-2026-86143",
+          "CVE-2026-66046",
+          "CVE-2026-113351",
+          "CVE-2026-77214",
+          "CVE-2026-102633",
+          "CVE-2026-86138",
+          "CVE-2026-115506",
+          "CVE-2026-10765"
         ],
         "tags": [
           "cve",
-          "patch",
           "vulnerability"
         ],
-        "summary": "TeamViewer a publié des mises à jour de sécurité pour corriger une vulnérabilité critique (CVE-2026-125690) pouvant permettre l'exécution de code sur des appareils par un attaquant.",
-        "published_at": "2026-12-07T18:26:26",
-        "score": 20
+        "summary": "Hitachi Energy est conscient de vulnérabilités affectant certaines versions de son produit RTU500. Ces vulnérabilités peuvent compromettre la confidentialité, l'intégrité et l'availability du produit.",
+        "published_at": "2026-12-08T12:00:00",
+        "score": 15
       },
       {
-        "guid": "0afbe99394d22af4",
-        "title": "Linux corrige une faille de pare-feu vieille de 20 ans",
-        "url": "https://www.zataz.com/linux-corrige-une-faille-de-pare-feu-vieille-de-20-ans/",
-        "source": "ZATAZ",
-        "category": "Général",
+        "guid": "40281193ab0c94be",
+        "title": "Siemens Industrial Edge",
+        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06",
+        "source": "CISA Advisories",
+        "category": "Vulnérabilités",
         "cve": [
-          "CVE-2026-139281"
+          "CVE-2026-113425",
+          "CVE-2026-121810",
+          "CVE-2026-123634",
+          "CVE-2026-123633",
+          "CVE-2026-123007"
         ],
         "tags": [
           "cve"
         ],
-        "summary": "Linux a corrigé une vulnérabilité ancienne (CVE-2026-139281) permettant de contourner le pare-feu via IPv6.",
-        "published_at": "2026-12-07T12:58:24",
-        "score": 20
+        "summary": "Siemens évalue les impacts des vulnérabilités NGINX2Root sur son produit Industrial Edge. Des mesures de mitigation sont recommandées, et des mises à jour seront fournies.",
+        "published_at": "2026-12-08T12:00:00",
+        "score": 15
       },
       {
-        "guid": "026434c11a935dc5",
-        "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
-        "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
-        "source": "The Hacker News",
-        "category": "Général",
+        "guid": "06b0b4bf2adf0612",
+        "title": "Schneider Electric Oracle Java SE and OpenJDK",
+        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04",
+        "source": "CISA Advisories",
+        "category": "Vulnérabilités",
         "cve": [
-          "CVE-2026-145693"
+          "CVE-2026-114938"
         ],
         "tags": [
-          "cve",
-          "vulnerability"
-        ],
-        "summary": "Microsoft Exchange est affecté par une faille non patchée (CVE-2026-145693) exploitable par des emails malveillants.",
-        "published_at": "2026-12-07T11:46:21",
-        "score": 20
-      },
-      {
-        "guid": "152594a1126fcbc1",
-        "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
-        "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
-        "source": "The Hacker News",
-        "category": "Général",
-        "cve": [
-          "CVE-2026-129817"
-        ],
-        "tags": [
+          "breach",
           "cve",
           "malware",
           "vulnerability"
         ],
-        "summary": "Apache a signalé une vulnérabilité critique (CVE-2026-129817) dans Submarine pouvant contester les restrictions d'accès API.",
-        "published_at": "2026-12-07T11:12:14",
-        "score": 32
+        "summary": "Schneider Electric est informé d'une vulnérabilité (Java4Shell) affectant certaines versions de l'environnement Java, y compris Oracle Java SE et OpenJDK. La cyberdéfense du groupe est en cours d'évaluation.",
+        "published_at": "2026-12-08T12:00:00",
+        "score": 47
       },
       {
-        "guid": "c612439d659e4ef6",
-        "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
-        "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
-        "source": "Bleeping Computer",
-        "category": "Général",
+        "guid": "3b8dcd5851e30e2f",
+        "title": "Siemens Industrial Edge Management Pro/Virtual",
+        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07",
+        "source": "CISA Advisories",
+        "category": "Vulnérabilités",
         "cve": [
-          "CVE-2026-139934"
+          "CVE-2026-114938"
         ],
         "tags": [
           "cve",
           "vulnerability"
         ],
-        "summary": "CISA a alerté sur une vulnérabilité Microsoft Azure exploitée pour voler des identifiants API (CVE-2026-139934).",
-        "published_at": "2026-12-07T04:34:17",
-        "score": 20
+        "summary": "Siemens évalue les impacts de la vulnérabilité Java4Shell sur son produit Industrial Edge Management. Des mesures de mitigation sont recommandées, et des mises à jour seront fournies.",
+        "published_at": "2026-12-08T12:00:00",
+        "score": 15
       },
       {
-        "guid": "f0e0b488ab7a40ed",
-        "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
-        "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
-        "source": "Bleeping Computer",
-        "category": "Général",
+        "guid": "ec37fe8976845335",
+        "title": "CEFALY Connected",
+        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01",
+        "source": "CISA Advisories",
+        "category": "Vulnérabilités",
         "cve": [
-          "CVE-2026-139934"
+          "CVE-2026-3414"
         ],
         "tags": [
           "cve",
           "vulnerability"
         ],
-        "summary": "CISA a recommandé d'atténuer une vulnérabilité Microsoft Azure exploitée pour voler des identifiants API (CVE-2026-139934).",
-        "published_at": "2026-12-07T04:34:17",
+        "summary": "La version actuelle de CEFALY Connected est vulnérable. Une attaque réussie pourrait permettre à l'attaquant soit de prendre le contrôle de la connexion, soit d'imposter un appareil légitime.",
+        "published_at": "2026-12-08T12:00:00",
+        "score": 15
+      },
+      {
+        "guid": "3277f363c76fa314",
+        "title": "Siemens Desigo CC, Siveillance Control",
+        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
+        "source": "CISA Advisories",
+        "category": "Vulnérabilités",
+        "cve": [
+          "CVE-2026-114938"
+        ],
+        "tags": [
+          "cve",
+          "malware",
+          "patch",
+          "vulnerability"
+        ],
+        "summary": "Siemens évalue les impacts de la vulnérabilité Java4Shell sur son produit Desigo CC. Les utilisateurs sont recommandés d'examiner leur configuration et mettre à jour leur système si nécessaire.",
+        "published_at": "2026-12-08T12:00:00",
+        "score": 27
+      },
+      {
+        "guid": "59d6fd03f63222c7",
+        "title": "Siemens Mendix OIDC Provider",
+        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08",
+        "source": "CISA Advisories",
+        "category": "Vulnérabilités",
+        "cve": [
+          "CVE-2026-124981"
+        ],
+        "tags": [
+          "cve",
+          "vulnerability"
+        ],
+        "summary": "Siemens a publié de nouvelles versions pour son produit Mendix OIDC Provider en raison d'une vulnérabilité dans le vérificateur de jeton. Les utilisateurs sont recommandés de mettre à jour leur système.",
+        "published_at": "2026-12-08T12:00:00",
+        "score": 15
+      },
+      {
+        "guid": "cdd942e28dad50db",
+        "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+        "url": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [
+          "CVE-2026-143532"
+        ],
+        "tags": [
+          "cve",
+          "vulnerability"
+        ],
+        "summary": "Le noyau Linux a signalé 2300 vulnérabilités en deux semaines, y compris une vulnérabilité de hijacking TCP port illicite depuis neuf ans.",
+        "published_at": "2026-12-08T16:50:18",
         "score": 20
       }
     ],
     "campaigns": [
       {
-        "guid": "ae4ec734f91a2d64",
-        "title": "Selvi & Cie",
-        "url": "https://frenchbreaches.com/alertes/selvi-cie-mxdw73hxk1dww8xzb48",
+        "guid": "2b1aa07a63daa438",
+        "title": "Familywall",
+        "url": "https://frenchbreaches.com/alertes/familywall-mxf42zoppqhr61ujsk",
         "source": "FrenchBreaches",
         "category": "Général",
         "cve": [],
         "tags": [
           "malware"
         ],
-        "summary": "Selvi & Cie a été victime d'une cyberattaque présumée, des dossiers clients et documents financiers ont été dérobés.",
-        "published_at": "2026-12-08T00:17:00",
+        "summary": "Des données personnelles de millions de familles pourraient être compromises après un piratage prétendu d'FamilyWall, une application française permettant le partage de photos.",
+        "published_at": "2026-12-08T20:44:00",
         "score": 17
       },
       {
-        "guid": "86335e692de5ac1b",
-        "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
-        "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+        "guid": "2a73e8ce3004db1d",
+        "title": "🏴‍☠️ Braincipher has just published a new victim : allenandallen.com",
+        "url": "https://www.ransomware.live/id/YWxsZW5hbmRhbGxlbi5jb21AQnJhaW5DaXBoZXI",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "Des informations vérifiées sur allenandallen.com ne sont pas disponibles. Allen &amp; Allen est un nom courant dans divers secteurs et pays, donc son exactitude n'est pas confirmée.",
+        "published_at": "2026-12-08T19:51:45",
+        "score": 12
+      },
+      {
+        "guid": "9c5273703787d3e0",
+        "title": "🏴‍☠️ Braincipher has just published a new victim : wcb.ns.ca",
+        "url": "https://www.ransomware.live/id/d2NiLm5zLmNhQEJyYWluQ2lwaGVy",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "WCB.ns.ca, le site du Workers’ Compensation Board de Nouvelle-Écosse en Canada, a été victime d'une cyberattaque.",
+        "published_at": "2026-12-08T19:51:08",
+        "score": 12
+      },
+      {
+        "guid": "866ad3037c1d7073",
+        "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
+        "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
         "source": "The Hacker News",
         "category": "Général",
         "cve": [],
         "tags": [
-          "apt",
           "breach",
           "malware"
         ],
-        "summary": "Un attaquant a utilisé une IA pour compromettre les serveurs Apereo CAS, volant environ 9 000 secrets d'authentification multifactorielle.",
-        "published_at": "2026-12-07T23:20:04",
+        "summary": "Fortra a révoqué tous les clés de licence Cobalt Strike après un incident perçu comme une attaque guidée par l'IA.",
+        "published_at": "2026-12-08T19:01:48",
         "score": 37
       },
       {
-        "guid": "c9d58a3acead7c0d",
-        "title": "🏴‍☠️ 2027 dataleaks has just published a new victim : Cabrini Health Australia",
-        "url": "https://www.ransomware.live/id/Q2FicmluaSBIZWFsdGggQXVzdHJhbGlhQDIwMjcgRGF0YWxlYWtz",
+        "guid": "acc4367a1d9f9310",
+        "title": "🏴‍☠️ Braincipher has just published a new victim : grandviewkids.ca",
+        "url": "https://www.ransomware.live/id/Z3JhbmR2aWV3a2lkcy5jYUBCcmFpbkNpcGhlcg",
         "source": "Ransomware.live News",
         "category": "Ransomware",
         "cve": [],
         "tags": [
           "malware"
         ],
-        "summary": "2027 dataleaks a révélé des données personnelles de Cabrini Health Australia, exposant des informations sur patients et employés.",
-        "published_at": "2026-12-07T21:53:34",
+        "summary": "Aucune information fiable n'est disponible sur le site grandviewkids.ca.",
+        "published_at": "2026-12-08T18:55:29",
         "score": 12
       },
       {
-        "guid": "d161a4218c550c19",
-        "title": "🏴‍☠️ 2027 dataleaks has just published a new victim : Mind Australia",
-        "url": "https://www.ransomware.live/id/TWluZCBBdXN0cmFsaWFAMjAyNyBEYXRhbGVha3M",
+        "guid": "352952014b909331",
+        "title": "🏴‍☠️ Braincipher has just published a new victim : cgmh.on.ca",
+        "url": "https://www.ransomware.live/id/Y2dtaC5vbi5jYUBCcmFpbkNpcGhlcg",
         "source": "Ransomware.live News",
         "category": "Ransomware",
         "cve": [],
         "tags": [
-          "cve",
-          "malware",
-          "vulnerability"
-        ],
-        "summary": "2027 dataleaks a publié des données sensibles de Mind Australia, mettant à jour les informations de clients et employés du groupe.",
-        "published_at": "2026-12-07T21:53:00",
-        "score": 12
-      },
-      {
-        "guid": "e83e00d4e9fc6576",
-        "title": "🏴‍☠️ 2027 dataleaks has just published a new victim : Regis Healthcare",
-        "url": "https://www.ransomware.live/id/UmVnaXMgSGVhbHRoY2FyZUAyMDI3IERhdGFsZWFrcw",
-        "source": "Ransomware.live News",
-        "category": "Ransomware",
-        "cve": [],
-        "tags": [
-          "breach",
-          "cve",
-          "malware",
-          "vulnerability"
-        ],
-        "summary": "Regis Healthcare a été victime d'une fuite de données exposant des informations personnelles sur 11,888 utilisateurs et 16,193 employés.",
-        "published_at": "2026-12-07T21:52:26",
-        "score": 32
-      },
-      {
-        "guid": "8875306332df5806",
-        "title": "🏴‍☠️ 2027 dataleaks has just published a new victim : 4Cyte Pathology",
-        "url": "https://www.ransomware.live/id/NEN5dGUgUGF0aG9sb2d5QDIwMjcgRGF0YWxlYWtz",
-        "source": "Ransomware.live News",
-        "category": "Ransomware",
-        "cve": [],
-        "tags": [
-          "cve",
           "malware"
         ],
-        "summary": "4Cyte Pathology a subi une fuite de données personnelles sur ses employés et des informations de laboratoire concernant 11,504 cas.",
-        "published_at": "2026-12-07T21:51:52",
+        "summary": "Aucune information fiable n'est disponible concernant cgmh.on.ca.",
+        "published_at": "2026-12-08T18:54:50",
         "score": 12
       }
     ],
     "top_reads": [
       {
-        "guid": "00f1a3972e2ef048",
-        "title": "UN Refugee Agency says 660,000 impacted by data breach",
-        "url": "https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees",
+        "guid": "320fe11453f9523a",
+        "title": "Australian postal service hack impacts 5 million, exposes employee salary and investment data",
+        "url": "https://therecord.media/australia-post-hacked-employee-customer-data-breached",
         "source": "The Record",
         "category": "Éditorial",
         "cve": [],
         "tags": [
           "breach"
         ],
-        "summary": "660,000 personnes sont touchées par une fuite de données chez l'Agence des Nations unies pour les réfugiés.",
-        "published_at": "2026-12-07T16:22:00",
+        "summary": "Un hack sur l'Australia Post a exposé les informations salariales et les données des comptes de retraite d'environ 5 millions d'employés.",
+        "published_at": "2026-12-08T18:08:00",
         "score": 35,
         "rank": 1
       },
       {
-        "guid": "fe71b0738fc651ca",
-        "title": "Clinique de Bizet",
-        "url": "https://frenchbreaches.com/alertes/clinique-de-bizet-mxdl5svrplpjg9iziy",
-        "source": "FrenchBreaches",
+        "guid": "8416d3af349448c5",
+        "title": "Fortra revokes all Cobalt Strike licenses after ‘AI-driven’ security incident",
+        "url": "https://therecord.media/fortra-revokes-cobalt-strike-licenses-ai-driven-incident",
+        "source": "The Record",
+        "category": "Éditorial",
+        "cve": [],
+        "tags": [
+          "breach"
+        ],
+        "summary": "Fortra a révoqué tous les clés de licence Cobalt Strike après un incident perçu comme une attaque guidée par l'IA.",
+        "published_at": "2026-12-08T13:58:00",
+        "score": 35,
+        "rank": 2
+      },
+      {
+        "guid": "0e4bc67e14c5fc8d",
+        "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
+        "url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
+        "source": "The Hacker News",
         "category": "Général",
         "cve": [],
         "tags": [
           "breach"
         ],
-        "summary": "La clinique Bizet en France est confrontée à un incident informatique majeur affectant son fonctionnement opérationnel.",
-        "published_at": "2026-12-07T19:08:00",
-        "score": 25,
-        "rank": 2
-      },
-      {
-        "guid": "dd9201068378398b",
-        "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
-        "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
-        "source": "Bleeping Computer",
-        "category": "Général",
-        "cve": [],
-        "tags": [
-          "breach",
-          "cve",
-          "vulnerability"
-        ],
-        "summary": "NHN Cloud a confirmé une fuite de données liée à des failles dans les pilotes NVIDIA GPU exploitées par des hackers.",
-        "published_at": "2026-12-07T17:15:18",
+        "summary": "Latitude.sh a suspendu ses services et demandé aux clients de renouveler leurs identifiants après un incident de sécurité.",
+        "published_at": "2026-12-08T18:20:20",
         "score": 25,
         "rank": 3
       }
     ]
   },
   "meta": {
-    "items_analyzed": 114,
-    "items_selected": 15,
+    "items_analyzed": 100,
+    "items_selected": 17,
     "window_hours": 24,
     "sources_active": 23,
-    "cves_total": 6,
+    "cves_total": 21,
     "llm_provider": "ollama",
     "llm_rejected": 0,
     "argos_version": "2.0.0"
