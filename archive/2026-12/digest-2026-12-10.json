@@ -1,0 +1,280 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T03:01:30.295047+00:00",
+  "github": {},
+  "sections": {
+    "vulnerabilities": [
+      {
+        "guid": "17ff721369682a19",
+        "title": "CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)",
+        "url": "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/",
+        "source": "Cisco Talos",
+        "category": "Éditorial",
+        "cve": [
+          "CVE-2026-142748",
+          "CVE-2026-145705"
+        ],
+        "tags": [
+          "cve",
+          "vulnerability"
+        ],
+        "summary": "Cisco Talos suit les vulnérabilités NemesIIS et IIS2Bleed patchées par Microsoft le 8 décembre 2026.",
+        "published_at": "2026-12-10T00:22:19",
+        "score": 30
+      },
+      {
+        "guid": "c9fa0febaebdcfa9",
+        "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+        "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [
+          "CVE-2026-136270"
+        ],
+        "tags": [
+          "cve",
+          "vulnerability"
+        ],
+        "summary": "Une vulnérabilité de glibc ancienne pourrait permettre l'escalade des privilèges localement sur Ubuntu et Debian, selon la mainteneure du projet.",
+        "published_at": "2026-12-09T20:24:01",
+        "score": 20
+      },
+      {
+        "guid": "923de7525d0717d6",
+        "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+        "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [
+          "CVE-2026-142748"
+        ],
+        "tags": [
+          "cve",
+          "vulnerability"
+        ],
+        "summary": "La vulnérabilité NemesIIS (CVE-2026-142748) impactant ASP.NET est exploité dans les heures suivant sa disclosure.",
+        "published_at": "2026-12-09T16:56:24",
+        "score": 20
+      },
+      {
+        "guid": "378b7517aec43ca6",
+        "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+        "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [
+          "CVE-2026-142748"
+        ],
+        "tags": [
+          "cve",
+          "patch",
+          "vulnerability"
+        ],
+        "summary": "Microsoft a corrigé un vulnérabilité critique (CVE-2026-142748) permettant une exécution de code non authentifié via une seule requête HTTP.",
+        "published_at": "2026-12-09T12:12:54",
+        "score": 20
+      },
+      {
+        "guid": "8e98339175bcff05",
+        "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+        "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
+        "source": "Bleeping Computer",
+        "category": "Général",
+        "cve": [
+          "CVE-2026-145705"
+        ],
+        "tags": [
+          "cve",
+          "malware",
+          "vulnerability"
+        ],
+        "summary": "IIS2Bleed (CVE-2026-145705) permet aux attaquants non authentifiés de voler des clés ASP.NET et gagner une exécution de code à distance.",
+        "published_at": "2026-12-09T10:52:58",
+        "score": 32
+      },
+      {
+        "guid": "fffd42eb9dc769b3",
+        "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+        "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+        "source": "Bleeping Computer",
+        "category": "Général",
+        "cve": [
+          "CVE-2026-142748"
+        ],
+        "tags": [
+          "breach",
+          "cve",
+          "malware",
+          "vulnerability"
+        ],
+        "summary": "La vulnérabilité NemesIIS expose les serveurs IIS à des attaques zero-click, permettant l'intrusion dans diverses applications ASP.NET.",
+        "published_at": "2026-12-09T04:00:37",
+        "score": 52
+      },
+      {
+        "guid": "588c1a84ab520580",
+        "title": "NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)",
+        "url": "https://isc.sans.edu/diary/rss/33592",
+        "source": "SANS ISC",
+        "category": "Vulnérabilités",
+        "cve": [],
+        "tags": [
+          "cve"
+        ],
+        "summary": "Augmentation de l'alerte Infocon à YELLOW en raison de la disponibilité complète du exploit NemesIIS.",
+        "published_at": "2026-12-09T15:34:03",
+        "score": 0
+      }
+    ],
+    "campaigns": [
+      {
+        "guid": "2a89b9dd2ff2e626",
+        "title": "🏴‍☠️ Lockbit5 has just published a new victim : formularios.intec.edu.do",
+        "url": "https://www.ransomware.live/id/Zm9ybXVsYXJpb3MuaW50ZWMuZWR1LmRvQGxvY2tiaXQ1",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "ransomware"
+        ],
+        "summary": "Lockbit5 a publié une nouvelle cible : formularios.intec.edu.do, une institution d'enseignement supérieur au Dominicain.",
+        "published_at": "2026-12-09T23:41:11",
+        "score": 0
+      },
+      {
+        "guid": "92d6e3a93cb726fd",
+        "title": "🏴‍☠️ Lockbit5 has just published a new victim : eforms.ucsd.edu",
+        "url": "https://www.ransomware.live/id/ZWZvcm1zLnVjc2QuZWR1QGxvY2tiaXQ1",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "ransomware"
+        ],
+        "summary": "Lockbit5 a ajouté eforms.ucsd.edu comme nouvelle cible, une université publique aux États-Unis.",
+        "published_at": "2026-12-09T23:40:28",
+        "score": 0
+      },
+      {
+        "guid": "407b06d5332f2750",
+        "title": "🏴‍☠️ Lockbit5 has just published a new victim : tools.bard.edu",
+        "url": "https://www.ransomware.live/id/dG9vbHMuYmFyZC5lZHVAbG9ja2JpdDU",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "ransomware"
+        ],
+        "summary": "Lockbit5 a inclus tools.bard.edu parmi ses nouvelles victimes, un réseau de collèges tertiaires de la Bard College aux États-Unis.",
+        "published_at": "2026-12-09T23:39:44",
+        "score": 0
+      },
+      {
+        "guid": "aba720646fc8f3ca",
+        "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+        "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "apt",
+          "malware"
+        ],
+        "summary": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus.\n\nThe activity, tracked by Check Point Research (CPR) under the moniker Caspian Raven, is assessed to be a Russian state-aligned operation targeting Kazakhstan, Uzbekistan, Armenia, Azerbaijan, Georgia, and Türkiye.",
+        "published_at": "2026-12-09T22:58:54",
+        "score": 17
+      },
+      {
+        "guid": "c34d390825a92f8f",
+        "title": "🏴‍☠️ Blacknevas has just published a new victim : Parolapara Elektronik Para ve Ödeme Hizmetleri A.Ş",
+        "url": "https://www.ransomware.live/id/UGFyb2xhcGFyYSBFbGVrdHJvbmlrIFBhcmEgdmUgw5ZkZW1lIEhpem1ldGxlcmkgQS7FnkBibGFja25ldmFz",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "breach",
+          "cve",
+          "malware"
+        ],
+        "summary": "Les autorités turques ont perquisitionné et saisi du matériel informatique chez la société Parolapara, tandis que le groupe hacker BlackNevas a crypté des données clés sur les serveurs ESXi et Veeam.",
+        "published_at": "2026-12-09T22:04:38",
+        "score": 32
+      },
+      {
+        "guid": "ee21720631b99f69",
+        "title": "🏴‍☠️ Safepay has just published a new victim : e-markt-b.de",
+        "url": "https://www.ransomware.live/id/ZS1tYXJrdC1iLmRlQHNhZmVwYXk",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "L'entreprise Safepay a dévoilé qu'elle était victime d'une attaque informatique, mais plus de détails sur le cas précis ne sont pas fournis.",
+        "published_at": "2026-12-09T21:19:21",
+        "score": 12
+      }
+    ],
+    "top_reads": [
+      {
+        "guid": "aa00a2307c7a399d",
+        "title": "Defenders warn of ‘NemesIIS’ as Microsoft breaks another Patch Tuesday record",
+        "url": "https://therecord.media/microsoft-nemesiis-bug-another-patch-tuesday-record",
+        "source": "The Record",
+        "category": "Éditorial",
+        "cve": [],
+        "tags": [
+          "breach",
+          "patch",
+          "vulnerability"
+        ],
+        "summary": "Des firmes de réponse aux incidents recommandent une attention particulière à la vulnérabilité critique d'Internet Information Services (IIS) lors du dernier mardi de mise à jour de Microsoft.",
+        "published_at": "2026-12-09T19:51:56",
+        "score": 35,
+        "rank": 1
+      },
+      {
+        "guid": "391e28e3895405b3",
+        "title": "International Bank of Commerce says hackers stole customer data before extortion threat",
+        "url": "https://therecord.media/texas-bank-cyberattack-ransomware",
+        "source": "The Record",
+        "category": "Éditorial",
+        "cve": [],
+        "tags": [
+          "breach",
+          "cve"
+        ],
+        "summary": "Le groupe International Bank of Commerce a annoncé que des hackers ont volé les données des clients, notamment leurs numéros d'assurance sociale et détails des comptes, lors d'une incident de cybersécurité en novembre.",
+        "published_at": "2026-12-09T17:30:00",
+        "score": 35,
+        "rank": 2
+      },
+      {
+        "guid": "a0dfac5422a64f07",
+        "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
+        "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
+        "source": "Bleeping Computer",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach"
+        ],
+        "summary": "Le groupe ClickFix utilise légalement l'application OpenCode pour installer un agent malveillant et voler les données des victimes via des scripts sur des systèmes Windows compromis.",
+        "published_at": "2026-12-09T15:11:08",
+        "score": 25,
+        "rank": 3
+      }
+    ]
+  },
+  "meta": {
+    "items_analyzed": 127,
+    "items_selected": 16,
+    "window_hours": 24,
+    "sources_active": 23,
+    "cves_total": 7,
+    "llm_provider": "ollama",
+    "llm_rejected": 1,
+    "argos_version": "2.0.0"
+  }
+}
