@@ -1,129 +1,124 @@
-# 🛡️ ARGOS CTI Digest — 9 décembre 2026
+# 🛡️ ARGOS CTI Digest — 10 décembre 2026
 
-> Généré le 09/12/2026 à 03:01 UTC  ·  100 items analysés  ·  17 sélectionnés  ·  23 sources actives
+> Généré le 10/12/2026 à 03:01 UTC  ·  127 items analysés  ·  16 sélectionnés  ·  23 sources actives
 
 ---
 
 ## 🔴 Vulnérabilités critiques
 
-### [Hitachi Energy RTU500 series CMU](https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03)
-**Source :** CISA Advisories  **Publié :** 08/12/2026 12:00 UTC  **CVE :** `CVE-2026-41080`, `CVE-2026-124754`, `CVE-2026-86143`, `CVE-2026-66046`, `CVE-2026-113351`
+### [CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)](https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/)
+**Source :** Cisco Talos  **Publié :** 10/12/2026 00:22 UTC  **CVE :** `CVE-2026-142748`, `CVE-2026-145705`
 `cve` `vulnerability`
-Hitachi Energy est conscient de vulnérabilités affectant certaines versions de son produit RTU500. Ces vulnérabilités peuvent compromettre la confidentialité, l'intégrité et l'availability du produit.
+Cisco Talos suit les vulnérabilités NemesIIS et IIS2Bleed patchées par Microsoft le 8 décembre 2026.
 
 ---
 
-### [Siemens Industrial Edge](https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06)
-**Source :** CISA Advisories  **Publié :** 08/12/2026 12:00 UTC  **CVE :** `CVE-2026-113425`, `CVE-2026-121810`, `CVE-2026-123634`, `CVE-2026-123633`, `CVE-2026-123007`
-`cve`
-Siemens évalue les impacts des vulnérabilités NGINX2Root sur son produit Industrial Edge. Des mesures de mitigation sont recommandées, et des mises à jour seront fournies.
+### [26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian](https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html)
+**Source :** The Hacker News  **Publié :** 09/12/2026 20:24 UTC  **CVE :** `CVE-2026-136270`
+`cve` `vulnerability`
+Une vulnérabilité de glibc ancienne pourrait permettre l'escalade des privilèges localement sur Ubuntu et Debian, selon la mainteneure du projet.
 
 ---
 
-### [Schneider Electric Oracle Java SE and OpenJDK](https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04)
-**Source :** CISA Advisories  **Publié :** 08/12/2026 12:00 UTC  **CVE :** `CVE-2026-114938`
+### [Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure](https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html)
+**Source :** The Hacker News  **Publié :** 09/12/2026 16:56 UTC  **CVE :** `CVE-2026-142748`
+`cve` `vulnerability`
+La vulnérabilité NemesIIS (CVE-2026-142748) impactant ASP.NET est exploité dans les heures suivant sa disclosure.
+
+---
+
+### [Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request](https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html)
+**Source :** The Hacker News  **Publié :** 09/12/2026 12:12 UTC  **CVE :** `CVE-2026-142748`
+`cve` `patch` `vulnerability`
+Microsoft a corrigé un vulnérabilité critique (CVE-2026-142748) permettant une exécution de code non authentifié via une seule requête HTTP.
+
+---
+
+### [Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE](https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/)
+**Source :** Bleeping Computer  **Publié :** 09/12/2026 10:52 UTC  **CVE :** `CVE-2026-145705`
+`cve` `malware` `vulnerability`
+IIS2Bleed (CVE-2026-145705) permet aux attaquants non authentifiés de voler des clés ASP.NET et gagner une exécution de code à distance.
+
+---
+
+### [NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks](https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/)
+**Source :** Bleeping Computer  **Publié :** 09/12/2026 04:00 UTC  **CVE :** `CVE-2026-142748`
 `breach` `cve` `malware` `vulnerability`
-Schneider Electric est informé d'une vulnérabilité (Java4Shell) affectant certaines versions de l'environnement Java, y compris Oracle Java SE et OpenJDK. La cyberdéfense du groupe est en cours d'évaluation.
+La vulnérabilité NemesIIS expose les serveurs IIS à des attaques zero-click, permettant l'intrusion dans diverses applications ASP.NET.
 
 ---
 
-### [Siemens Industrial Edge Management Pro/Virtual](https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07)
-**Source :** CISA Advisories  **Publié :** 08/12/2026 12:00 UTC  **CVE :** `CVE-2026-114938`
-`cve` `vulnerability`
-Siemens évalue les impacts de la vulnérabilité Java4Shell sur son produit Industrial Edge Management. Des mesures de mitigation sont recommandées, et des mises à jour seront fournies.
-
----
-
-### [CEFALY Connected](https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01)
-**Source :** CISA Advisories  **Publié :** 08/12/2026 12:00 UTC  **CVE :** `CVE-2026-3414`
-`cve` `vulnerability`
-La version actuelle de CEFALY Connected est vulnérable. Une attaque réussie pourrait permettre à l'attaquant soit de prendre le contrôle de la connexion, soit d'imposter un appareil légitime.
-
----
-
-### [Siemens Desigo CC, Siveillance Control](https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05)
-**Source :** CISA Advisories  **Publié :** 08/12/2026 12:00 UTC  **CVE :** `CVE-2026-114938`
-`cve` `malware` `patch` `vulnerability`
-Siemens évalue les impacts de la vulnérabilité Java4Shell sur son produit Desigo CC. Les utilisateurs sont recommandés d'examiner leur configuration et mettre à jour leur système si nécessaire.
-
----
-
-### [Siemens Mendix OIDC Provider](https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08)
-**Source :** CISA Advisories  **Publié :** 08/12/2026 12:00 UTC  **CVE :** `CVE-2026-124981`
-`cve` `vulnerability`
-Siemens a publié de nouvelles versions pour son produit Mendix OIDC Provider en raison d'une vulnérabilité dans le vérificateur de jeton. Les utilisateurs sont recommandés de mettre à jour leur système.
-
----
-
-### [Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw](https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html)
-**Source :** The Hacker News  **Publié :** 08/12/2026 16:50 UTC  **CVE :** `CVE-2026-143532`
-`cve` `vulnerability`
-Le noyau Linux a signalé 2300 vulnérabilités en deux semaines, y compris une vulnérabilité de hijacking TCP port illicite depuis neuf ans.
+### [NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)](https://isc.sans.edu/diary/rss/33592)
+**Source :** SANS ISC  **Publié :** 09/12/2026 15:34 UTC
+`cve`
+Augmentation de l'alerte Infocon à YELLOW en raison de la disponibilité complète du exploit NemesIIS.
 
 ---
 
 ## 🟠 Campagnes & groupes actifs
 
-### [Familywall](https://frenchbreaches.com/alertes/familywall-mxf42zoppqhr61ujsk)
-**Source :** FrenchBreaches  **Publié :** 08/12/2026 20:44 UTC
-`malware`
-Des données personnelles de millions de familles pourraient être compromises après un piratage prétendu d'FamilyWall, une application française permettant le partage de photos.
+### [🏴‍☠️ Lockbit5 has just published a new victim : formularios.intec.edu.do](https://www.ransomware.live/id/Zm9ybXVsYXJpb3MuaW50ZWMuZWR1LmRvQGxvY2tiaXQ1)
+**Source :** Ransomware.live News  **Publié :** 09/12/2026 23:41 UTC
+`ransomware`
+Lockbit5 a publié une nouvelle cible : formularios.intec.edu.do, une institution d'enseignement supérieur au Dominicain.
 
 ---
 
-### [🏴‍☠️ Braincipher has just published a new victim : allenandallen.com](https://www.ransomware.live/id/YWxsZW5hbmRhbGxlbi5jb21AQnJhaW5DaXBoZXI)
-**Source :** Ransomware.live News  **Publié :** 08/12/2026 19:51 UTC
-`malware`
-Des informations vérifiées sur allenandallen.com ne sont pas disponibles. Allen &amp; Allen est un nom courant dans divers secteurs et pays, donc son exactitude n'est pas confirmée.
+### [🏴‍☠️ Lockbit5 has just published a new victim : eforms.ucsd.edu](https://www.ransomware.live/id/ZWZvcm1zLnVjc2QuZWR1QGxvY2tiaXQ1)
+**Source :** Ransomware.live News  **Publié :** 09/12/2026 23:40 UTC
+`ransomware`
+Lockbit5 a ajouté eforms.ucsd.edu comme nouvelle cible, une université publique aux États-Unis.
 
 ---
 
-### [🏴‍☠️ Braincipher has just published a new victim : wcb.ns.ca](https://www.ransomware.live/id/d2NiLm5zLmNhQEJyYWluQ2lwaGVy)
-**Source :** Ransomware.live News  **Publié :** 08/12/2026 19:51 UTC
-`malware`
-WCB.ns.ca, le site du Workers’ Compensation Board de Nouvelle-Écosse en Canada, a été victime d'une cyberattaque.
+### [🏴‍☠️ Lockbit5 has just published a new victim : tools.bard.edu](https://www.ransomware.live/id/dG9vbHMuYmFyZC5lZHVAbG9ja2JpdDU)
+**Source :** Ransomware.live News  **Publié :** 09/12/2026 23:39 UTC
+`ransomware`
+Lockbit5 a inclus tools.bard.edu parmi ses nouvelles victimes, un réseau de collèges tertiaires de la Bard College aux États-Unis.
 
 ---
 
-### [Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack](https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html)
-**Source :** The Hacker News  **Publié :** 08/12/2026 19:01 UTC
-`breach` `malware`
-Fortra a révoqué tous les clés de licence Cobalt Strike après un incident perçu comme une attaque guidée par l'IA.
+### [Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign](https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html)
+**Source :** The Hacker News  **Publié :** 09/12/2026 22:58 UTC
+`apt` `malware`
+Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus.
+
+The activity, tracked by Check Point Research (CPR) under the moniker Caspian Raven, is assessed to be a Russian sta
 
 ---
 
-### [🏴‍☠️ Braincipher has just published a new victim : grandviewkids.ca](https://www.ransomware.live/id/Z3JhbmR2aWV3a2lkcy5jYUBCcmFpbkNpcGhlcg)
-**Source :** Ransomware.live News  **Publié :** 08/12/2026 18:55 UTC
-`malware`
-Aucune information fiable n'est disponible sur le site grandviewkids.ca.
+### [🏴‍☠️ Blacknevas has just published a new victim : Parolapara Elektronik Para ve Ödeme Hizmetleri A.Ş](https://www.ransomware.live/id/UGFyb2xhcGFyYSBFbGVrdHJvbmlrIFBhcmEgdmUgw5ZkZW1lIEhpem1ldGxlcmkgQS7FnkBibGFja25ldmFz)
+**Source :** Ransomware.live News  **Publié :** 09/12/2026 22:04 UTC
+`breach` `cve` `malware`
+Les autorités turques ont perquisitionné et saisi du matériel informatique chez la société Parolapara, tandis que le groupe hacker BlackNevas a crypté des données clés sur les serveurs ESXi et Veeam.
 
 ---
 
-### [🏴‍☠️ Braincipher has just published a new victim : cgmh.on.ca](https://www.ransomware.live/id/Y2dtaC5vbi5jYUBCcmFpbkNpcGhlcg)
-**Source :** Ransomware.live News  **Publié :** 08/12/2026 18:54 UTC
+### [🏴‍☠️ Safepay has just published a new victim : e-markt-b.de](https://www.ransomware.live/id/ZS1tYXJrdC1iLmRlQHNhZmVwYXk)
+**Source :** Ransomware.live News  **Publié :** 09/12/2026 21:19 UTC
 `malware`
-Aucune information fiable n'est disponible concernant cgmh.on.ca.
+L'entreprise Safepay a dévoilé qu'elle était victime d'une attaque informatique, mais plus de détails sur le cas précis ne sont pas fournis.
 
 ---
 
 ## 📖 Top 3 à lire
 
-### 1. [Australian postal service hack impacts 5 million, exposes employee salary and investment data](https://therecord.media/australia-post-hacked-employee-customer-data-breached)
-**Source :** The Record  **Publié :** 08/12/2026 18:08 UTC  **Score :** 35
-`breach`
-Un hack sur l'Australia Post a exposé les informations salariales et les données des comptes de retraite d'environ 5 millions d'employés.
+### 1. [Defenders warn of ‘NemesIIS’ as Microsoft breaks another Patch Tuesday record](https://therecord.media/microsoft-nemesiis-bug-another-patch-tuesday-record)
+**Source :** The Record  **Publié :** 09/12/2026 19:51 UTC  **Score :** 35
+`breach` `patch` `vulnerability`
+Des firmes de réponse aux incidents recommandent une attention particulière à la vulnérabilité critique d'Internet Information Services (IIS) lors du dernier mardi de mise à jour de Microsoft.
 
-### 2. [Fortra revokes all Cobalt Strike licenses after ‘AI-driven’ security incident](https://therecord.media/fortra-revokes-cobalt-strike-licenses-ai-driven-incident)
-**Source :** The Record  **Publié :** 08/12/2026 13:58 UTC  **Score :** 35
-`breach`
-Fortra a révoqué tous les clés de licence Cobalt Strike après un incident perçu comme une attaque guidée par l'IA.
+### 2. [International Bank of Commerce says hackers stole customer data before extortion threat](https://therecord.media/texas-bank-cyberattack-ransomware)
+**Source :** The Record  **Publié :** 09/12/2026 17:30 UTC  **Score :** 35
+`breach` `cve`
+Le groupe International Bank of Commerce a annoncé que des hackers ont volé les données des clients, notamment leurs numéros d'assurance sociale et détails des comptes, lors d'une incident de cybersécurité en novembre.
 
-### 3. [Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident](https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html)
-**Source :** The Hacker News  **Publié :** 08/12/2026 18:20 UTC  **Score :** 25
+### 3. [ClickFix attacks install OpenCode AI agent to steal victim’s data](https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/)
+**Source :** Bleeping Computer  **Publié :** 09/12/2026 15:11 UTC  **Score :** 25
 `breach`
-Latitude.sh a suspendu ses services et demandé aux clients de renouveler leurs identifiants après un incident de sécurité.
+Le groupe ClickFix utilise légalement l'application OpenCode pour installer un agent malveillant et voler les données des victimes via des scripts sur des systèmes Windows compromis.
 
 ---
 
 *ARGOS CTI Digest · Defence Intelligence · [defintelligence.fr](https://defintelligence.fr)*  
-*Archivé dans `/archive/2026-12/digest-2026-12-09.md`*
+*Archivé dans `/archive/2026-12/digest-2026-12-10.md`*
