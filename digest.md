@@ -1,124 +1,131 @@
-# 🛡️ ARGOS CTI Digest — 10 décembre 2026
+# 🛡️ ARGOS CTI Digest — 11 décembre 2026
 
-> Généré le 10/12/2026 à 03:01 UTC  ·  127 items analysés  ·  16 sélectionnés  ·  23 sources actives
+> Généré le 11/12/2026 à 03:01 UTC  ·  144 items analysés  ·  17 sélectionnés  ·  23 sources actives
 
 ---
 
 ## 🔴 Vulnérabilités critiques
 
-### [CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)](https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/)
-**Source :** Cisco Talos  **Publié :** 10/12/2026 00:22 UTC  **CVE :** `CVE-2026-142748`, `CVE-2026-145705`
-`cve` `vulnerability`
-Cisco Talos suit les vulnérabilités NemesIIS et IIS2Bleed patchées par Microsoft le 8 décembre 2026.
-
----
-
-### [26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian](https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html)
-**Source :** The Hacker News  **Publié :** 09/12/2026 20:24 UTC  **CVE :** `CVE-2026-136270`
-`cve` `vulnerability`
-Une vulnérabilité de glibc ancienne pourrait permettre l'escalade des privilèges localement sur Ubuntu et Debian, selon la mainteneure du projet.
-
----
-
-### [Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure](https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html)
-**Source :** The Hacker News  **Publié :** 09/12/2026 16:56 UTC  **CVE :** `CVE-2026-142748`
-`cve` `vulnerability`
-La vulnérabilité NemesIIS (CVE-2026-142748) impactant ASP.NET est exploité dans les heures suivant sa disclosure.
-
----
-
-### [Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request](https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html)
-**Source :** The Hacker News  **Publié :** 09/12/2026 12:12 UTC  **CVE :** `CVE-2026-142748`
-`cve` `patch` `vulnerability`
-Microsoft a corrigé un vulnérabilité critique (CVE-2026-142748) permettant une exécution de code non authentifié via une seule requête HTTP.
-
----
-
-### [Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE](https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/)
-**Source :** Bleeping Computer  **Publié :** 09/12/2026 10:52 UTC  **CVE :** `CVE-2026-145705`
+### [Sunhillo Sureline](https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05)
+**Source :** CISA Advisories  **Publié :** 10/12/2026 12:00 UTC  **CVE :** `CVE-2026-105819`, `CVE-2026-112350`, `CVE-2026-112351`, `CVE-2026-91031`, `CVE-2026-112352`
 `cve` `malware` `vulnerability`
-IIS2Bleed (CVE-2026-145705) permet aux attaquants non authentifiés de voler des clés ASP.NET et gagner une exécution de code à distance.
+Les vulnérabilités affectant Sunhillo Sureline permettraient un accès non authentifié et l'exécution de commandes arbitraires, avec potentiel d'exfiltration de données.
 
 ---
 
-### [NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks](https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/)
-**Source :** Bleeping Computer  **Publié :** 09/12/2026 04:00 UTC  **CVE :** `CVE-2026-142748`
-`breach` `cve` `malware` `vulnerability`
-La vulnérabilité NemesIIS expose les serveurs IIS à des attaques zero-click, permettant l'intrusion dans diverses applications ASP.NET.
+### [Dynon SkyView HDX EFIS](https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03)
+**Source :** CISA Advisories  **Publié :** 10/12/2026 12:00 UTC  **CVE :** `CVE-2026-126928`, `CVE-2026-126929`, `CVE-2026-126927`, `CVE-2026-126930`
+`cve` `vulnerability`
+Les versions antérieures à 16.7.2.12073 du Dynon SkyView HDX EFIS sont vulnérables, permettant l'exécution de commandes non autorisées.
 
 ---
 
-### [NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)](https://isc.sans.edu/diary/rss/33592)
-**Source :** SANS ISC  **Publié :** 09/12/2026 15:34 UTC
-`cve`
-Augmentation de l'alerte Infocon à YELLOW en raison de la disponibilité complète du exploit NemesIIS.
+### [Mindray TE5, TE7, TE7 Max Ultrasound Machines](https://www.cisa.gov/news-events/ics-advisories/icsma-26-344-01)
+**Source :** CISA Advisories  **Publié :** 10/12/2026 12:00 UTC  **CVE :** `CVE-2026-130825`, `CVE-2026-130826`, `CVE-2026-130827`
+`cve` `vulnerability`
+Les versions inférieures à 5.9.0 des appareils Mindray TE5, TE7 et TE7 Max sont vulnérables aux attaques par mise à jour insecured.
+
+---
+
+### [NemesIIS Update: What are our honeypots seeing so far (CVE-2026-142748), (Thu, Dec 10th)](https://isc.sans.edu/diary/rss/33600)
+**Source :** SANS ISC  **Publié :** 10/12/2026 20:25 UTC  **CVE :** `CVE-2026-105519`, `CVE-2026-142748`
+`cve` `patch` `vulnerability`
+Une nouvelle vulnérabilité IIS est exploitée avec CVE-2026-105519, sans détails techniques supplémentaires.
+
+---
+
+### [Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition](https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01)
+**Source :** CISA Advisories  **Publié :** 10/12/2026 12:00 UTC  **CVE :** `CVE-2026-134908`, `CVE-2026-129747`
+`cve` `malware` `vulnerability`
+Les versions spécifiques du module MQTT Engine de Cirrus Link Solutions pour Inductive Automation Ignition sont vulnérables à la perturbation du service.
+
+---
+
+### [CyberPower Systems PowerPanel Business Edition (PPBE)](https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02)
+**Source :** CISA Advisories  **Publié :** 10/12/2026 12:00 UTC  **CVE :** `CVE-2026-123004`, `CVE-2026-120992`
+`cve` `vulnerability`
+Les versions PowerPanel Business 4.12.4 de CyberPower Systems sont vulnérables aux uploads et exécutions arbitraires de code.
+
+---
+
+### [The Best Gift You Can Give This Holiday Season: A Secure Network, (Thu, Dec 10th)](https://isc.sans.edu/diary/rss/33604)
+**Source :** SANS ISC  **Publié :** 11/12/2026 00:05 UTC  **CVE :** `CVE-2024-12847`
+`cve` `vulnerability`
+<p>Back in January 2025, I wrote a diary about a 12-year-old Netgear router vulnerability being actively exploited in the wild to install a Monero cryptocurrency miner &#x5b;1&#x5d;. The vulnerability was first disclosed in May 2013, but its CVE entry (CVE-2024-12847, CVSS 3.1 score 9.8) was formall
+
+---
+
+### [NemesiIIS Malware Upload, (Thu, Dec 10th)](https://isc.sans.edu/diary/rss/33602)
+**Source :** SANS ISC  **Publié :** 11/12/2026 00:04 UTC  **CVE :** `CVE-2026-142748`
+`cve` `malware`
+<p>Just saw this malware upload hit our honeypot. For the prior update, including links to the new Microsoft emergency patch, <a href="https://isc.sans.edu/forums/diary/NemesIIS&&#x23&#x3b;x26&#x3b;&#x23&#x3b;x25&#x3b;20Update&&#x23&#x3b;x26&#x3b;&#x23&#x3b;x25&#x3b;3A&&#x23&#x3b;x26&#x3b;&#x23&#x3b
 
 ---
 
 ## 🟠 Campagnes & groupes actifs
 
-### [🏴‍☠️ Lockbit5 has just published a new victim : formularios.intec.edu.do](https://www.ransomware.live/id/Zm9ybXVsYXJpb3MuaW50ZWMuZWR1LmRvQGxvY2tiaXQ1)
-**Source :** Ransomware.live News  **Publié :** 09/12/2026 23:41 UTC
-`ransomware`
-Lockbit5 a publié une nouvelle cible : formularios.intec.edu.do, une institution d'enseignement supérieur au Dominicain.
-
----
-
-### [🏴‍☠️ Lockbit5 has just published a new victim : eforms.ucsd.edu](https://www.ransomware.live/id/ZWZvcm1zLnVjc2QuZWR1QGxvY2tiaXQ1)
-**Source :** Ransomware.live News  **Publié :** 09/12/2026 23:40 UTC
-`ransomware`
-Lockbit5 a ajouté eforms.ucsd.edu comme nouvelle cible, une université publique aux États-Unis.
-
----
-
-### [🏴‍☠️ Lockbit5 has just published a new victim : tools.bard.edu](https://www.ransomware.live/id/dG9vbHMuYmFyZC5lZHVAbG9ja2JpdDU)
-**Source :** Ransomware.live News  **Publié :** 09/12/2026 23:39 UTC
-`ransomware`
-Lockbit5 a inclus tools.bard.edu parmi ses nouvelles victimes, un réseau de collèges tertiaires de la Bard College aux États-Unis.
-
----
-
-### [Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign](https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html)
-**Source :** The Hacker News  **Publié :** 09/12/2026 22:58 UTC
-`apt` `malware`
-Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus.
-
-The activity, tracked by Check Point Research (CPR) under the moniker Caspian Raven, is assessed to be a Russian sta
-
----
-
-### [🏴‍☠️ Blacknevas has just published a new victim : Parolapara Elektronik Para ve Ödeme Hizmetleri A.Ş](https://www.ransomware.live/id/UGFyb2xhcGFyYSBFbGVrdHJvbmlrIFBhcmEgdmUgw5ZkZW1lIEhpem1ldGxlcmkgQS7FnkBibGFja25ldmFz)
-**Source :** Ransomware.live News  **Publié :** 09/12/2026 22:04 UTC
-`breach` `cve` `malware`
-Les autorités turques ont perquisitionné et saisi du matériel informatique chez la société Parolapara, tandis que le groupe hacker BlackNevas a crypté des données clés sur les serveurs ESXi et Veeam.
-
----
-
-### [🏴‍☠️ Safepay has just published a new victim : e-markt-b.de](https://www.ransomware.live/id/ZS1tYXJrdC1iLmRlQHNhZmVwYXk)
-**Source :** Ransomware.live News  **Publié :** 09/12/2026 21:19 UTC
+### [🏴‍☠️ 2027 dataleaks has just published a new victim : McCready Law](https://www.ransomware.live/id/TWNDcmVhZHkgTGF3QDIwMjcgRGF0YWxlYWtz)
+**Source :** Ransomware.live News  **Publié :** 11/12/2026 00:53 UTC
 `malware`
-L'entreprise Safepay a dévoilé qu'elle était victime d'une attaque informatique, mais plus de détails sur le cas précis ne sont pas fournis.
+Injury clients&#x27; hospital files expose names, addresses, birth dates and phone numbers alongside emergency visits, diagnoses, treatment histories and procedures. Itemized bills connect those medical details to providers, account numbers and thousands of dollars in charges. Some medical requests
+
+---
+
+### [🏴‍☠️ 2027 dataleaks has just published a new victim : Wolfsdorf Rosenthal](https://www.ransomware.live/id/V29sZnNkb3JmIFJvc2VudGhhbEAyMDI3IERhdGFsZWFrcw)
+**Source :** Ransomware.live News  **Publié :** 11/12/2026 00:52 UTC
+`malware`
+Two versions of an Akamai U.S. immigration roster each contain 506 data rows. They connect employee IDs and names to H-1B, H-4, L-1/L-2, F-1 OPT/STEM/CPT, TN and adjustment-of-status cases, with status-validity dates, assigned legal staff and case notes.
+
+Those notes include pending or unfiled PERM
+
+---
+
+### [🏴‍☠️ 2027 dataleaks has just published a new victim : Florida Financial Advisors](https://www.ransomware.live/id/RmxvcmlkYSBGaW5hbmNpYWwgQWR2aXNvcnNAMjAyNyBEYXRhbGVha3M)
+**Source :** Ransomware.live News  **Publié :** 11/12/2026 00:51 UTC
+`malware`
+Une fuite de données révèle des informations d’identification pour une firme de conseil financier, couvrant diverses plateformes et systèmes d'authentification.
+
+---
+
+### [🏴‍☠️ 2027 dataleaks has just published a new victim : AP Dermatology](https://www.ransomware.live/id/QVAgRGVybWF0b2xvZ3lAMjAyNyBEYXRhbGVha3M)
+**Source :** Ransomware.live News  **Publié :** 11/12/2026 00:51 UTC
+`malware`
+Des données personnelles des patients et des informations de santé sont exposées dans deux fuites, affectant un cabinet de dermatologie.
+
+---
+
+### [🏴‍☠️ 2027 dataleaks has just published a new victim : Ziegler](https://www.ransomware.live/id/WmllZ2xlckAyMDI3IERhdGFsZWFrcw)
+**Source :** Ransomware.live News  **Publié :** 11/12/2026 00:50 UTC
+`cve` `malware`
+Internal documents expose stored credentials for Salesforce, Dynamics GP, CustomerSource and SFTP, alongside a legacy OpenPGP private keyring and two password-protected PFX containers. Current account validity was not established, but the access material itself is sensitive and operationally specifi
+
+---
+
+### [🏴‍☠️ 2027 dataleaks has just published a new victim : Sellers Dorsey](https://www.ransomware.live/id/U2VsbGVycyBEb3JzZXlAMjAyNyBEYXRhbGVha3M)
+**Source :** Ransomware.live News  **Publié :** 11/12/2026 00:50 UTC
+`malware`
+Une fuite de données révèle des informations personnelles et financières des employés d'une entreprise de gestion de patrimoine.
 
 ---
 
 ## 📖 Top 3 à lire
 
-### 1. [Defenders warn of ‘NemesIIS’ as Microsoft breaks another Patch Tuesday record](https://therecord.media/microsoft-nemesiis-bug-another-patch-tuesday-record)
-**Source :** The Record  **Publié :** 09/12/2026 19:51 UTC  **Score :** 35
-`breach` `patch` `vulnerability`
-Des firmes de réponse aux incidents recommandent une attention particulière à la vulnérabilité critique d'Internet Information Services (IIS) lors du dernier mardi de mise à jour de Microsoft.
-
-### 2. [International Bank of Commerce says hackers stole customer data before extortion threat](https://therecord.media/texas-bank-cyberattack-ransomware)
-**Source :** The Record  **Publié :** 09/12/2026 17:30 UTC  **Score :** 35
-`breach` `cve`
-Le groupe International Bank of Commerce a annoncé que des hackers ont volé les données des clients, notamment leurs numéros d'assurance sociale et détails des comptes, lors d'une incident de cybersécurité en novembre.
-
-### 3. [ClickFix attacks install OpenCode AI agent to steal victim’s data](https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/)
-**Source :** Bleeping Computer  **Publié :** 09/12/2026 15:11 UTC  **Score :** 25
+### 1. [Raskin demands answers from FBI director over hacks that compromised sensitive data](https://therecord.media/raskin-demands-answers-from-fbi-patel-over-data-breaches)
+**Source :** The Record  **Publié :** 10/12/2026 17:09 UTC  **Score :** 35
 `breach`
-Le groupe ClickFix utilise légalement l'application OpenCode pour installer un agent malveillant et voler les données des victimes via des scripts sur des systèmes Windows compromis.
+Un représentant demande au directeur de la FBI de répondre à ses questions sur les hackers qui ont compromis des données sensibles.
+
+### 2. [Nestlé confirms data breach after two hacking groups claim responsibility](https://therecord.media/nestle-data-breach-two-groups-claim-hack)
+**Source :** The Record  **Publié :** 10/12/2026 14:21 UTC  **Score :** 35
+`breach`
+Deux groupes cybercriminels revendiquent une fuite de données chez Nestlé, une grande entreprise alimentaire suisse.
+
+### 3. [Major Australian grocery chain takes down online platforms following cyber incident](https://therecord.media/major-australian-grocery-chain-takes-down-online-platforms)
+**Source :** The Record  **Publié :** 10/12/2026 14:10 UTC  **Score :** 35
+`breach`
+Une chaîne australienne de supermarchés met ses plateformes en ligne hors service après un incident cybernétique.
 
 ---
 
 *ARGOS CTI Digest · Defence Intelligence · [defintelligence.fr](https://defintelligence.fr)*  
-*Archivé dans `/archive/2026-12/digest-2026-12-10.md`*
+*Archivé dans `/archive/2026-12/digest-2026-12-11.md`*
