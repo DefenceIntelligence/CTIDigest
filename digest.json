@@ -1,69 +1,80 @@
 {
   "schema_version": "1.0",
-  "date": "2026-12-10",
-  "generated_at": "2026-12-10T03:01:30.295047+00:00",
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T03:01:32.888340+00:00",
   "github": {},
   "sections": {
     "vulnerabilities": [
       {
-        "guid": "17ff721369682a19",
-        "title": "CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)",
-        "url": "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/",
-        "source": "Cisco Talos",
-        "category": "Éditorial",
+        "guid": "08ec5d7680c82a0c",
+        "title": "Sunhillo Sureline",
+        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05",
+        "source": "CISA Advisories",
+        "category": "Vulnérabilités",
         "cve": [
-          "CVE-2026-142748",
-          "CVE-2026-145705"
+          "CVE-2026-105819",
+          "CVE-2026-112350",
+          "CVE-2026-112351",
+          "CVE-2026-91031",
+          "CVE-2026-112352",
+          "CVE-2026-119676"
+        ],
+        "tags": [
+          "cve",
+          "malware",
+          "vulnerability"
+        ],
+        "summary": "Les vulnérabilités affectant Sunhillo Sureline permettraient un accès non authentifié et l'exécution de commandes arbitraires, avec potentiel d'exfiltration de données.",
+        "published_at": "2026-12-10T12:00:00",
+        "score": 27
+      },
+      {
+        "guid": "fb3c1bb7480fd041",
+        "title": "Dynon SkyView HDX EFIS",
+        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03",
+        "source": "CISA Advisories",
+        "category": "Vulnérabilités",
+        "cve": [
+          "CVE-2026-126928",
+          "CVE-2026-126929",
+          "CVE-2026-126927",
+          "CVE-2026-126930"
         ],
         "tags": [
           "cve",
           "vulnerability"
         ],
-        "summary": "Cisco Talos suit les vulnérabilités NemesIIS et IIS2Bleed patchées par Microsoft le 8 décembre 2026.",
-        "published_at": "2026-12-10T00:22:19",
-        "score": 30
+        "summary": "Les versions antérieures à 16.7.2.12073 du Dynon SkyView HDX EFIS sont vulnérables, permettant l'exécution de commandes non autorisées.",
+        "published_at": "2026-12-10T12:00:00",
+        "score": 15
       },
       {
-        "guid": "c9fa0febaebdcfa9",
-        "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
-        "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
-        "source": "The Hacker News",
-        "category": "Général",
+        "guid": "1e8cfebc6e0d11c7",
+        "title": "Mindray TE5, TE7, TE7 Max Ultrasound Machines",
+        "url": "https://www.cisa.gov/news-events/ics-advisories/icsma-26-344-01",
+        "source": "CISA Advisories",
+        "category": "Vulnérabilités",
         "cve": [
-          "CVE-2026-136270"
+          "CVE-2026-130825",
+          "CVE-2026-130826",
+          "CVE-2026-130827"
         ],
         "tags": [
           "cve",
           "vulnerability"
         ],
-        "summary": "Une vulnérabilité de glibc ancienne pourrait permettre l'escalade des privilèges localement sur Ubuntu et Debian, selon la mainteneure du projet.",
-        "published_at": "2026-12-09T20:24:01",
-        "score": 20
+        "summary": "Les versions inférieures à 5.9.0 des appareils Mindray TE5, TE7 et TE7 Max sont vulnérables aux attaques par mise à jour insecured.",
+        "published_at": "2026-12-10T12:00:00",
+        "score": 15
       },
       {
-        "guid": "923de7525d0717d6",
-        "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
-        "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
-        "source": "The Hacker News",
-        "category": "Général",
+        "guid": "56da7506754d3632",
+        "title": "NemesIIS Update: What are our honeypots seeing so far (CVE-2026-142748), (Thu, Dec 10th)",
+        "url": "https://isc.sans.edu/diary/rss/33600",
+        "source": "SANS ISC",
+        "category": "Vulnérabilités",
         "cve": [
-          "CVE-2026-142748"
-        ],
-        "tags": [
-          "cve",
-          "vulnerability"
-        ],
-        "summary": "La vulnérabilité NemesIIS (CVE-2026-142748) impactant ASP.NET est exploité dans les heures suivant sa disclosure.",
-        "published_at": "2026-12-09T16:56:24",
-        "score": 20
-      },
-      {
-        "guid": "378b7517aec43ca6",
-        "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
-        "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
-        "source": "The Hacker News",
-        "category": "Général",
-        "cve": [
+          "CVE-2026-105519",
           "CVE-2026-142748"
         ],
         "tags": [
@@ -71,210 +82,225 @@
           "patch",
           "vulnerability"
         ],
-        "summary": "Microsoft a corrigé un vulnérabilité critique (CVE-2026-142748) permettant une exécution de code non authentifié via une seule requête HTTP.",
-        "published_at": "2026-12-09T12:12:54",
-        "score": 20
+        "summary": "Une nouvelle vulnérabilité IIS est exploitée avec CVE-2026-105519, sans détails techniques supplémentaires.",
+        "published_at": "2026-12-10T20:25:34",
+        "score": 15
       },
       {
-        "guid": "8e98339175bcff05",
-        "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
-        "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
-        "source": "Bleeping Computer",
-        "category": "Général",
+        "guid": "5be608888eb619fe",
+        "title": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
+        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01",
+        "source": "CISA Advisories",
+        "category": "Vulnérabilités",
         "cve": [
-          "CVE-2026-145705"
+          "CVE-2026-134908",
+          "CVE-2026-129747"
         ],
         "tags": [
           "cve",
           "malware",
           "vulnerability"
         ],
-        "summary": "IIS2Bleed (CVE-2026-145705) permet aux attaquants non authentifiés de voler des clés ASP.NET et gagner une exécution de code à distance.",
-        "published_at": "2026-12-09T10:52:58",
-        "score": 32
+        "summary": "Les versions spécifiques du module MQTT Engine de Cirrus Link Solutions pour Inductive Automation Ignition sont vulnérables à la perturbation du service.",
+        "published_at": "2026-12-10T12:00:00",
+        "score": 27
       },
       {
-        "guid": "fffd42eb9dc769b3",
-        "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
-        "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
-        "source": "Bleeping Computer",
-        "category": "Général",
+        "guid": "0949a0850e0fbbcc",
+        "title": "CyberPower Systems PowerPanel Business Edition (PPBE)",
+        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02",
+        "source": "CISA Advisories",
+        "category": "Vulnérabilités",
+        "cve": [
+          "CVE-2026-123004",
+          "CVE-2026-120992"
+        ],
+        "tags": [
+          "cve",
+          "vulnerability"
+        ],
+        "summary": "Les versions PowerPanel Business 4.12.4 de CyberPower Systems sont vulnérables aux uploads et exécutions arbitraires de code.",
+        "published_at": "2026-12-10T12:00:00",
+        "score": 15
+      },
+      {
+        "guid": "149564bdfff26849",
+        "title": "The Best Gift You Can Give This Holiday Season: A Secure Network, (Thu, Dec 10th)",
+        "url": "https://isc.sans.edu/diary/rss/33604",
+        "source": "SANS ISC",
+        "category": "Vulnérabilités",
+        "cve": [
+          "CVE-2024-12847"
+        ],
+        "tags": [
+          "cve",
+          "vulnerability"
+        ],
+        "summary": "<p>Back in January 2025, I wrote a diary about a 12-year-old Netgear router vulnerability being actively exploited in the wild to install a Monero cryptocurrency miner &#x5b;1&#x5d;. The vulnerability was first disclosed in May 2013, but its CVE entry (CVE-2024-12847, CVSS 3.1 score 9.8) was formally assigned only on 10 January 2025. I wrapped up that diary by reminding everyone to take a moment to ensure their routers are up to date.</p>&#xd;",
+        "published_at": "2026-12-11T00:05:04",
+        "score": 15
+      },
+      {
+        "guid": "7b00533f41e9a118",
+        "title": "NemesiIIS Malware Upload, (Thu, Dec 10th)",
+        "url": "https://isc.sans.edu/diary/rss/33602",
+        "source": "SANS ISC",
+        "category": "Vulnérabilités",
         "cve": [
           "CVE-2026-142748"
         ],
         "tags": [
-          "breach",
           "cve",
-          "malware",
-          "vulnerability"
+          "malware"
         ],
-        "summary": "La vulnérabilité NemesIIS expose les serveurs IIS à des attaques zero-click, permettant l'intrusion dans diverses applications ASP.NET.",
-        "published_at": "2026-12-09T04:00:37",
-        "score": 52
-      },
-      {
-        "guid": "588c1a84ab520580",
-        "title": "NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)",
-        "url": "https://isc.sans.edu/diary/rss/33592",
-        "source": "SANS ISC",
-        "category": "Vulnérabilités",
-        "cve": [],
-        "tags": [
-          "cve"
-        ],
-        "summary": "Augmentation de l'alerte Infocon à YELLOW en raison de la disponibilité complète du exploit NemesIIS.",
-        "published_at": "2026-12-09T15:34:03",
-        "score": 0
+        "summary": "<p>Just saw this malware upload hit our honeypot. For the prior update, including links to the new Microsoft emergency patch, <a href=\"https://isc.sans.edu/forums/diary/NemesIIS&&#x23&#x3b;x26&#x3b;&#x23&#x3b;x25&#x3b;20Update&&#x23&#x3b;x26&#x3b;&#x23&#x3b;x25&#x3b;3A&&#x23&#x3b;x26&#x3b;&#x23&#x3b;x25&#x3b;20What&&#x23&#x3b;x26&#x3b;&#x23&#x3b;x25&#x3b;20are&&#x23&#x3b;x26&#x3b;&#x23&#x3b;x25&#x3b;20our&&#x23&#x3b;x26&#x3b;&#x23&#x3b;x25&#x3b;20honeypots&&#x23&#x3b;x26&#x3b;&#x23&#x3b;x25&#x3b",
+        "published_at": "2026-12-11T00:04:25",
+        "score": 27
       }
     ],
     "campaigns": [
       {
-        "guid": "2a89b9dd2ff2e626",
-        "title": "🏴‍☠️ Lockbit5 has just published a new victim : formularios.intec.edu.do",
-        "url": "https://www.ransomware.live/id/Zm9ybXVsYXJpb3MuaW50ZWMuZWR1LmRvQGxvY2tiaXQ1",
+        "guid": "b73e63bbba0de53d",
+        "title": "🏴‍☠️ 2027 dataleaks has just published a new victim : McCready Law",
+        "url": "https://www.ransomware.live/id/TWNDcmVhZHkgTGF3QDIwMjcgRGF0YWxlYWtz",
         "source": "Ransomware.live News",
         "category": "Ransomware",
         "cve": [],
         "tags": [
-          "ransomware"
-        ],
-        "summary": "Lockbit5 a publié une nouvelle cible : formularios.intec.edu.do, une institution d'enseignement supérieur au Dominicain.",
-        "published_at": "2026-12-09T23:41:11",
-        "score": 0
-      },
-      {
-        "guid": "92d6e3a93cb726fd",
-        "title": "🏴‍☠️ Lockbit5 has just published a new victim : eforms.ucsd.edu",
-        "url": "https://www.ransomware.live/id/ZWZvcm1zLnVjc2QuZWR1QGxvY2tiaXQ1",
-        "source": "Ransomware.live News",
-        "category": "Ransomware",
-        "cve": [],
-        "tags": [
-          "ransomware"
-        ],
-        "summary": "Lockbit5 a ajouté eforms.ucsd.edu comme nouvelle cible, une université publique aux États-Unis.",
-        "published_at": "2026-12-09T23:40:28",
-        "score": 0
-      },
-      {
-        "guid": "407b06d5332f2750",
-        "title": "🏴‍☠️ Lockbit5 has just published a new victim : tools.bard.edu",
-        "url": "https://www.ransomware.live/id/dG9vbHMuYmFyZC5lZHVAbG9ja2JpdDU",
-        "source": "Ransomware.live News",
-        "category": "Ransomware",
-        "cve": [],
-        "tags": [
-          "ransomware"
-        ],
-        "summary": "Lockbit5 a inclus tools.bard.edu parmi ses nouvelles victimes, un réseau de collèges tertiaires de la Bard College aux États-Unis.",
-        "published_at": "2026-12-09T23:39:44",
-        "score": 0
-      },
-      {
-        "guid": "aba720646fc8f3ca",
-        "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
-        "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
-        "source": "The Hacker News",
-        "category": "Général",
-        "cve": [],
-        "tags": [
-          "apt",
           "malware"
         ],
-        "summary": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus.\n\nThe activity, tracked by Check Point Research (CPR) under the moniker Caspian Raven, is assessed to be a Russian state-aligned operation targeting Kazakhstan, Uzbekistan, Armenia, Azerbaijan, Georgia, and Türkiye.",
-        "published_at": "2026-12-09T22:58:54",
-        "score": 17
+        "summary": "Injury clients&#x27; hospital files expose names, addresses, birth dates and phone numbers alongside emergency visits, diagnoses, treatment histories and procedures. Itemized bills connect those medical details to providers, account numbers and thousands of dollars in charges. Some medical requests also include unmasked Social Security numbers.\n\nDepositions, clinical notes, settlement demands and medical-lien records add the legal story: who was hurt, what treatment cost, which experts testified",
+        "published_at": "2026-12-11T00:53:03",
+        "score": 12
       },
       {
-        "guid": "c34d390825a92f8f",
-        "title": "🏴‍☠️ Blacknevas has just published a new victim : Parolapara Elektronik Para ve Ödeme Hizmetleri A.Ş",
-        "url": "https://www.ransomware.live/id/UGFyb2xhcGFyYSBFbGVrdHJvbmlrIFBhcmEgdmUgw5ZkZW1lIEhpem1ldGxlcmkgQS7FnkBibGFja25ldmFz",
+        "guid": "832ba09b8b4c3faa",
+        "title": "🏴‍☠️ 2027 dataleaks has just published a new victim : Wolfsdorf Rosenthal",
+        "url": "https://www.ransomware.live/id/V29sZnNkb3JmIFJvc2VudGhhbEAyMDI3IERhdGFsZWFrcw",
         "source": "Ransomware.live News",
         "category": "Ransomware",
         "cve": [],
         "tags": [
-          "breach",
+          "malware"
+        ],
+        "summary": "Two versions of an Akamai U.S. immigration roster each contain 506 data rows. They connect employee IDs and names to H-1B, H-4, L-1/L-2, F-1 OPT/STEM/CPT, TN and adjustment-of-status cases, with status-validity dates, assigned legal staff and case notes.\n\nThose notes include pending or unfiled PERM certifications, I-140 activity, permanent-residence approvals and missing audit or certified-document copies. A separate visa-support tracker has 52 entries with travel and appointment dates, salary f",
+        "published_at": "2026-12-11T00:52:31",
+        "score": 12
+      },
+      {
+        "guid": "8a464cfdd8d21343",
+        "title": "🏴‍☠️ 2027 dataleaks has just published a new victim : Florida Financial Advisors",
+        "url": "https://www.ransomware.live/id/RmxvcmlkYSBGaW5hbmNpYWwgQWR2aXNvcnNAMjAyNyBEYXRhbGVha3M",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "Une fuite de données révèle des informations d’identification pour une firme de conseil financier, couvrant diverses plateformes et systèmes d'authentification.",
+        "published_at": "2026-12-11T00:51:59",
+        "score": 12
+      },
+      {
+        "guid": "146f112206a4d19b",
+        "title": "🏴‍☠️ 2027 dataleaks has just published a new victim : AP Dermatology",
+        "url": "https://www.ransomware.live/id/QVAgRGVybWF0b2xvZ3lAMjAyNyBEYXRhbGVha3M",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "Des données personnelles des patients et des informations de santé sont exposées dans deux fuites, affectant un cabinet de dermatologie.",
+        "published_at": "2026-12-11T00:51:26",
+        "score": 12
+      },
+      {
+        "guid": "7a6a7acb5283f02f",
+        "title": "🏴‍☠️ 2027 dataleaks has just published a new victim : Ziegler",
+        "url": "https://www.ransomware.live/id/WmllZ2xlckAyMDI3IERhdGFsZWFrcw",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
           "cve",
           "malware"
         ],
-        "summary": "Les autorités turques ont perquisitionné et saisi du matériel informatique chez la société Parolapara, tandis que le groupe hacker BlackNevas a crypté des données clés sur les serveurs ESXi et Veeam.",
-        "published_at": "2026-12-09T22:04:38",
-        "score": 32
+        "summary": "Internal documents expose stored credentials for Salesforce, Dynamics GP, CustomerSource and SFTP, alongside a legacy OpenPGP private keyring and two password-protected PFX containers. Current account validity was not established, but the access material itself is sensitive and operationally specific.\n\nEmployee workbooks contain hundreds to thousands of rows covering identities, birth dates, roles, email addresses and employment histories. Client, deal and investor records add another layer: tra",
+        "published_at": "2026-12-11T00:50:54",
+        "score": 12
       },
       {
-        "guid": "ee21720631b99f69",
-        "title": "🏴‍☠️ Safepay has just published a new victim : e-markt-b.de",
-        "url": "https://www.ransomware.live/id/ZS1tYXJrdC1iLmRlQHNhZmVwYXk",
+        "guid": "319ed9e3ae8ae44e",
+        "title": "🏴‍☠️ 2027 dataleaks has just published a new victim : Sellers Dorsey",
+        "url": "https://www.ransomware.live/id/U2VsbGVycyBEb3JzZXlAMjAyNyBEYXRhbGVha3M",
         "source": "Ransomware.live News",
         "category": "Ransomware",
         "cve": [],
         "tags": [
           "malware"
         ],
-        "summary": "L'entreprise Safepay a dévoilé qu'elle était victime d'une attaque informatique, mais plus de détails sur le cas précis ne sont pas fournis.",
-        "published_at": "2026-12-09T21:19:21",
+        "summary": "Une fuite de données révèle des informations personnelles et financières des employés d'une entreprise de gestion de patrimoine.",
+        "published_at": "2026-12-11T00:50:32",
         "score": 12
       }
     ],
     "top_reads": [
       {
-        "guid": "aa00a2307c7a399d",
-        "title": "Defenders warn of ‘NemesIIS’ as Microsoft breaks another Patch Tuesday record",
-        "url": "https://therecord.media/microsoft-nemesiis-bug-another-patch-tuesday-record",
+        "guid": "3c8201c9bc803aeb",
+        "title": "Raskin demands answers from FBI director over hacks that compromised sensitive data",
+        "url": "https://therecord.media/raskin-demands-answers-from-fbi-patel-over-data-breaches",
         "source": "The Record",
         "category": "Éditorial",
-        "cve": [],
-        "tags": [
-          "breach",
-          "patch",
-          "vulnerability"
-        ],
-        "summary": "Des firmes de réponse aux incidents recommandent une attention particulière à la vulnérabilité critique d'Internet Information Services (IIS) lors du dernier mardi de mise à jour de Microsoft.",
-        "published_at": "2026-12-09T19:51:56",
-        "score": 35,
-        "rank": 1
-      },
-      {
-        "guid": "391e28e3895405b3",
-        "title": "International Bank of Commerce says hackers stole customer data before extortion threat",
-        "url": "https://therecord.media/texas-bank-cyberattack-ransomware",
-        "source": "The Record",
-        "category": "Éditorial",
-        "cve": [],
-        "tags": [
-          "breach",
-          "cve"
-        ],
-        "summary": "Le groupe International Bank of Commerce a annoncé que des hackers ont volé les données des clients, notamment leurs numéros d'assurance sociale et détails des comptes, lors d'une incident de cybersécurité en novembre.",
-        "published_at": "2026-12-09T17:30:00",
-        "score": 35,
-        "rank": 2
-      },
-      {
-        "guid": "a0dfac5422a64f07",
-        "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
-        "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
-        "source": "Bleeping Computer",
-        "category": "Général",
         "cve": [],
         "tags": [
           "breach"
         ],
-        "summary": "Le groupe ClickFix utilise légalement l'application OpenCode pour installer un agent malveillant et voler les données des victimes via des scripts sur des systèmes Windows compromis.",
-        "published_at": "2026-12-09T15:11:08",
-        "score": 25,
+        "summary": "Un représentant demande au directeur de la FBI de répondre à ses questions sur les hackers qui ont compromis des données sensibles.",
+        "published_at": "2026-12-10T17:09:00",
+        "score": 35,
+        "rank": 1
+      },
+      {
+        "guid": "d2f8865121d2b9aa",
+        "title": "Nestlé confirms data breach after two hacking groups claim responsibility",
+        "url": "https://therecord.media/nestle-data-breach-two-groups-claim-hack",
+        "source": "The Record",
+        "category": "Éditorial",
+        "cve": [],
+        "tags": [
+          "breach"
+        ],
+        "summary": "Deux groupes cybercriminels revendiquent une fuite de données chez Nestlé, une grande entreprise alimentaire suisse.",
+        "published_at": "2026-12-10T14:21:00",
+        "score": 35,
+        "rank": 2
+      },
+      {
+        "guid": "44fb14d51a7255bc",
+        "title": "Major Australian grocery chain takes down online platforms following cyber incident",
+        "url": "https://therecord.media/major-australian-grocery-chain-takes-down-online-platforms",
+        "source": "The Record",
+        "category": "Éditorial",
+        "cve": [],
+        "tags": [
+          "breach"
+        ],
+        "summary": "Une chaîne australienne de supermarchés met ses plateformes en ligne hors service après un incident cybernétique.",
+        "published_at": "2026-12-10T14:10:00",
+        "score": 35,
         "rank": 3
       }
     ]
   },
   "meta": {
-    "items_analyzed": 127,
-    "items_selected": 16,
+    "items_analyzed": 144,
+    "items_selected": 17,
     "window_hours": 24,
     "sources_active": 23,
-    "cves_total": 7,
+    "cves_total": 21,
     "llm_provider": "ollama",
-    "llm_rejected": 1,
+    "llm_rejected": 5,
     "argos_version": "2.0.0"
   }
 }
