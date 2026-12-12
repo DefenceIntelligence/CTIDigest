@@ -1,0 +1,241 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T03:01:48.736268+00:00",
+  "github": {},
+  "sections": {
+    "vulnerabilities": [
+      {
+        "guid": "77c80ccb0f979ae9",
+        "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [
+          "CVE-2026-140097"
+        ],
+        "tags": [
+          "apt",
+          "breach",
+          "cve",
+          "vulnerability"
+        ],
+        "summary": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts.\n\nThe vulnerability in question is CVE-2026-140097 (CVSS score: 9.1), an improper escaping vulnerability in Vite that could be exploited to achieve",
+        "published_at": "2026-12-11T22:11:37",
+        "score": 40
+      },
+      {
+        "guid": "55d9143cae162b9c",
+        "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+        "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [
+          "CVE-2026-145705"
+        ],
+        "tags": [
+          "apt",
+          "cve",
+          "vulnerability"
+        ],
+        "summary": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian.\n\nThe threat intelligence firm said it detected activity targeting CVE-2026-145705 (CVSS score: 7.5) against its decoy honeypots.\n\nThe vulnerability is a high-severity out-of-bounds read in the Windows HTTP.sys driver that could be exploited to leak the contents",
+        "published_at": "2026-12-11T19:07:18",
+        "score": 20
+      },
+      {
+        "guid": "3662eb352fc9a389",
+        "title": "Microsoft Releases Emergency Patch for Another Actively Exploited IIS Remote Code Execution Flaw",
+        "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [
+          "CVE-2026-105519"
+        ],
+        "tags": [
+          "cve",
+          "patch",
+          "vulnerability"
+        ],
+        "summary": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild.\n\nThe vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code execution arising from improper resolution of path equivalence.\n\n\"Successful exploitation requires an affected application to use ASP.NET Forms",
+        "published_at": "2026-12-11T10:33:54",
+        "score": 20
+      },
+      {
+        "guid": "fbf076b3edc98a9b",
+        "title": "NemesIIS Exploits Using Cmd-X Headers For Command Execution - Moving back to Infocon \"Green\", (Fri, Dec 11th)",
+        "url": "https://isc.sans.edu/diary/rss/33616",
+        "source": "SANS ISC",
+        "category": "Vulnérabilités",
+        "cve": [],
+        "tags": [
+          "cve"
+        ],
+        "summary": "<p><u><em>We decided to move the Infocon back to \"Green\". As always, we use the Infocon to alert to changes and to draw attention to issues requiring immediate action. At this point, \"NemesIIS\", \"IIS2Bleed,\" and related issues have reached \"steady state\". We will keep monitoring and may move back to \"Yellow\" if there are significant new developments.</em></u></p>&#xd;",
+        "published_at": "2026-12-11T18:57:58",
+        "score": 0
+      },
+      {
+        "guid": "9503ac2a54294aa4",
+        "title": "A Hat Tip to Dr. Johannes Ullrich, (Fri, Dec 11th)",
+        "url": "https://isc.sans.edu/diary/rss/33608",
+        "source": "SANS ISC",
+        "category": "Vulnérabilités",
+        "cve": [],
+        "tags": [
+          "phishing",
+          "vulnerability"
+        ],
+        "summary": "<p>As many readers will have noticed from the various diaries posted since the start of December 2026, Dr. Johannes Ullrich will retire and step down as Director of the Internet Storm Center on December 31, 2026. It is my turn to be on duty today, and it is a privilege to share my reflections as an ISC Handler. This diary entry is not about vulnerabilities, phishing emails, or shenanigans on the Internet. It is a thank-you note, of sorts, to the person who shaped how I approach this craft, and b",
+        "published_at": "2026-12-11T12:00:14",
+        "score": 10
+      }
+    ],
+    "campaigns": [
+      {
+        "guid": "4e36b878afdafe12",
+        "title": "Cegedim",
+        "url": "https://frenchbreaches.com/alertes/cegedim-mxjor8hnkb0yedh420a",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "Dossiers médicaux, RIB, contrats : une nouvelle fuite de données massive revendiquée contre Cegedim Résultats d'analyses médicales, coordonnées de professionnels de santé, documents bancaires et contrats : le géant français Cegedim est de nouveau dans le viseur des cybercriminels…",
+        "published_at": "2026-12-12T01:30:00",
+        "score": 17
+      },
+      {
+        "guid": "655668c8aaca19b1",
+        "title": "Moselis (via Maileva)",
+        "url": "https://frenchbreaches.com/alertes/moselis-via-maileva-mxjnkhlfy88lmm5s4qq",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach",
+          "malware",
+          "ransomware"
+        ],
+        "summary": "Des données personnelles compromises chez le bailleur social Moselis Les conséquences du piratage de Maileva continuent de se faire sentir. Moselis, bailleur social implanté en Moselle, informe ses usagers d'un incident de cybersécurité ayant affecté son prestataire spécialisé da…",
+        "published_at": "2026-12-12T01:02:00",
+        "score": 37
+      },
+      {
+        "guid": "4bb176ee3020517c",
+        "title": "🏴‍☠️ Eclipse has just published a new victim : www.amiservice.tech",
+        "url": "https://www.ransomware.live/id/d3d3LmFtaXNlcnZpY2UudGVjaEBFY2xpcHNl",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "[AI generated] N/A\n\nI don&#x27;t have reliable, verified information about a company operating at &quot;www.amiservice.tech.&quot; This domain name does not correspond to a known, well-documented organization in my training data, and I&#x27;m unable to browse the internet to verify its current status, ownership, or legitimacy. Providing fabricated details about its industry, services, or operations would risk spreading misinformation.\n\nIf you&#x27;re investigating this domain for threat intellig",
+        "published_at": "2026-12-11T23:21:52",
+        "score": 12
+      },
+      {
+        "guid": "edc2f437794db665",
+        "title": "Friday Squid Blogging: Giant Squid Photo from Antarctic Ocean",
+        "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html",
+        "source": "Schneier on Security",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "<p>Nice <a href=\"https://www.surfer.com/news/giant-squid-antarctic-photos\">photo</a>.</p>\n<p>As usual, you can also use this squid post to talk about the security stories in the news that I haven&#8217;t covered.</p>\n<p><a href=\"https://www.schneier.com/blog/archives/2024/06/new-blog-moderation-policy.html\">Blog moderation policy.</a></p>",
+        "published_at": "2026-12-11T22:06:33",
+        "score": 17
+      },
+      {
+        "guid": "f55fb7e4b4ac8da9",
+        "title": "CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says",
+        "url": "https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies",
+        "source": "The Record",
+        "category": "Éditorial",
+        "cve": [],
+        "tags": [
+          "ransomware"
+        ],
+        "summary": "The report focuses on the agency’s Continuous Diagnostics and Mitigation (CDM) program, which provides “continuous monitoring, diagnostic and mitigation tools to strengthen the security posture” of covered federal agencies’ systems and computer networks.",
+        "published_at": "2026-12-11T21:22:00",
+        "score": 15
+      },
+      {
+        "guid": "db4a86543e7a1b6a",
+        "title": "🏴‍☠️ Dark project has just published a new victim : Project Courage & Chemical Abuse Services Agency",
+        "url": "https://www.ransomware.live/id/UHJvamVjdCBDb3VyYWdlICYgQ2hlbWljYWwgQWJ1c2UgU2VydmljZXMgQWdlbmN5QERhcmsgUHJvamVjdA",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "breach",
+          "malware",
+          "ransomware"
+        ],
+        "summary": "Project Courage est une organisation visant à promouvoir des méthodes de traitement des abus de substances. Elle souligne l'importance du constat constant des pratiques traditionnelles en santé mentale.",
+        "published_at": "2026-12-11T21:21:14",
+        "score": 32
+      }
+    ],
+    "top_reads": [
+      {
+        "guid": "430d3a3f2048439c",
+        "title": "Point.P",
+        "url": "https://frenchbreaches.com/alertes/point-p-mxje41gltlcd80iy86l",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach"
+        ],
+        "summary": "Point.P, une entreprise de matériaux de construction française, a été victime d'un incident de sécurité potentiellement exposant des données personnelles de ses clients.",
+        "published_at": "2026-12-11T20:37:00",
+        "score": 25,
+        "rank": 1
+      },
+      {
+        "guid": "50bc2f3f98ab6742",
+        "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+        "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach"
+        ],
+        "summary": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported.\n\nAffected customers were notified yesterday, when the Microsoft-owned developer platform published the findings of its completed review.\n\nThat information sat in the company's",
+        "published_at": "2026-12-11T17:30:03",
+        "score": 25,
+        "rank": 2
+      },
+      {
+        "guid": "993f8c5c050eb423",
+        "title": "Cuisine-à-Crocs",
+        "url": "https://frenchbreaches.com/alertes/cuisine---crocs-mxj5rnm3llebtrj9slr",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach"
+        ],
+        "summary": "Cuisine-à-Crocs a prévenu ses clients de la potentielle compromission des données personnelles utilisées pour préparer les repas de leurs animaux.",
+        "published_at": "2026-12-11T16:42:00",
+        "score": 25,
+        "rank": 3
+      }
+    ]
+  },
+  "meta": {
+    "items_analyzed": 97,
+    "items_selected": 14,
+    "window_hours": 24,
+    "sources_active": 23,
+    "cves_total": 3,
+    "llm_provider": "ollama",
+    "llm_rejected": 1,
+    "argos_version": "2.0.0"
+  }
+}
