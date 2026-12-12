@@ -1,306 +1,241 @@
 {
   "schema_version": "1.0",
-  "date": "2026-12-11",
-  "generated_at": "2026-12-11T03:01:32.888340+00:00",
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T03:01:48.736268+00:00",
   "github": {},
   "sections": {
     "vulnerabilities": [
       {
-        "guid": "08ec5d7680c82a0c",
-        "title": "Sunhillo Sureline",
-        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05",
-        "source": "CISA Advisories",
-        "category": "Vulnérabilités",
+        "guid": "77c80ccb0f979ae9",
+        "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+        "source": "The Hacker News",
+        "category": "Général",
         "cve": [
-          "CVE-2026-105819",
-          "CVE-2026-112350",
-          "CVE-2026-112351",
-          "CVE-2026-91031",
-          "CVE-2026-112352",
-          "CVE-2026-119676"
+          "CVE-2026-140097"
         ],
         "tags": [
-          "cve",
-          "malware",
-          "vulnerability"
-        ],
-        "summary": "Les vulnérabilités affectant Sunhillo Sureline permettraient un accès non authentifié et l'exécution de commandes arbitraires, avec potentiel d'exfiltration de données.",
-        "published_at": "2026-12-10T12:00:00",
-        "score": 27
-      },
-      {
-        "guid": "fb3c1bb7480fd041",
-        "title": "Dynon SkyView HDX EFIS",
-        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03",
-        "source": "CISA Advisories",
-        "category": "Vulnérabilités",
-        "cve": [
-          "CVE-2026-126928",
-          "CVE-2026-126929",
-          "CVE-2026-126927",
-          "CVE-2026-126930"
-        ],
-        "tags": [
+          "apt",
+          "breach",
           "cve",
           "vulnerability"
         ],
-        "summary": "Les versions antérieures à 16.7.2.12073 du Dynon SkyView HDX EFIS sont vulnérables, permettant l'exécution de commandes non autorisées.",
-        "published_at": "2026-12-10T12:00:00",
-        "score": 15
+        "summary": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts.\n\nThe vulnerability in question is CVE-2026-140097 (CVSS score: 9.1), an improper escaping vulnerability in Vite that could be exploited to achieve",
+        "published_at": "2026-12-11T22:11:37",
+        "score": 40
       },
       {
-        "guid": "1e8cfebc6e0d11c7",
-        "title": "Mindray TE5, TE7, TE7 Max Ultrasound Machines",
-        "url": "https://www.cisa.gov/news-events/ics-advisories/icsma-26-344-01",
-        "source": "CISA Advisories",
-        "category": "Vulnérabilités",
+        "guid": "55d9143cae162b9c",
+        "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+        "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+        "source": "The Hacker News",
+        "category": "Général",
         "cve": [
-          "CVE-2026-130825",
-          "CVE-2026-130826",
-          "CVE-2026-130827"
+          "CVE-2026-145705"
         ],
         "tags": [
+          "apt",
           "cve",
           "vulnerability"
         ],
-        "summary": "Les versions inférieures à 5.9.0 des appareils Mindray TE5, TE7 et TE7 Max sont vulnérables aux attaques par mise à jour insecured.",
-        "published_at": "2026-12-10T12:00:00",
-        "score": 15
+        "summary": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian.\n\nThe threat intelligence firm said it detected activity targeting CVE-2026-145705 (CVSS score: 7.5) against its decoy honeypots.\n\nThe vulnerability is a high-severity out-of-bounds read in the Windows HTTP.sys driver that could be exploited to leak the contents",
+        "published_at": "2026-12-11T19:07:18",
+        "score": 20
       },
       {
-        "guid": "56da7506754d3632",
-        "title": "NemesIIS Update: What are our honeypots seeing so far (CVE-2026-142748), (Thu, Dec 10th)",
-        "url": "https://isc.sans.edu/diary/rss/33600",
-        "source": "SANS ISC",
-        "category": "Vulnérabilités",
+        "guid": "3662eb352fc9a389",
+        "title": "Microsoft Releases Emergency Patch for Another Actively Exploited IIS Remote Code Execution Flaw",
+        "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+        "source": "The Hacker News",
+        "category": "Général",
         "cve": [
-          "CVE-2026-105519",
-          "CVE-2026-142748"
+          "CVE-2026-105519"
         ],
         "tags": [
           "cve",
           "patch",
           "vulnerability"
         ],
-        "summary": "Une nouvelle vulnérabilité IIS est exploitée avec CVE-2026-105519, sans détails techniques supplémentaires.",
-        "published_at": "2026-12-10T20:25:34",
-        "score": 15
+        "summary": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild.\n\nThe vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code execution arising from improper resolution of path equivalence.\n\n\"Successful exploitation requires an affected application to use ASP.NET Forms",
+        "published_at": "2026-12-11T10:33:54",
+        "score": 20
       },
       {
-        "guid": "5be608888eb619fe",
-        "title": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
-        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01",
-        "source": "CISA Advisories",
-        "category": "Vulnérabilités",
-        "cve": [
-          "CVE-2026-134908",
-          "CVE-2026-129747"
-        ],
-        "tags": [
-          "cve",
-          "malware",
-          "vulnerability"
-        ],
-        "summary": "Les versions spécifiques du module MQTT Engine de Cirrus Link Solutions pour Inductive Automation Ignition sont vulnérables à la perturbation du service.",
-        "published_at": "2026-12-10T12:00:00",
-        "score": 27
-      },
-      {
-        "guid": "0949a0850e0fbbcc",
-        "title": "CyberPower Systems PowerPanel Business Edition (PPBE)",
-        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02",
-        "source": "CISA Advisories",
-        "category": "Vulnérabilités",
-        "cve": [
-          "CVE-2026-123004",
-          "CVE-2026-120992"
-        ],
-        "tags": [
-          "cve",
-          "vulnerability"
-        ],
-        "summary": "Les versions PowerPanel Business 4.12.4 de CyberPower Systems sont vulnérables aux uploads et exécutions arbitraires de code.",
-        "published_at": "2026-12-10T12:00:00",
-        "score": 15
-      },
-      {
-        "guid": "149564bdfff26849",
-        "title": "The Best Gift You Can Give This Holiday Season: A Secure Network, (Thu, Dec 10th)",
-        "url": "https://isc.sans.edu/diary/rss/33604",
+        "guid": "fbf076b3edc98a9b",
+        "title": "NemesIIS Exploits Using Cmd-X Headers For Command Execution - Moving back to Infocon \"Green\", (Fri, Dec 11th)",
+        "url": "https://isc.sans.edu/diary/rss/33616",
         "source": "SANS ISC",
         "category": "Vulnérabilités",
-        "cve": [
-          "CVE-2024-12847"
-        ],
+        "cve": [],
         "tags": [
-          "cve",
-          "vulnerability"
+          "cve"
         ],
-        "summary": "<p>Back in January 2025, I wrote a diary about a 12-year-old Netgear router vulnerability being actively exploited in the wild to install a Monero cryptocurrency miner &#x5b;1&#x5d;. The vulnerability was first disclosed in May 2013, but its CVE entry (CVE-2024-12847, CVSS 3.1 score 9.8) was formally assigned only on 10 January 2025. I wrapped up that diary by reminding everyone to take a moment to ensure their routers are up to date.</p>&#xd;",
-        "published_at": "2026-12-11T00:05:04",
-        "score": 15
+        "summary": "<p><u><em>We decided to move the Infocon back to \"Green\". As always, we use the Infocon to alert to changes and to draw attention to issues requiring immediate action. At this point, \"NemesIIS\", \"IIS2Bleed,\" and related issues have reached \"steady state\". We will keep monitoring and may move back to \"Yellow\" if there are significant new developments.</em></u></p>&#xd;",
+        "published_at": "2026-12-11T18:57:58",
+        "score": 0
       },
       {
-        "guid": "7b00533f41e9a118",
-        "title": "NemesiIIS Malware Upload, (Thu, Dec 10th)",
-        "url": "https://isc.sans.edu/diary/rss/33602",
+        "guid": "9503ac2a54294aa4",
+        "title": "A Hat Tip to Dr. Johannes Ullrich, (Fri, Dec 11th)",
+        "url": "https://isc.sans.edu/diary/rss/33608",
         "source": "SANS ISC",
         "category": "Vulnérabilités",
-        "cve": [
-          "CVE-2026-142748"
-        ],
+        "cve": [],
         "tags": [
-          "cve",
-          "malware"
+          "phishing",
+          "vulnerability"
         ],
-        "summary": "<p>Just saw this malware upload hit our honeypot. For the prior update, including links to the new Microsoft emergency patch, <a href=\"https://isc.sans.edu/forums/diary/NemesIIS&&#x23&#x3b;x26&#x3b;&#x23&#x3b;x25&#x3b;20Update&&#x23&#x3b;x26&#x3b;&#x23&#x3b;x25&#x3b;3A&&#x23&#x3b;x26&#x3b;&#x23&#x3b;x25&#x3b;20What&&#x23&#x3b;x26&#x3b;&#x23&#x3b;x25&#x3b;20are&&#x23&#x3b;x26&#x3b;&#x23&#x3b;x25&#x3b;20our&&#x23&#x3b;x26&#x3b;&#x23&#x3b;x25&#x3b;20honeypots&&#x23&#x3b;x26&#x3b;&#x23&#x3b;x25&#x3b",
-        "published_at": "2026-12-11T00:04:25",
-        "score": 27
+        "summary": "<p>As many readers will have noticed from the various diaries posted since the start of December 2026, Dr. Johannes Ullrich will retire and step down as Director of the Internet Storm Center on December 31, 2026. It is my turn to be on duty today, and it is a privilege to share my reflections as an ISC Handler. This diary entry is not about vulnerabilities, phishing emails, or shenanigans on the Internet. It is a thank-you note, of sorts, to the person who shaped how I approach this craft, and b",
+        "published_at": "2026-12-11T12:00:14",
+        "score": 10
       }
     ],
     "campaigns": [
       {
-        "guid": "b73e63bbba0de53d",
-        "title": "🏴‍☠️ 2027 dataleaks has just published a new victim : McCready Law",
-        "url": "https://www.ransomware.live/id/TWNDcmVhZHkgTGF3QDIwMjcgRGF0YWxlYWtz",
+        "guid": "4e36b878afdafe12",
+        "title": "Cegedim",
+        "url": "https://frenchbreaches.com/alertes/cegedim-mxjor8hnkb0yedh420a",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "Dossiers médicaux, RIB, contrats : une nouvelle fuite de données massive revendiquée contre Cegedim Résultats d'analyses médicales, coordonnées de professionnels de santé, documents bancaires et contrats : le géant français Cegedim est de nouveau dans le viseur des cybercriminels…",
+        "published_at": "2026-12-12T01:30:00",
+        "score": 17
+      },
+      {
+        "guid": "655668c8aaca19b1",
+        "title": "Moselis (via Maileva)",
+        "url": "https://frenchbreaches.com/alertes/moselis-via-maileva-mxjnkhlfy88lmm5s4qq",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach",
+          "malware",
+          "ransomware"
+        ],
+        "summary": "Des données personnelles compromises chez le bailleur social Moselis Les conséquences du piratage de Maileva continuent de se faire sentir. Moselis, bailleur social implanté en Moselle, informe ses usagers d'un incident de cybersécurité ayant affecté son prestataire spécialisé da…",
+        "published_at": "2026-12-12T01:02:00",
+        "score": 37
+      },
+      {
+        "guid": "4bb176ee3020517c",
+        "title": "🏴‍☠️ Eclipse has just published a new victim : www.amiservice.tech",
+        "url": "https://www.ransomware.live/id/d3d3LmFtaXNlcnZpY2UudGVjaEBFY2xpcHNl",
         "source": "Ransomware.live News",
         "category": "Ransomware",
         "cve": [],
         "tags": [
           "malware"
         ],
-        "summary": "Injury clients&#x27; hospital files expose names, addresses, birth dates and phone numbers alongside emergency visits, diagnoses, treatment histories and procedures. Itemized bills connect those medical details to providers, account numbers and thousands of dollars in charges. Some medical requests also include unmasked Social Security numbers.\n\nDepositions, clinical notes, settlement demands and medical-lien records add the legal story: who was hurt, what treatment cost, which experts testified",
-        "published_at": "2026-12-11T00:53:03",
+        "summary": "[AI generated] N/A\n\nI don&#x27;t have reliable, verified information about a company operating at &quot;www.amiservice.tech.&quot; This domain name does not correspond to a known, well-documented organization in my training data, and I&#x27;m unable to browse the internet to verify its current status, ownership, or legitimacy. Providing fabricated details about its industry, services, or operations would risk spreading misinformation.\n\nIf you&#x27;re investigating this domain for threat intellig",
+        "published_at": "2026-12-11T23:21:52",
         "score": 12
       },
       {
-        "guid": "832ba09b8b4c3faa",
-        "title": "🏴‍☠️ 2027 dataleaks has just published a new victim : Wolfsdorf Rosenthal",
-        "url": "https://www.ransomware.live/id/V29sZnNkb3JmIFJvc2VudGhhbEAyMDI3IERhdGFsZWFrcw",
-        "source": "Ransomware.live News",
-        "category": "Ransomware",
+        "guid": "edc2f437794db665",
+        "title": "Friday Squid Blogging: Giant Squid Photo from Antarctic Ocean",
+        "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html",
+        "source": "Schneier on Security",
+        "category": "Général",
         "cve": [],
         "tags": [
           "malware"
         ],
-        "summary": "Two versions of an Akamai U.S. immigration roster each contain 506 data rows. They connect employee IDs and names to H-1B, H-4, L-1/L-2, F-1 OPT/STEM/CPT, TN and adjustment-of-status cases, with status-validity dates, assigned legal staff and case notes.\n\nThose notes include pending or unfiled PERM certifications, I-140 activity, permanent-residence approvals and missing audit or certified-document copies. A separate visa-support tracker has 52 entries with travel and appointment dates, salary f",
-        "published_at": "2026-12-11T00:52:31",
-        "score": 12
+        "summary": "<p>Nice <a href=\"https://www.surfer.com/news/giant-squid-antarctic-photos\">photo</a>.</p>\n<p>As usual, you can also use this squid post to talk about the security stories in the news that I haven&#8217;t covered.</p>\n<p><a href=\"https://www.schneier.com/blog/archives/2024/06/new-blog-moderation-policy.html\">Blog moderation policy.</a></p>",
+        "published_at": "2026-12-11T22:06:33",
+        "score": 17
       },
       {
-        "guid": "8a464cfdd8d21343",
-        "title": "🏴‍☠️ 2027 dataleaks has just published a new victim : Florida Financial Advisors",
-        "url": "https://www.ransomware.live/id/RmxvcmlkYSBGaW5hbmNpYWwgQWR2aXNvcnNAMjAyNyBEYXRhbGVha3M",
-        "source": "Ransomware.live News",
-        "category": "Ransomware",
+        "guid": "f55fb7e4b4ac8da9",
+        "title": "CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says",
+        "url": "https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies",
+        "source": "The Record",
+        "category": "Éditorial",
         "cve": [],
         "tags": [
-          "malware"
+          "ransomware"
         ],
-        "summary": "Une fuite de données révèle des informations d’identification pour une firme de conseil financier, couvrant diverses plateformes et systèmes d'authentification.",
-        "published_at": "2026-12-11T00:51:59",
-        "score": 12
+        "summary": "The report focuses on the agency’s Continuous Diagnostics and Mitigation (CDM) program, which provides “continuous monitoring, diagnostic and mitigation tools to strengthen the security posture” of covered federal agencies’ systems and computer networks.",
+        "published_at": "2026-12-11T21:22:00",
+        "score": 15
       },
       {
-        "guid": "146f112206a4d19b",
-        "title": "🏴‍☠️ 2027 dataleaks has just published a new victim : AP Dermatology",
-        "url": "https://www.ransomware.live/id/QVAgRGVybWF0b2xvZ3lAMjAyNyBEYXRhbGVha3M",
+        "guid": "db4a86543e7a1b6a",
+        "title": "🏴‍☠️ Dark project has just published a new victim : Project Courage & Chemical Abuse Services Agency",
+        "url": "https://www.ransomware.live/id/UHJvamVjdCBDb3VyYWdlICYgQ2hlbWljYWwgQWJ1c2UgU2VydmljZXMgQWdlbmN5QERhcmsgUHJvamVjdA",
         "source": "Ransomware.live News",
         "category": "Ransomware",
         "cve": [],
         "tags": [
-          "malware"
+          "breach",
+          "malware",
+          "ransomware"
         ],
-        "summary": "Des données personnelles des patients et des informations de santé sont exposées dans deux fuites, affectant un cabinet de dermatologie.",
-        "published_at": "2026-12-11T00:51:26",
-        "score": 12
-      },
-      {
-        "guid": "7a6a7acb5283f02f",
-        "title": "🏴‍☠️ 2027 dataleaks has just published a new victim : Ziegler",
-        "url": "https://www.ransomware.live/id/WmllZ2xlckAyMDI3IERhdGFsZWFrcw",
-        "source": "Ransomware.live News",
-        "category": "Ransomware",
-        "cve": [],
-        "tags": [
-          "cve",
-          "malware"
-        ],
-        "summary": "Internal documents expose stored credentials for Salesforce, Dynamics GP, CustomerSource and SFTP, alongside a legacy OpenPGP private keyring and two password-protected PFX containers. Current account validity was not established, but the access material itself is sensitive and operationally specific.\n\nEmployee workbooks contain hundreds to thousands of rows covering identities, birth dates, roles, email addresses and employment histories. Client, deal and investor records add another layer: tra",
-        "published_at": "2026-12-11T00:50:54",
-        "score": 12
-      },
-      {
-        "guid": "319ed9e3ae8ae44e",
-        "title": "🏴‍☠️ 2027 dataleaks has just published a new victim : Sellers Dorsey",
-        "url": "https://www.ransomware.live/id/U2VsbGVycyBEb3JzZXlAMjAyNyBEYXRhbGVha3M",
-        "source": "Ransomware.live News",
-        "category": "Ransomware",
-        "cve": [],
-        "tags": [
-          "malware"
-        ],
-        "summary": "Une fuite de données révèle des informations personnelles et financières des employés d'une entreprise de gestion de patrimoine.",
-        "published_at": "2026-12-11T00:50:32",
-        "score": 12
+        "summary": "Project Courage est une organisation visant à promouvoir des méthodes de traitement des abus de substances. Elle souligne l'importance du constat constant des pratiques traditionnelles en santé mentale.",
+        "published_at": "2026-12-11T21:21:14",
+        "score": 32
       }
     ],
     "top_reads": [
       {
-        "guid": "3c8201c9bc803aeb",
-        "title": "Raskin demands answers from FBI director over hacks that compromised sensitive data",
-        "url": "https://therecord.media/raskin-demands-answers-from-fbi-patel-over-data-breaches",
-        "source": "The Record",
-        "category": "Éditorial",
+        "guid": "430d3a3f2048439c",
+        "title": "Point.P",
+        "url": "https://frenchbreaches.com/alertes/point-p-mxje41gltlcd80iy86l",
+        "source": "FrenchBreaches",
+        "category": "Général",
         "cve": [],
         "tags": [
           "breach"
         ],
-        "summary": "Un représentant demande au directeur de la FBI de répondre à ses questions sur les hackers qui ont compromis des données sensibles.",
-        "published_at": "2026-12-10T17:09:00",
-        "score": 35,
+        "summary": "Point.P, une entreprise de matériaux de construction française, a été victime d'un incident de sécurité potentiellement exposant des données personnelles de ses clients.",
+        "published_at": "2026-12-11T20:37:00",
+        "score": 25,
         "rank": 1
       },
       {
-        "guid": "d2f8865121d2b9aa",
-        "title": "Nestlé confirms data breach after two hacking groups claim responsibility",
-        "url": "https://therecord.media/nestle-data-breach-two-groups-claim-hack",
-        "source": "The Record",
-        "category": "Éditorial",
+        "guid": "50bc2f3f98ab6742",
+        "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+        "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+        "source": "The Hacker News",
+        "category": "Général",
         "cve": [],
         "tags": [
           "breach"
         ],
-        "summary": "Deux groupes cybercriminels revendiquent une fuite de données chez Nestlé, une grande entreprise alimentaire suisse.",
-        "published_at": "2026-12-10T14:21:00",
-        "score": 35,
+        "summary": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported.\n\nAffected customers were notified yesterday, when the Microsoft-owned developer platform published the findings of its completed review.\n\nThat information sat in the company's",
+        "published_at": "2026-12-11T17:30:03",
+        "score": 25,
         "rank": 2
       },
       {
-        "guid": "44fb14d51a7255bc",
-        "title": "Major Australian grocery chain takes down online platforms following cyber incident",
-        "url": "https://therecord.media/major-australian-grocery-chain-takes-down-online-platforms",
-        "source": "The Record",
-        "category": "Éditorial",
+        "guid": "993f8c5c050eb423",
+        "title": "Cuisine-à-Crocs",
+        "url": "https://frenchbreaches.com/alertes/cuisine---crocs-mxj5rnm3llebtrj9slr",
+        "source": "FrenchBreaches",
+        "category": "Général",
         "cve": [],
         "tags": [
           "breach"
         ],
-        "summary": "Une chaîne australienne de supermarchés met ses plateformes en ligne hors service après un incident cybernétique.",
-        "published_at": "2026-12-10T14:10:00",
-        "score": 35,
+        "summary": "Cuisine-à-Crocs a prévenu ses clients de la potentielle compromission des données personnelles utilisées pour préparer les repas de leurs animaux.",
+        "published_at": "2026-12-11T16:42:00",
+        "score": 25,
         "rank": 3
       }
     ]
   },
   "meta": {
-    "items_analyzed": 144,
-    "items_selected": 17,
+    "items_analyzed": 97,
+    "items_selected": 14,
     "window_hours": 24,
     "sources_active": 23,
-    "cves_total": 21,
+    "cves_total": 3,
     "llm_provider": "ollama",
-    "llm_rejected": 5,
+    "llm_rejected": 1,
     "argos_version": "2.0.0"
   }
 }
