@@ -1,0 +1,158 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T03:00:36.546088+00:00",
+  "github": {},
+  "sections": {
+    "vulnerabilities": [],
+    "campaigns": [
+      {
+        "guid": "40db0ad06e82ab07",
+        "title": "Cercle du Marais (via MonClub)",
+        "url": "https://frenchbreaches.com/alertes/cercle-du-marais-via-monclub-mxkptldeuv61gui2ch",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach",
+          "malware",
+          "ransomware"
+        ],
+        "summary": "Le Cercle du Marais, un club de natation, a été victime d'une cyberattaque via MonClub.",
+        "published_at": "2026-12-12T18:53:00",
+        "score": 37
+      },
+      {
+        "guid": "b0ee6f8b1f184a90",
+        "title": "🏴‍☠️ Azur has just published a new victim : State of Alberta (Canada)",
+        "url": "https://www.ransomware.live/id/U3RhdGUgb2YgQWxiZXJ0YSAoQ2FuYWRhKUBhenVy",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "breach",
+          "cve",
+          "malware"
+        ],
+        "summary": "L'Alberta (Canada) est la dernière victime d'Azur avec une exposition de 523GB de données.",
+        "published_at": "2026-12-12T17:01:28",
+        "score": 32
+      },
+      {
+        "guid": "797eeb7685852ddd",
+        "title": "🏴‍☠️ Orova has just published a new victim : XPRESSIONS Of Me Jewellery Trading LLC",
+        "url": "https://www.ransomware.live/id/WFBSRVNTSU9OUyBPZiBNZSBKZXdlbGxlcnkgVHJhZGluZyBMTENAT3JvdmE",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "XPRESSIONS Of Me Jewellery Trading LLC, une entreprise de diamants labiles et naturels, a été compromise.",
+        "published_at": "2026-12-12T16:56:13",
+        "score": 12
+      },
+      {
+        "guid": "2d496955d30d10af",
+        "title": "🏴‍☠️ Orova has just published a new victim : Grown Gems Private Limited",
+        "url": "https://www.ransomware.live/id/R3Jvd24gR2VtcyBQcml2YXRlIExpbWl0ZWRAT3JvdmE",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "Grown Gems Private Limited, une société privée indienne, a fait l'objet d'une attaque informatique.",
+        "published_at": "2026-12-12T16:55:29",
+        "score": 12
+      },
+      {
+        "guid": "a1a0d81e19e8ff77",
+        "title": "🏴‍☠️ Orova has just published a new victim : Luminous FZCO",
+        "url": "https://www.ransomware.live/id/THVtaW5vdXMgRlpDT0BPcm92YQ",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "Luminous FZCO is a privately held diamond trading company based in Dubai, United Arab Emirates. Established in 2019.",
+        "published_at": "2026-12-12T16:53:59",
+        "score": 12
+      },
+      {
+        "guid": "7502aa2a427cb0b0",
+        "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+        "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "apt",
+          "cve",
+          "malware"
+        ],
+        "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday.\n\nBecause the code arrives from the operators, the backdoor's behavior is set after infection rather than being fixed in the file.\n\nThe company's threat",
+        "published_at": "2026-12-12T15:14:28",
+        "score": 17
+      }
+    ],
+    "top_reads": [
+      {
+        "guid": "67827cb17a73b7fe",
+        "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+        "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach"
+        ],
+        "summary": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly.\n\nHCP Terraform is the company's hosted Terraform service. It has been offline since Wednesday, when the company reported unauthorized access to it. The incident page still listed a full outage today, with no date for",
+        "published_at": "2026-12-12T16:23:27",
+        "score": 25,
+        "rank": 1
+      },
+      {
+        "guid": "3143d57dd3b82ac1",
+        "title": "Fnatic - 269,727 breached accounts",
+        "url": "https://haveibeenpwned.com/Breach/Fnatic",
+        "source": "Have I Been Pwned",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach"
+        ],
+        "summary": "In December 2026, the esports organisation <a href=\"https://www.sheepesports.com/en/articles/fnatic-reportedly-targeted-in-data-breach-claim-involving-more-than-305-000-user-accounts/en\" target=\"_blank\" rel=\"noopener\">Fnatic suffered a data breach</a> that exposed 270k unique email addresses. The compromised data also included usernames, countries, dates of birth, linked social media profiles, membership purchases and, for some accounts, hashed passwords. <a href=\"https://x.com/FNATIC/status/213",
+        "published_at": "2026-12-12T15:59:56",
+        "score": 25,
+        "rank": 2
+      },
+      {
+        "guid": "bd95ae2eb32fcc3b",
+        "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+        "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "vulnerability"
+        ],
+        "summary": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday.\n\nIt affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0, as well as 7 other apps that run on the devices. Updates are available, and users at risk are advised to install them and then move their",
+        "published_at": "2026-12-12T17:18:35",
+        "score": 5,
+        "rank": 3
+      }
+    ]
+  },
+  "meta": {
+    "items_analyzed": 62,
+    "items_selected": 9,
+    "window_hours": 24,
+    "sources_active": 23,
+    "cves_total": 0,
+    "llm_provider": "ollama",
+    "llm_rejected": 1,
+    "argos_version": "2.0.0"
+  }
+}
