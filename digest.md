@@ -1,122 +1,81 @@
-# 🛡️ ARGOS CTI Digest — 12 décembre 2026
+# 🛡️ ARGOS CTI Digest — 13 décembre 2026
 
-> Généré le 12/12/2026 à 03:01 UTC  ·  97 items analysés  ·  14 sélectionnés  ·  23 sources actives
+> Généré le 13/12/2026 à 03:00 UTC  ·  62 items analysés  ·  9 sélectionnés  ·  23 sources actives
 
 ---
 
 ## 🔴 Vulnérabilités critiques
 
-### [Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data](https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html)
-**Source :** The Hacker News  **Publié :** 11/12/2026 22:11 UTC  **CVE :** `CVE-2026-140097`
-`apt` `breach` `cve` `vulnerability`
-Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts.
-
-The vulnerability in question is CVE-2026-140097
-
----
-
-### [Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers](https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html)
-**Source :** The Hacker News  **Publié :** 11/12/2026 19:07 UTC  **CVE :** `CVE-2026-145705`
-`apt` `cve` `vulnerability`
-Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian.
-
-The threat intelligence firm said it detected activity targeting CVE-2026-145705 (CVSS score: 7.5) against its decoy honeypots.
-
-The vulnerability is a high-severi
-
----
-
-### [Microsoft Releases Emergency Patch for Another Actively Exploited IIS Remote Code Execution Flaw](https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html)
-**Source :** The Hacker News  **Publié :** 11/12/2026 10:33 UTC  **CVE :** `CVE-2026-105519`
-`cve` `patch` `vulnerability`
-Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild.
-
-The vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code execution arising from improper resolution of path equ
-
----
-
-### [NemesIIS Exploits Using Cmd-X Headers For Command Execution - Moving back to Infocon "Green", (Fri, Dec 11th)](https://isc.sans.edu/diary/rss/33616)
-**Source :** SANS ISC  **Publié :** 11/12/2026 18:57 UTC
-`cve`
-<p><u><em>We decided to move the Infocon back to "Green". As always, we use the Infocon to alert to changes and to draw attention to issues requiring immediate action. At this point, "NemesIIS", "IIS2Bleed," and related issues have reached "steady state". We will keep monitoring and may move back to
-
----
-
-### [A Hat Tip to Dr. Johannes Ullrich, (Fri, Dec 11th)](https://isc.sans.edu/diary/rss/33608)
-**Source :** SANS ISC  **Publié :** 11/12/2026 12:00 UTC
-`phishing` `vulnerability`
-<p>As many readers will have noticed from the various diaries posted since the start of December 2026, Dr. Johannes Ullrich will retire and step down as Director of the Internet Storm Center on December 31, 2026. It is my turn to be on duty today, and it is a privilege to share my reflections as an
-
----
+*Aucune vulnérabilité critique détectée dans la fenêtre de 24h.*
 
 ## 🟠 Campagnes & groupes actifs
 
-### [Cegedim](https://frenchbreaches.com/alertes/cegedim-mxjor8hnkb0yedh420a)
-**Source :** FrenchBreaches  **Publié :** 12/12/2026 01:30 UTC
-`malware`
-Dossiers médicaux, RIB, contrats : une nouvelle fuite de données massive revendiquée contre Cegedim Résultats d'analyses médicales, coordonnées de professionnels de santé, documents bancaires et contrats : le géant français Cegedim est de nouveau dans le viseur des cybercriminels…
-
----
-
-### [Moselis (via Maileva)](https://frenchbreaches.com/alertes/moselis-via-maileva-mxjnkhlfy88lmm5s4qq)
-**Source :** FrenchBreaches  **Publié :** 12/12/2026 01:02 UTC
+### [Cercle du Marais (via MonClub)](https://frenchbreaches.com/alertes/cercle-du-marais-via-monclub-mxkptldeuv61gui2ch)
+**Source :** FrenchBreaches  **Publié :** 12/12/2026 18:53 UTC
 `breach` `malware` `ransomware`
-Des données personnelles compromises chez le bailleur social Moselis Les conséquences du piratage de Maileva continuent de se faire sentir. Moselis, bailleur social implanté en Moselle, informe ses usagers d'un incident de cybersécurité ayant affecté son prestataire spécialisé da…
+Le Cercle du Marais, un club de natation, a été victime d'une cyberattaque via MonClub.
 
 ---
 
-### [🏴‍☠️ Eclipse has just published a new victim : www.amiservice.tech](https://www.ransomware.live/id/d3d3LmFtaXNlcnZpY2UudGVjaEBFY2xpcHNl)
-**Source :** Ransomware.live News  **Publié :** 11/12/2026 23:21 UTC
+### [🏴‍☠️ Azur has just published a new victim : State of Alberta (Canada)](https://www.ransomware.live/id/U3RhdGUgb2YgQWxiZXJ0YSAoQ2FuYWRhKUBhenVy)
+**Source :** Ransomware.live News  **Publié :** 12/12/2026 17:01 UTC
+`breach` `cve` `malware`
+L'Alberta (Canada) est la dernière victime d'Azur avec une exposition de 523GB de données.
+
+---
+
+### [🏴‍☠️ Orova has just published a new victim : XPRESSIONS Of Me Jewellery Trading LLC](https://www.ransomware.live/id/WFBSRVNTSU9OUyBPZiBNZSBKZXdlbGxlcnkgVHJhZGluZyBMTENAT3JvdmE)
+**Source :** Ransomware.live News  **Publié :** 12/12/2026 16:56 UTC
 `malware`
-[AI generated] N/A
-
-I don&#x27;t have reliable, verified information about a company operating at &quot;www.amiservice.tech.&quot; This domain name does not correspond to a known, well-documented organization in my training data, and I&#x27;m unable to browse the internet to verify its current statu
+XPRESSIONS Of Me Jewellery Trading LLC, une entreprise de diamants labiles et naturels, a été compromise.
 
 ---
 
-### [Friday Squid Blogging: Giant Squid Photo from Antarctic Ocean](https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html)
-**Source :** Schneier on Security  **Publié :** 11/12/2026 22:06 UTC
+### [🏴‍☠️ Orova has just published a new victim : Grown Gems Private Limited](https://www.ransomware.live/id/R3Jvd24gR2VtcyBQcml2YXRlIExpbWl0ZWRAT3JvdmE)
+**Source :** Ransomware.live News  **Publié :** 12/12/2026 16:55 UTC
 `malware`
-<p>Nice <a href="https://www.surfer.com/news/giant-squid-antarctic-photos">photo</a>.</p>
-<p>As usual, you can also use this squid post to talk about the security stories in the news that I haven&#8217;t covered.</p>
-<p><a href="https://www.schneier.com/blog/archives/2024/06/new-blog-moderation-poli
+Grown Gems Private Limited, une société privée indienne, a fait l'objet d'une attaque informatique.
 
 ---
 
-### [CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says](https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies)
-**Source :** The Record  **Publié :** 11/12/2026 21:22 UTC
-`ransomware`
-The report focuses on the agency’s Continuous Diagnostics and Mitigation (CDM) program, which provides “continuous monitoring, diagnostic and mitigation tools to strengthen the security posture” of covered federal agencies’ systems and computer networks.
+### [🏴‍☠️ Orova has just published a new victim : Luminous FZCO](https://www.ransomware.live/id/THVtaW5vdXMgRlpDT0BPcm92YQ)
+**Source :** Ransomware.live News  **Publié :** 12/12/2026 16:53 UTC
+`malware`
+Luminous FZCO is a privately held diamond trading company based in Dubai, United Arab Emirates. Established in 2019.
 
 ---
 
-### [🏴‍☠️ Dark project has just published a new victim : Project Courage & Chemical Abuse Services Agency](https://www.ransomware.live/id/UHJvamVjdCBDb3VyYWdlICYgQ2hlbWljYWwgQWJ1c2UgU2VydmljZXMgQWdlbmN5QERhcmsgUHJvamVjdA)
-**Source :** Ransomware.live News  **Publié :** 11/12/2026 21:21 UTC
-`breach` `malware` `ransomware`
-Project Courage est une organisation visant à promouvoir des méthodes de traitement des abus de substances. Elle souligne l'importance du constat constant des pratiques traditionnelles en santé mentale.
+### [Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory](https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html)
+**Source :** The Hacker News  **Publié :** 12/12/2026 15:14 UTC
+`apt` `cve` `malware`
+Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday.
+
+Because the code arrives from the operators, the backdoor's beh
 
 ---
 
 ## 📖 Top 3 à lire
 
-### 1. [Point.P](https://frenchbreaches.com/alertes/point-p-mxje41gltlcd80iy86l)
-**Source :** FrenchBreaches  **Publié :** 11/12/2026 20:37 UTC  **Score :** 25
+### 1. [HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline](https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html)
+**Source :** The Hacker News  **Publié :** 12/12/2026 16:23 UTC  **Score :** 25
 `breach`
-Point.P, une entreprise de matériaux de construction française, a été victime d'un incident de sécurité potentiellement exposant des données personnelles de ses clients.
+A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a "small subset" and said it has told them directly.
 
-### 2. [GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories](https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html)
-**Source :** The Hacker News  **Publié :** 11/12/2026 17:30 UTC  **Score :** 25
+HCP Terraform is the company's hosted Terraform service. It has been offline since Wednesday, when the company reported un
+
+### 2. [Fnatic - 269,727 breached accounts](https://haveibeenpwned.com/Breach/Fnatic)
+**Source :** Have I Been Pwned  **Publié :** 12/12/2026 15:59 UTC  **Score :** 25
 `breach`
-The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported.
+In December 2026, the esports organisation <a href="https://www.sheepesports.com/en/articles/fnatic-reportedly-targeted-in-data-breach-claim-involving-more-than-305-000-user-accounts/en" target="_blank" rel="noopener">Fnatic suffered a data breach</a> that exposed 270k unique email addresses. The co
 
-Affected customers were notified yesterday, when the Microsoft-owned developer
+### 3. [Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps](https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html)
+**Source :** The Hacker News  **Publié :** 12/12/2026 17:18 UTC  **Score :** 5
+`vulnerability`
+A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday.
 
-### 3. [Cuisine-à-Crocs](https://frenchbreaches.com/alertes/cuisine---crocs-mxj5rnm3llebtrj9slr)
-**Source :** FrenchBreaches  **Publié :** 11/12/2026 16:42 UTC  **Score :** 25
-`breach`
-Cuisine-à-Crocs a prévenu ses clients de la potentielle compromission des données personnelles utilisées pour préparer les repas de leurs animaux.
+It affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0, as well as 7 other apps that run on the d
 
 ---
 
 *ARGOS CTI Digest · Defence Intelligence · [defintelligence.fr](https://defintelligence.fr)*  
-*Archivé dans `/archive/2026-12/digest-2026-12-12.md`*
+*Archivé dans `/archive/2026-12/digest-2026-12-13.md`*
