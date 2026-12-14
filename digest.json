@@ -1,158 +1,170 @@
 {
   "schema_version": "1.0",
-  "date": "2026-12-13",
-  "generated_at": "2026-12-13T03:00:36.546088+00:00",
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T03:01:01.004056+00:00",
   "github": {},
   "sections": {
-    "vulnerabilities": [],
-    "campaigns": [
+    "vulnerabilities": [
       {
-        "guid": "40db0ad06e82ab07",
-        "title": "Cercle du Marais (via MonClub)",
-        "url": "https://frenchbreaches.com/alertes/cercle-du-marais-via-monclub-mxkptldeuv61gui2ch",
-        "source": "FrenchBreaches",
-        "category": "Général",
-        "cve": [],
-        "tags": [
-          "breach",
-          "malware",
-          "ransomware"
-        ],
-        "summary": "Le Cercle du Marais, un club de natation, a été victime d'une cyberattaque via MonClub.",
-        "published_at": "2026-12-12T18:53:00",
-        "score": 37
-      },
-      {
-        "guid": "b0ee6f8b1f184a90",
-        "title": "🏴‍☠️ Azur has just published a new victim : State of Alberta (Canada)",
-        "url": "https://www.ransomware.live/id/U3RhdGUgb2YgQWxiZXJ0YSAoQ2FuYWRhKUBhenVy",
-        "source": "Ransomware.live News",
-        "category": "Ransomware",
-        "cve": [],
-        "tags": [
-          "breach",
-          "cve",
-          "malware"
-        ],
-        "summary": "L'Alberta (Canada) est la dernière victime d'Azur avec une exposition de 523GB de données.",
-        "published_at": "2026-12-12T17:01:28",
-        "score": 32
-      },
-      {
-        "guid": "797eeb7685852ddd",
-        "title": "🏴‍☠️ Orova has just published a new victim : XPRESSIONS Of Me Jewellery Trading LLC",
-        "url": "https://www.ransomware.live/id/WFBSRVNTSU9OUyBPZiBNZSBKZXdlbGxlcnkgVHJhZGluZyBMTENAT3JvdmE",
-        "source": "Ransomware.live News",
-        "category": "Ransomware",
-        "cve": [],
-        "tags": [
-          "malware"
-        ],
-        "summary": "XPRESSIONS Of Me Jewellery Trading LLC, une entreprise de diamants labiles et naturels, a été compromise.",
-        "published_at": "2026-12-12T16:56:13",
-        "score": 12
-      },
-      {
-        "guid": "2d496955d30d10af",
-        "title": "🏴‍☠️ Orova has just published a new victim : Grown Gems Private Limited",
-        "url": "https://www.ransomware.live/id/R3Jvd24gR2VtcyBQcml2YXRlIExpbWl0ZWRAT3JvdmE",
-        "source": "Ransomware.live News",
-        "category": "Ransomware",
-        "cve": [],
-        "tags": [
-          "malware"
-        ],
-        "summary": "Grown Gems Private Limited, une société privée indienne, a fait l'objet d'une attaque informatique.",
-        "published_at": "2026-12-12T16:55:29",
-        "score": 12
-      },
-      {
-        "guid": "a1a0d81e19e8ff77",
-        "title": "🏴‍☠️ Orova has just published a new victim : Luminous FZCO",
-        "url": "https://www.ransomware.live/id/THVtaW5vdXMgRlpDT0BPcm92YQ",
-        "source": "Ransomware.live News",
-        "category": "Ransomware",
-        "cve": [],
-        "tags": [
-          "malware"
-        ],
-        "summary": "Luminous FZCO is a privately held diamond trading company based in Dubai, United Arab Emirates. Established in 2019.",
-        "published_at": "2026-12-12T16:53:59",
-        "score": 12
-      },
-      {
-        "guid": "7502aa2a427cb0b0",
-        "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
-        "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
-        "source": "The Hacker News",
-        "category": "Général",
+        "guid": "5524f741eeaef32c",
+        "title": "ArtexPot: Defensive Deception, (Sun, Dec 13th)",
+        "url": "https://isc.sans.edu/diary/rss/33618",
+        "source": "SANS ISC",
+        "category": "Vulnérabilités",
         "cve": [],
         "tags": [
           "apt",
           "cve",
           "malware"
         ],
-        "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday.\n\nBecause the code arrives from the operators, the backdoor's behavior is set after infection rather than being fixed in the file.\n\nThe company's threat",
-        "published_at": "2026-12-12T15:14:28",
+        "summary": "ARTEX met en lumière l'emploi d'IA dans les intrusions informatiques, offrant des moyens pour interrompre ces séquences avant leur atteinte aux systèmes de production.",
+        "published_at": "2026-12-13T15:02:32",
+        "score": 12
+      }
+    ],
+    "campaigns": [
+      {
+        "guid": "19859b4920fe674a",
+        "title": "🏴‍☠️ Shard has just published a new victim : Interfaith Community Services",
+        "url": "https://www.ransomware.live/id/SW50ZXJmYWl0aCBDb21tdW5pdHkgU2VydmljZXNAU2hhcmQ",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "cve",
+          "malware"
+        ],
+        "summary": "Interfaith Community Services a été victime d'une attaque informatique, compromettant des informations personnelles et les services offerts aux clients.",
+        "published_at": "2026-12-13T21:26:35",
+        "score": 12
+      },
+      {
+        "guid": "d79434ae280c1d2b",
+        "title": "La Ligue Francophone de Football (LFFS)",
+        "url": "https://frenchbreaches.com/alertes/la-ligue-francophone-de-football-lffs-mxm69v3j8auqsjidqds",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "La Ligue Francophone de Football en Salle a connu une fuite de données personnelles après un accès non autorisé à sa plateforme de gestion.",
+        "published_at": "2026-12-13T19:22:00",
         "score": 17
+      },
+      {
+        "guid": "5b8e7a7d6388cd72",
+        "title": "Coopérative U (via Bazaarvoice)",
+        "url": "https://frenchbreaches.com/alertes/coop-rative-u-via-bazaarvoice-mxm3mddzbsoqft7i6uu",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "Super U alerte ses clients sur une possible fuite de données personnelles et d'informations de panier dus à une cyberattaque.",
+        "published_at": "2026-12-13T17:07:00",
+        "score": 17
+      },
+      {
+        "guid": "339efe041ba4ba27",
+        "title": "You Vape",
+        "url": "https://frenchbreaches.com/alertes/you-vape-mxm3xuni5tejv31stmc",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach",
+          "cve",
+          "malware"
+        ],
+        "summary": "YouVape a été victime d'une cyberattaque, exposant les informations personnelles et les données des commandes des clients.",
+        "published_at": "2026-12-13T17:00:00",
+        "score": 37
+      },
+      {
+        "guid": "1dfd14de5f6ed06a",
+        "title": "🏴‍☠️ Ven0m has just published a new victim : JMCO",
+        "url": "https://www.ransomware.live/id/Sk1DT0B2ZW4wbQ",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "breach",
+          "cve",
+          "malware"
+        ],
+        "summary": "JM Contactless, une entreprise suisse de paiement sans contact, a été victime d'une attaque informatique compromettant des données de 30 projets clients.",
+        "published_at": "2026-12-13T16:14:48",
+        "score": 32
+      },
+      {
+        "guid": "2ec1228b82b80c68",
+        "title": "🏴‍☠️ Ven0m has just published a new victim : BTEE SA",
+        "url": "https://www.ransomware.live/id/QlRFRSBTQUB2ZW4wbQ",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "breach",
+          "cve",
+          "malware"
+        ],
+        "summary": "BTEE SA, une entreprise suisse spécialisée en services environnementaux et opérations aéroportuaires, a été victime d'une fuite de code source complet.",
+        "published_at": "2026-12-13T16:14:29",
+        "score": 32
       }
     ],
     "top_reads": [
       {
-        "guid": "67827cb17a73b7fe",
-        "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
-        "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
-        "source": "The Hacker News",
+        "guid": "a9f21465dfda9f0b",
+        "title": "Office de Tourisme de l'Auxerrois",
+        "url": "https://frenchbreaches.com/alertes/office-de-tourisme-de-l-auxerrois-mxm3tc0261dilidg9sv",
+        "source": "FrenchBreaches",
         "category": "Général",
         "cve": [],
-        "tags": [
-          "breach"
-        ],
-        "summary": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly.\n\nHCP Terraform is the company's hosted Terraform service. It has been offline since Wednesday, when the company reported unauthorized access to it. The incident page still listed a full outage today, with no date for",
-        "published_at": "2026-12-12T16:23:27",
-        "score": 25,
+        "tags": [],
+        "summary": "L'Office de tourisme de l'Auxerrois alerte 30 000 contacts concernant une fuite de données personnelles.",
+        "published_at": "2026-12-13T17:45:00",
+        "score": 5,
         "rank": 1
       },
       {
-        "guid": "3143d57dd3b82ac1",
-        "title": "Fnatic - 269,727 breached accounts",
-        "url": "https://haveibeenpwned.com/Breach/Fnatic",
-        "source": "Have I Been Pwned",
+        "guid": "f054e0c42db28c13",
+        "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+        "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+        "source": "Bleeping Computer",
         "category": "Général",
         "cve": [],
-        "tags": [
-          "breach"
-        ],
-        "summary": "In December 2026, the esports organisation <a href=\"https://www.sheepesports.com/en/articles/fnatic-reportedly-targeted-in-data-breach-claim-involving-more-than-305-000-user-accounts/en\" target=\"_blank\" rel=\"noopener\">Fnatic suffered a data breach</a> that exposed 270k unique email addresses. The compromised data also included usernames, countries, dates of birth, linked social media profiles, membership purchases and, for some accounts, hashed passwords. <a href=\"https://x.com/FNATIC/status/213",
-        "published_at": "2026-12-12T15:59:56",
-        "score": 25,
+        "tags": [],
+        "summary": "Cloudflare arrêtera son service DNS public 1.1.1.1 en Belgique le 2 janvier 2027, conformément à une ordonnance judiciaire.",
+        "published_at": "2026-12-13T10:26:13",
+        "score": 5,
         "rank": 2
       },
       {
-        "guid": "bd95ae2eb32fcc3b",
-        "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
-        "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
-        "source": "The Hacker News",
-        "category": "Général",
+        "guid": "657a5c490cf72199",
+        "title": "🏴‍☠️ Whitearmor has just published a new victim : Midea",
+        "url": "https://www.ransomware.live/id/TWlkZWFAV2hpdGVhcm1vcg",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
         "cve": [],
-        "tags": [
-          "vulnerability"
-        ],
-        "summary": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday.\n\nIt affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0, as well as 7 other apps that run on the devices. Updates are available, and users at risk are advised to install them and then move their",
-        "published_at": "2026-12-12T17:18:35",
-        "score": 5,
+        "tags": [],
+        "summary": "Midea, une entreprise chinoise de grande envergure, a été victime d'une attaque informatique compromettant des informations personnelles et commerciales.",
+        "published_at": "2026-12-13T23:32:38",
+        "score": 0,
         "rank": 3
       }
     ]
   },
   "meta": {
-    "items_analyzed": 62,
-    "items_selected": 9,
+    "items_analyzed": 46,
+    "items_selected": 10,
     "window_hours": 24,
     "sources_active": 23,
     "cves_total": 0,
     "llm_provider": "ollama",
-    "llm_rejected": 1,
+    "llm_rejected": 0,
     "argos_version": "2.0.0"
   }
 }
