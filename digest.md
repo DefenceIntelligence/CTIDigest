@@ -1,77 +1,94 @@
-# 🛡️ ARGOS CTI Digest — 14 décembre 2026
+# 🛡️ ARGOS CTI Digest — 15 décembre 2026
 
-> Généré le 14/12/2026 à 03:01 UTC  ·  46 items analysés  ·  10 sélectionnés  ·  23 sources actives
+> Généré le 15/12/2026 à 03:01 UTC  ·  105 items analysés  ·  12 sélectionnés  ·  23 sources actives
 
 ---
 
 ## 🔴 Vulnérabilités critiques
 
-### [ArtexPot: Defensive Deception, (Sun, Dec 13th)](https://isc.sans.edu/diary/rss/33618)
-**Source :** SANS ISC  **Publié :** 13/12/2026 15:02 UTC
-`apt` `cve` `malware`
-ARTEX met en lumière l'emploi d'IA dans les intrusions informatiques, offrant des moyens pour interrompre ces séquences avant leur atteinte aux systèmes de production.
+### [Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers](https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html)
+**Source :** The Hacker News  **Publié :** 14/12/2026 15:33 UTC  **CVE :** `CVE-2026-142748`, `CVE-2026-145705`
+`breach` `cve` `vulnerability`
+Etherscan a signalé que des attaquants ont exploité deux vulnérabilités récentes dans ASP.NET et IIS pour compromettre certaines de ses serveurs.
+
+---
+
+### [Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex](https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html)
+**Source :** The Hacker News  **Publié :** 14/12/2026 13:27 UTC  **CVE :** `CVE-2026-140097`
+`apt` `cve` `malware` `vulnerability`
+Des cyberattaquants exploitent une vulnérabilité critique dans Vite pour déployer un backdoor visant des outils d’IA comme Claude et Codex.
+
+---
+
+### [G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities](https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises)
+**Source :** CISA Advisories  **Publié :** 14/12/2026 12:00 UTC
+`breach` `cve` `malware` `ransomware`
+Un communiqué conjoint du CISA et de la G7 reconnaît l'importance des PME en termes de sécurité informatique, d'économie nationale et de chaîne d'approvisionnement mondiale.
 
 ---
 
 ## 🟠 Campagnes & groupes actifs
 
-### [🏴‍☠️ Shard has just published a new victim : Interfaith Community Services](https://www.ransomware.live/id/SW50ZXJmYWl0aCBDb21tdW5pdHkgU2VydmljZXNAU2hhcmQ)
-**Source :** Ransomware.live News  **Publié :** 13/12/2026 21:26 UTC
-`cve` `malware`
-Interfaith Community Services a été victime d'une attaque informatique, compromettant des informations personnelles et les services offerts aux clients.
+### [🏴‍☠️ Gorgona has just published a new victim : fi*********ub.ru](https://www.ransomware.live/id/ZmkqKioqKioqKip1Yi5ydUBHb3Jnb25h)
+**Source :** Ransomware.live News  **Publié :** 14/12/2026 23:24 UTC
+`breach` `malware`
+Gorgona a compromis fi*********ub.ru, une cible rapportée générant 4.8 millions de dollars avec 20-50 employés et 1 gigaoctet de données financières volées.
 
 ---
 
-### [La Ligue Francophone de Football (LFFS)](https://frenchbreaches.com/alertes/la-ligue-francophone-de-football-lffs-mxm69v3j8auqsjidqds)
-**Source :** FrenchBreaches  **Publié :** 13/12/2026 19:22 UTC
+### [🏴‍☠️ 2027 dataleaks has just published a new victim : Swanson, Martin & Bell](https://www.ransomware.live/id/U3dhbnNvbiwgTWFydGluICYgQmVsbEAyMDI3IERhdGFsZWFrcw)
+**Source :** Ransomware.live News  **Publié :** 14/12/2026 23:20 UTC
+`apt` `malware`
+2027 dataleaks a publié un nouveau vole de données chez Swanson, Martin & Bell exposant des informations médicales et juridiques détaillées.
+
+---
+
+### [World Freight Company (WFC)](https://frenchbreaches.com/alertes/world-freight-company-wfc-mxntwk10e56iujppc1u)
+**Source :** FrenchBreaches  **Publié :** 14/12/2026 23:11 UTC
 `malware`
-La Ligue Francophone de Football en Salle a connu une fuite de données personnelles après un accès non autorisé à sa plateforme de gestion.
+World Freight Company, une entreprise spécialisée dans le fret aérien, a subi une cyberattaque visant à compromettre ses informations.
 
 ---
 
-### [Coopérative U (via Bazaarvoice)](https://frenchbreaches.com/alertes/coop-rative-u-via-bazaarvoice-mxm3mddzbsoqft7i6uu)
-**Source :** FrenchBreaches  **Publié :** 13/12/2026 17:07 UTC
+### [e-Liberty](https://frenchbreaches.com/alertes/e-liberty-mxnte2ymfi1dgafwhh)
+**Source :** FrenchBreaches  **Publié :** 14/12/2026 23:02 UTC
 `malware`
-Super U alerte ses clients sur une possible fuite de données personnelles et d'informations de panier dus à une cyberattaque.
+Une cyberattaque menace les données des skieurs après le piratage d'e-Liberty, un fournisseur de solutions de vente en ligne pour les sports d'hiver.
 
 ---
 
-### [You Vape](https://frenchbreaches.com/alertes/you-vape-mxm3xuni5tejv31stmc)
-**Source :** FrenchBreaches  **Publié :** 13/12/2026 17:00 UTC
-`breach` `cve` `malware`
-YouVape a été victime d'une cyberattaque, exposant les informations personnelles et les données des commandes des clients.
+### [Les Saisies (via e-Liberty)](https://frenchbreaches.com/alertes/les-saisies-via-e-liberty-mxnt3ta9hmc53ufg1oo)
+**Source :** FrenchBreaches  **Publié :** 14/12/2026 22:47 UTC
+`breach` `malware`
+Les Saisies a informé ses clients qu'un piratage potentiellement compromettant leurs données personnelles aurait été réalisé via e-Liberty.
 
 ---
 
-### [🏴‍☠️ Ven0m has just published a new victim : JMCO](https://www.ransomware.live/id/Sk1DT0B2ZW4wbQ)
-**Source :** Ransomware.live News  **Publié :** 13/12/2026 16:14 UTC
-`breach` `cve` `malware`
-JM Contactless, une entreprise suisse de paiement sans contact, a été victime d'une attaque informatique compromettant des données de 30 projets clients.
-
----
-
-### [🏴‍☠️ Ven0m has just published a new victim : BTEE SA](https://www.ransomware.live/id/QlRFRSBTQUB2ZW4wbQ)
-**Source :** Ransomware.live News  **Publié :** 13/12/2026 16:14 UTC
-`breach` `cve` `malware`
-BTEE SA, une entreprise suisse spécialisée en services environnementaux et opérations aéroportuaires, a été victime d'une fuite de code source complet.
+### [Mont-Blanc Natural Resort (via e-Liberty)](https://frenchbreaches.com/alertes/mont-blanc-natural-resort-via-e-liberty-mxnswl1dpe5z4nfi23)
+**Source :** FrenchBreaches  **Publié :** 14/12/2026 22:40 UTC
+`breach` `malware`
+Des cyberattaques menacent les skieurs du massif du Mont-Blanc avec un piratage possible de leurs données personnelles par e-Liberty.
 
 ---
 
 ## 📖 Top 3 à lire
 
-### 1. [Office de Tourisme de l'Auxerrois](https://frenchbreaches.com/alertes/office-de-tourisme-de-l-auxerrois-mxm3tc0261dilidg9sv)
-**Source :** FrenchBreaches  **Publié :** 13/12/2026 17:45 UTC  **Score :** 5
-L'Office de tourisme de l'Auxerrois alerte 30 000 contacts concernant une fuite de données personnelles.
+### 1. [Moscow film school suspends instructor after hackers expose sexual harassment allegations](https://therecord.media/moscow-film-school-suspens-instructor-hack-sexual-harassment)
+**Source :** The Record  **Publié :** 14/12/2026 14:45 UTC  **Score :** 35
+`breach`
+Un professeur d'une école cinématographique moscovite a été suspendu après des hackers ont révélé des allégations de harcèlement sexuel, exigeant des preuves compromettantes.
 
-### 2. [Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2](https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/)
-**Source :** Bleeping Computer  **Publié :** 13/12/2026 10:26 UTC  **Score :** 5
-Cloudflare arrêtera son service DNS public 1.1.1.1 en Belgique le 2 janvier 2027, conformément à une ordonnance judiciaire.
+### 2. [Deloitte discloses data breach affecting employee payroll info](https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/)
+**Source :** Bleeping Computer  **Publié :** 14/12/2026 05:40 UTC  **Score :** 25
+`breach`
+Deloitte informe ses employés d'un accès non autorisé à leurs informations salariales et personnelles en septembre.
 
-### 3. [🏴‍☠️ Whitearmor has just published a new victim : Midea](https://www.ransomware.live/id/TWlkZWFAV2hpdGVhcm1vcg)
-**Source :** Ransomware.live News  **Publié :** 13/12/2026 23:32 UTC  **Score :** 0
-Midea, une entreprise chinoise de grande envergure, a été victime d'une attaque informatique compromettant des informations personnelles et commerciales.
+### 3. [Atlantique Caisses Systèmes (ACS)](https://frenchbreaches.com/alertes/atlantique-caisses-syst-mes-acs-mxmmtqttw9i9dyffqsq)
+**Source :** FrenchBreaches  **Publié :** 14/12/2026 03:03 UTC  **Score :** 25
+`breach`
+Atlantique Caisses Systèmes (ACS) informe de la potentiel compromission de données professionnelles et personnelles de milliers de professionnels français.
 
 ---
 
 *ARGOS CTI Digest · Defence Intelligence · [defintelligence.fr](https://defintelligence.fr)*  
-*Archivé dans `/archive/2026-12/digest-2026-12-14.md`*
+*Archivé dans `/archive/2026-12/digest-2026-12-15.md`*
