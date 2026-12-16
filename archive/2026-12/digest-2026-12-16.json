@@ -1,0 +1,309 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T03:01:10.193523+00:00",
+  "github": {},
+  "sections": {
+    "vulnerabilities": [
+      {
+        "guid": "ff3cd27aa58a1e36",
+        "title": "Siemens WIBU CodeMeter Runtime",
+        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
+        "source": "CISA Advisories",
+        "category": "Vulnérabilités",
+        "cve": [
+          "CVE-2026-81572",
+          "CVE-2026-81573",
+          "CVE-2026-81574",
+          "CVE-2026-81575",
+          "CVE-2026-81576"
+        ],
+        "tags": [
+          "cve",
+          "vulnerability"
+        ],
+        "summary": "Siemens a publié des mises à jour pour CodeMeter Runtime affecté par plusieurs vulnérabilités.",
+        "published_at": "2026-12-15T12:00:00",
+        "score": 15
+      },
+      {
+        "guid": "7d90f41a3d1aac16",
+        "title": "Siemens COMOS",
+        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07",
+        "source": "CISA Advisories",
+        "category": "Vulnérabilités",
+        "cve": [
+          "CVE-2026-6306",
+          "CVE-2026-6361",
+          "CVE-2026-6305",
+          "CVE-2026-4455",
+          "CVE-2026-2648"
+        ],
+        "tags": [
+          "cve",
+          "vulnerability"
+        ],
+        "summary": "COMOS est impacté par des vulnérabilités de débordement de tampon et Siemens a mis à disposition une nouvelle version.",
+        "published_at": "2026-12-15T12:00:00",
+        "score": 15
+      },
+      {
+        "guid": "5aa0faf9e012abaf",
+        "title": "Siemens Polarion",
+        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
+        "source": "CISA Advisories",
+        "category": "Vulnérabilités",
+        "cve": [
+          "CVE-2026-103861",
+          "CVE-2026-33859",
+          "CVE-2026-33861",
+          "CVE-2026-33860",
+          "CVE-2026-103862"
+        ],
+        "tags": [
+          "cve",
+          "vulnerability"
+        ],
+        "summary": "Siemens Polarion V2506 est affecté par plusieurs vulnérabilités potentiellement exploitable.",
+        "published_at": "2026-12-15T12:00:00",
+        "score": 15
+      },
+      {
+        "guid": "5e4a75afddccf3de",
+        "title": "Siemens SIMATIC S7-1500",
+        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15",
+        "source": "CISA Advisories",
+        "category": "Vulnérabilités",
+        "cve": [
+          "CVE-2026-136162",
+          "CVE-2026-136161"
+        ],
+        "tags": [
+          "cve",
+          "vulnerability"
+        ],
+        "summary": "SIMATIC S7-1500 comporte deux vulnérabilités qui pourraient être exploitées par un attaquant non authentifié.",
+        "published_at": "2026-12-15T12:00:00",
+        "score": 15
+      },
+      {
+        "guid": "4afae8095a18ac6c",
+        "title": "Siemens Building X Access for Android/iOS",
+        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06",
+        "source": "CISA Advisories",
+        "category": "Vulnérabilités",
+        "cve": [
+          "CVE-2026-101199",
+          "CVE-2026-101194"
+        ],
+        "tags": [
+          "cve",
+          "vulnerability"
+        ],
+        "summary": "La version Building X Access pour Android/iOS est affectée par des vulnérabilités d'autorisation OAuth.",
+        "published_at": "2026-12-15T12:00:00",
+        "score": 15
+      },
+      {
+        "guid": "14cf27ac563e6572",
+        "title": "Siemens Tecnomatix Plant Simulation",
+        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
+        "source": "CISA Advisories",
+        "category": "Vulnérabilités",
+        "cve": [
+          "CVE-2026-121004",
+          "CVE-2026-121005"
+        ],
+        "tags": [
+          "cve",
+          "vulnerability"
+        ],
+        "summary": "Tecnomatix Plant Simulation contient deux vulnérabilités de lecture de fichiers qui pourraient provoquer un plantage.",
+        "published_at": "2026-12-15T12:00:00",
+        "score": 15
+      },
+      {
+        "guid": "8641581b086d3c21",
+        "title": "Siemens SCALANCE LPE9403 and LPE9423",
+        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10",
+        "source": "CISA Advisories",
+        "category": "Vulnérabilités",
+        "cve": [
+          "CVE-2026-101197",
+          "CVE-2026-101198"
+        ],
+        "tags": [
+          "cve",
+          "vulnerability"
+        ],
+        "summary": "SCALANCE LPE9403 et LPE9423 avec Firmware ≤ V5.0 sont affectés par des vulnérabilités de corruption de mémoire.",
+        "published_at": "2026-12-15T12:00:00",
+        "score": 15
+      },
+      {
+        "guid": "799a706a458ed8dc",
+        "title": "Schneider Electric Google Brotli Decoder",
+        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
+        "source": "CISA Advisories",
+        "category": "Vulnérabilités",
+        "cve": [
+          "CVE-2026-111497",
+          "CVE-2026-1114"
+        ],
+        "tags": [
+          "breach",
+          "cve",
+          "malware",
+          "vulnerability"
+        ],
+        "summary": "Schneider Electric a identifié une vulnérabilité critique dans le décodeur Brotli Google, impactant plusieurs produits.",
+        "published_at": "2026-12-15T12:00:00",
+        "score": 47
+      }
+    ],
+    "campaigns": [
+      {
+        "guid": "0f1085a970c7489d",
+        "title": "Volfoni (via La Bonne App)",
+        "url": "https://frenchbreaches.com/alertes/volfoni-via-la-bonne-app-mxpd2xf7h53scco4d67",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "La fuite de données chez La Bonne App pourrait affecter les clients des restaurants italiens Volfoni.",
+        "published_at": "2026-12-16T00:56:00",
+        "score": 17
+      },
+      {
+        "guid": "d16b8c229569ee3c",
+        "title": "Hippopotamus (via La Bonne App)",
+        "url": "https://frenchbreaches.com/alertes/hippopotamus-via-la-bonne-app-mxpcqfhhlvt84wfpxg",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "Les données des clients d'Hippopotamus sont exposées après le piratage de La Bonne App.",
+        "published_at": "2026-12-16T00:44:00",
+        "score": 17
+      },
+      {
+        "guid": "95b9a6a7dffd475e",
+        "title": "Darjeeling (via Yotpo)",
+        "url": "https://frenchbreaches.com/alertes/darjeeling-via-yotpo-mxpcdtjlj0kwix93av",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach",
+          "malware"
+        ],
+        "summary": "Fuite de données chez Darjeeling après le piratage de Yotpo.",
+        "published_at": "2026-12-16T00:35:00",
+        "score": 37
+      },
+      {
+        "guid": "c8124cfe7ef25473",
+        "title": "Office de tourisme Belledonne-Chartreuse (via Nurtik)",
+        "url": "https://frenchbreaches.com/alertes/office-de-tourisme-belledonne-chartreuse-via-nurtik-mxpc2sbcku2ucbx425",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "Cyberattaque sur l'office de tourisme Belledonne-Chartreuse en Isère.",
+        "published_at": "2026-12-16T00:27:00",
+        "score": 17
+      },
+      {
+        "guid": "058b3f1989dbd741",
+        "title": "Office de tourisme de Bénodet (via Nurtik)",
+        "url": "https://frenchbreaches.com/alertes/office-de-tourisme-de-b-nodet-via-nurtik-mxpbzmh0y484xfljd6",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "Fuite de données chez l'office de tourisme de Bénodet, Finistère.",
+        "published_at": "2026-12-16T00:25:00",
+        "score": 17
+      },
+      {
+        "guid": "65a05590408ed7af",
+        "title": "Office de tourisme du Pays Bigouden (via Nurtik)",
+        "url": "https://frenchbreaches.com/alertes/office-de-tourisme-du-pays-bigouden-via-nurtik-mxpbwrlqt4c4vg9341o",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "L'office de tourisme du Pays Bigouden victime du piratage de Nurtik Les visiteurs et les professionnels du tourisme du Pays Bigouden, dans le Finistère, sont concernés par une fuite de données personnelles. L'office de tourisme confirme avoir été touché par une cyberattaque visan…",
+        "published_at": "2026-12-16T00:22:00",
+        "score": 17
+      }
+    ],
+    "top_reads": [
+      {
+        "guid": "d8826a85f27b4c2c",
+        "title": "Healthcare imaging giant RadNet reports multiple AI-backed cyber intrusions",
+        "url": "https://therecord.media/radnet-radiology-company-reports-cyberattacks",
+        "source": "The Record",
+        "category": "Éditorial",
+        "cve": [],
+        "tags": [
+          "breach"
+        ],
+        "summary": "A report to the SEC by RadNet lists three incidents in October, November and December — each of which likely exposed patient data.",
+        "published_at": "2026-12-15T16:11:00",
+        "score": 35,
+        "rank": 1
+      },
+      {
+        "guid": "a490964404b92173",
+        "title": "Au Bureau (via La Bonne App)",
+        "url": "https://frenchbreaches.com/alertes/au-bureau-via-la-bonne-app-mxpcub90t0tsgryrsy",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach"
+        ],
+        "summary": "Fuite de données chez Au Bureau concernant le programme de fidélité des restaurants.",
+        "published_at": "2026-12-16T00:47:00",
+        "score": 25,
+        "rank": 2
+      },
+      {
+        "guid": "509d7fa6d8699770",
+        "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
+        "url": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach"
+        ],
+        "summary": "TL;DR:\n\n\n  The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup.\n  Your riskiest new developers sit in finance and marketing: AI assistants let anyone build an app in minutes, and agents copy-paste keys into code, logs, and transcripts, far from",
+        "published_at": "2026-12-15T16:30:00",
+        "score": 25,
+        "rank": 3
+      }
+    ]
+  },
+  "meta": {
+    "items_analyzed": 124,
+    "items_selected": 17,
+    "window_hours": 24,
+    "sources_active": 23,
+    "cves_total": 25,
+    "llm_provider": "ollama",
+    "llm_rejected": 1,
+    "argos_version": "2.0.0"
+  }
+}
