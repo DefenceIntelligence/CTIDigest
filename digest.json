@@ -1,129 +1,199 @@
 {
   "schema_version": "1.0",
-  "date": "2026-12-15",
-  "generated_at": "2026-12-15T03:01:04.559524+00:00",
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T03:01:10.193523+00:00",
   "github": {},
   "sections": {
     "vulnerabilities": [
       {
-        "guid": "6cbbc37f0d703838",
-        "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
-        "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
-        "source": "The Hacker News",
-        "category": "Général",
-        "cve": [
-          "CVE-2026-142748",
-          "CVE-2026-145705"
-        ],
-        "tags": [
-          "breach",
-          "cve",
-          "vulnerability"
-        ],
-        "summary": "Etherscan a signalé que des attaquants ont exploité deux vulnérabilités récentes dans ASP.NET et IIS pour compromettre certaines de ses serveurs.",
-        "published_at": "2026-12-14T15:33:00",
-        "score": 40
-      },
-      {
-        "guid": "96715e1c246ab32e",
-        "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
-        "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
-        "source": "The Hacker News",
-        "category": "Général",
-        "cve": [
-          "CVE-2026-140097"
-        ],
-        "tags": [
-          "apt",
-          "cve",
-          "malware",
-          "vulnerability"
-        ],
-        "summary": "Des cyberattaquants exploitent une vulnérabilité critique dans Vite pour déployer un backdoor visant des outils d’IA comme Claude et Codex.",
-        "published_at": "2026-12-14T13:27:25",
-        "score": 32
-      },
-      {
-        "guid": "1ac8cd593c6fe992",
-        "title": "G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities",
-        "url": "https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises",
+        "guid": "ff3cd27aa58a1e36",
+        "title": "Siemens WIBU CodeMeter Runtime",
+        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
         "source": "CISA Advisories",
         "category": "Vulnérabilités",
-        "cve": [],
+        "cve": [
+          "CVE-2026-81572",
+          "CVE-2026-81573",
+          "CVE-2026-81574",
+          "CVE-2026-81575",
+          "CVE-2026-81576"
+        ],
+        "tags": [
+          "cve",
+          "vulnerability"
+        ],
+        "summary": "Siemens a publié des mises à jour pour CodeMeter Runtime affecté par plusieurs vulnérabilités.",
+        "published_at": "2026-12-15T12:00:00",
+        "score": 15
+      },
+      {
+        "guid": "7d90f41a3d1aac16",
+        "title": "Siemens COMOS",
+        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07",
+        "source": "CISA Advisories",
+        "category": "Vulnérabilités",
+        "cve": [
+          "CVE-2026-6306",
+          "CVE-2026-6361",
+          "CVE-2026-6305",
+          "CVE-2026-4455",
+          "CVE-2026-2648"
+        ],
+        "tags": [
+          "cve",
+          "vulnerability"
+        ],
+        "summary": "COMOS est impacté par des vulnérabilités de débordement de tampon et Siemens a mis à disposition une nouvelle version.",
+        "published_at": "2026-12-15T12:00:00",
+        "score": 15
+      },
+      {
+        "guid": "5aa0faf9e012abaf",
+        "title": "Siemens Polarion",
+        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
+        "source": "CISA Advisories",
+        "category": "Vulnérabilités",
+        "cve": [
+          "CVE-2026-103861",
+          "CVE-2026-33859",
+          "CVE-2026-33861",
+          "CVE-2026-33860",
+          "CVE-2026-103862"
+        ],
+        "tags": [
+          "cve",
+          "vulnerability"
+        ],
+        "summary": "Siemens Polarion V2506 est affecté par plusieurs vulnérabilités potentiellement exploitable.",
+        "published_at": "2026-12-15T12:00:00",
+        "score": 15
+      },
+      {
+        "guid": "5e4a75afddccf3de",
+        "title": "Siemens SIMATIC S7-1500",
+        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15",
+        "source": "CISA Advisories",
+        "category": "Vulnérabilités",
+        "cve": [
+          "CVE-2026-136162",
+          "CVE-2026-136161"
+        ],
+        "tags": [
+          "cve",
+          "vulnerability"
+        ],
+        "summary": "SIMATIC S7-1500 comporte deux vulnérabilités qui pourraient être exploitées par un attaquant non authentifié.",
+        "published_at": "2026-12-15T12:00:00",
+        "score": 15
+      },
+      {
+        "guid": "4afae8095a18ac6c",
+        "title": "Siemens Building X Access for Android/iOS",
+        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06",
+        "source": "CISA Advisories",
+        "category": "Vulnérabilités",
+        "cve": [
+          "CVE-2026-101199",
+          "CVE-2026-101194"
+        ],
+        "tags": [
+          "cve",
+          "vulnerability"
+        ],
+        "summary": "La version Building X Access pour Android/iOS est affectée par des vulnérabilités d'autorisation OAuth.",
+        "published_at": "2026-12-15T12:00:00",
+        "score": 15
+      },
+      {
+        "guid": "14cf27ac563e6572",
+        "title": "Siemens Tecnomatix Plant Simulation",
+        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
+        "source": "CISA Advisories",
+        "category": "Vulnérabilités",
+        "cve": [
+          "CVE-2026-121004",
+          "CVE-2026-121005"
+        ],
+        "tags": [
+          "cve",
+          "vulnerability"
+        ],
+        "summary": "Tecnomatix Plant Simulation contient deux vulnérabilités de lecture de fichiers qui pourraient provoquer un plantage.",
+        "published_at": "2026-12-15T12:00:00",
+        "score": 15
+      },
+      {
+        "guid": "8641581b086d3c21",
+        "title": "Siemens SCALANCE LPE9403 and LPE9423",
+        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10",
+        "source": "CISA Advisories",
+        "category": "Vulnérabilités",
+        "cve": [
+          "CVE-2026-101197",
+          "CVE-2026-101198"
+        ],
+        "tags": [
+          "cve",
+          "vulnerability"
+        ],
+        "summary": "SCALANCE LPE9403 et LPE9423 avec Firmware ≤ V5.0 sont affectés par des vulnérabilités de corruption de mémoire.",
+        "published_at": "2026-12-15T12:00:00",
+        "score": 15
+      },
+      {
+        "guid": "799a706a458ed8dc",
+        "title": "Schneider Electric Google Brotli Decoder",
+        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
+        "source": "CISA Advisories",
+        "category": "Vulnérabilités",
+        "cve": [
+          "CVE-2026-111497",
+          "CVE-2026-1114"
+        ],
         "tags": [
           "breach",
           "cve",
           "malware",
-          "ransomware"
+          "vulnerability"
         ],
-        "summary": "Un communiqué conjoint du CISA et de la G7 reconnaît l'importance des PME en termes de sécurité informatique, d'économie nationale et de chaîne d'approvisionnement mondiale.",
-        "published_at": "2026-12-14T12:00:00",
-        "score": 32
+        "summary": "Schneider Electric a identifié une vulnérabilité critique dans le décodeur Brotli Google, impactant plusieurs produits.",
+        "published_at": "2026-12-15T12:00:00",
+        "score": 47
       }
     ],
     "campaigns": [
       {
-        "guid": "7a37225666632a47",
-        "title": "🏴‍☠️ Gorgona has just published a new victim : fi*********ub.ru",
-        "url": "https://www.ransomware.live/id/ZmkqKioqKioqKip1Yi5ydUBHb3Jnb25h",
-        "source": "Ransomware.live News",
-        "category": "Ransomware",
-        "cve": [],
-        "tags": [
-          "breach",
-          "malware"
-        ],
-        "summary": "Gorgona a compromis fi*********ub.ru, une cible rapportée générant 4.8 millions de dollars avec 20-50 employés et 1 gigaoctet de données financières volées.",
-        "published_at": "2026-12-14T23:24:38",
-        "score": 32
-      },
-      {
-        "guid": "72a87cdbb640c006",
-        "title": "🏴‍☠️ 2027 dataleaks has just published a new victim : Swanson, Martin & Bell",
-        "url": "https://www.ransomware.live/id/U3dhbnNvbiwgTWFydGluICYgQmVsbEAyMDI3IERhdGFsZWFrcw",
-        "source": "Ransomware.live News",
-        "category": "Ransomware",
-        "cve": [],
-        "tags": [
-          "apt",
-          "malware"
-        ],
-        "summary": "2027 dataleaks a publié un nouveau vole de données chez Swanson, Martin & Bell exposant des informations médicales et juridiques détaillées.",
-        "published_at": "2026-12-14T23:20:34",
-        "score": 12
-      },
-      {
-        "guid": "e6168bed05cc167e",
-        "title": "World Freight Company (WFC)",
-        "url": "https://frenchbreaches.com/alertes/world-freight-company-wfc-mxntwk10e56iujppc1u",
+        "guid": "0f1085a970c7489d",
+        "title": "Volfoni (via La Bonne App)",
+        "url": "https://frenchbreaches.com/alertes/volfoni-via-la-bonne-app-mxpd2xf7h53scco4d67",
         "source": "FrenchBreaches",
         "category": "Général",
         "cve": [],
         "tags": [
           "malware"
         ],
-        "summary": "World Freight Company, une entreprise spécialisée dans le fret aérien, a subi une cyberattaque visant à compromettre ses informations.",
-        "published_at": "2026-12-14T23:11:00",
+        "summary": "La fuite de données chez La Bonne App pourrait affecter les clients des restaurants italiens Volfoni.",
+        "published_at": "2026-12-16T00:56:00",
         "score": 17
       },
       {
-        "guid": "e80639d87c4c3227",
-        "title": "e-Liberty",
-        "url": "https://frenchbreaches.com/alertes/e-liberty-mxnte2ymfi1dgafwhh",
+        "guid": "d16b8c229569ee3c",
+        "title": "Hippopotamus (via La Bonne App)",
+        "url": "https://frenchbreaches.com/alertes/hippopotamus-via-la-bonne-app-mxpcqfhhlvt84wfpxg",
         "source": "FrenchBreaches",
         "category": "Général",
         "cve": [],
         "tags": [
           "malware"
         ],
-        "summary": "Une cyberattaque menace les données des skieurs après le piratage d'e-Liberty, un fournisseur de solutions de vente en ligne pour les sports d'hiver.",
-        "published_at": "2026-12-14T23:02:00",
+        "summary": "Les données des clients d'Hippopotamus sont exposées après le piratage de La Bonne App.",
+        "published_at": "2026-12-16T00:44:00",
         "score": 17
       },
       {
-        "guid": "bfa4f9f11fe7f9b9",
-        "title": "Les Saisies (via e-Liberty)",
-        "url": "https://frenchbreaches.com/alertes/les-saisies-via-e-liberty-mxnt3ta9hmc53ufg1oo",
+        "guid": "95b9a6a7dffd475e",
+        "title": "Darjeeling (via Yotpo)",
+        "url": "https://frenchbreaches.com/alertes/darjeeling-via-yotpo-mxpcdtjlj0kwix93av",
         "source": "FrenchBreaches",
         "category": "Général",
         "cve": [],
@@ -131,82 +201,109 @@
           "breach",
           "malware"
         ],
-        "summary": "Les Saisies a informé ses clients qu'un piratage potentiellement compromettant leurs données personnelles aurait été réalisé via e-Liberty.",
-        "published_at": "2026-12-14T22:47:00",
+        "summary": "Fuite de données chez Darjeeling après le piratage de Yotpo.",
+        "published_at": "2026-12-16T00:35:00",
         "score": 37
       },
       {
-        "guid": "dc4595c2aff2a0e2",
-        "title": "Mont-Blanc Natural Resort (via e-Liberty)",
-        "url": "https://frenchbreaches.com/alertes/mont-blanc-natural-resort-via-e-liberty-mxnswl1dpe5z4nfi23",
+        "guid": "c8124cfe7ef25473",
+        "title": "Office de tourisme Belledonne-Chartreuse (via Nurtik)",
+        "url": "https://frenchbreaches.com/alertes/office-de-tourisme-belledonne-chartreuse-via-nurtik-mxpc2sbcku2ucbx425",
         "source": "FrenchBreaches",
         "category": "Général",
         "cve": [],
         "tags": [
-          "breach",
           "malware"
         ],
-        "summary": "Des cyberattaques menacent les skieurs du massif du Mont-Blanc avec un piratage possible de leurs données personnelles par e-Liberty.",
-        "published_at": "2026-12-14T22:40:00",
-        "score": 37
+        "summary": "Cyberattaque sur l'office de tourisme Belledonne-Chartreuse en Isère.",
+        "published_at": "2026-12-16T00:27:00",
+        "score": 17
+      },
+      {
+        "guid": "058b3f1989dbd741",
+        "title": "Office de tourisme de Bénodet (via Nurtik)",
+        "url": "https://frenchbreaches.com/alertes/office-de-tourisme-de-b-nodet-via-nurtik-mxpbzmh0y484xfljd6",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "Fuite de données chez l'office de tourisme de Bénodet, Finistère.",
+        "published_at": "2026-12-16T00:25:00",
+        "score": 17
+      },
+      {
+        "guid": "65a05590408ed7af",
+        "title": "Office de tourisme du Pays Bigouden (via Nurtik)",
+        "url": "https://frenchbreaches.com/alertes/office-de-tourisme-du-pays-bigouden-via-nurtik-mxpbwrlqt4c4vg9341o",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "L'office de tourisme du Pays Bigouden victime du piratage de Nurtik Les visiteurs et les professionnels du tourisme du Pays Bigouden, dans le Finistère, sont concernés par une fuite de données personnelles. L'office de tourisme confirme avoir été touché par une cyberattaque visan…",
+        "published_at": "2026-12-16T00:22:00",
+        "score": 17
       }
     ],
     "top_reads": [
       {
-        "guid": "c3017b3848e9ad7b",
-        "title": "Moscow film school suspends instructor after hackers expose sexual harassment allegations",
-        "url": "https://therecord.media/moscow-film-school-suspens-instructor-hack-sexual-harassment",
+        "guid": "d8826a85f27b4c2c",
+        "title": "Healthcare imaging giant RadNet reports multiple AI-backed cyber intrusions",
+        "url": "https://therecord.media/radnet-radiology-company-reports-cyberattacks",
         "source": "The Record",
         "category": "Éditorial",
         "cve": [],
         "tags": [
           "breach"
         ],
-        "summary": "Un professeur d'une école cinématographique moscovite a été suspendu après des hackers ont révélé des allégations de harcèlement sexuel, exigeant des preuves compromettantes.",
-        "published_at": "2026-12-14T14:45:00",
+        "summary": "A report to the SEC by RadNet lists three incidents in October, November and December — each of which likely exposed patient data.",
+        "published_at": "2026-12-15T16:11:00",
         "score": 35,
         "rank": 1
       },
       {
-        "guid": "81896fff83502665",
-        "title": "Deloitte discloses data breach affecting employee payroll info",
-        "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
-        "source": "Bleeping Computer",
-        "category": "Général",
-        "cve": [],
-        "tags": [
-          "breach"
-        ],
-        "summary": "Deloitte informe ses employés d'un accès non autorisé à leurs informations salariales et personnelles en septembre.",
-        "published_at": "2026-12-14T05:40:07",
-        "score": 25,
-        "rank": 2
-      },
-      {
-        "guid": "391983414436db3d",
-        "title": "Atlantique Caisses Systèmes (ACS)",
-        "url": "https://frenchbreaches.com/alertes/atlantique-caisses-syst-mes-acs-mxmmtqttw9i9dyffqsq",
+        "guid": "a490964404b92173",
+        "title": "Au Bureau (via La Bonne App)",
+        "url": "https://frenchbreaches.com/alertes/au-bureau-via-la-bonne-app-mxpcub90t0tsgryrsy",
         "source": "FrenchBreaches",
         "category": "Général",
         "cve": [],
         "tags": [
           "breach"
         ],
-        "summary": "Atlantique Caisses Systèmes (ACS) informe de la potentiel compromission de données professionnelles et personnelles de milliers de professionnels français.",
-        "published_at": "2026-12-14T03:03:00",
+        "summary": "Fuite de données chez Au Bureau concernant le programme de fidélité des restaurants.",
+        "published_at": "2026-12-16T00:47:00",
+        "score": 25,
+        "rank": 2
+      },
+      {
+        "guid": "509d7fa6d8699770",
+        "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
+        "url": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach"
+        ],
+        "summary": "TL;DR:\n\n\n  The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup.\n  Your riskiest new developers sit in finance and marketing: AI assistants let anyone build an app in minutes, and agents copy-paste keys into code, logs, and transcripts, far from",
+        "published_at": "2026-12-15T16:30:00",
         "score": 25,
         "rank": 3
       }
     ]
   },
   "meta": {
-    "items_analyzed": 105,
-    "items_selected": 12,
+    "items_analyzed": 124,
+    "items_selected": 17,
     "window_hours": 24,
     "sources_active": 23,
-    "cves_total": 3,
+    "cves_total": 25,
     "llm_provider": "ollama",
-    "llm_rejected": 0,
+    "llm_rejected": 1,
     "argos_version": "2.0.0"
   }
 }
