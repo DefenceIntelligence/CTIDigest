@@ -1,133 +1,115 @@
-# 🛡️ ARGOS CTI Digest — 16 décembre 2026
+# 🛡️ ARGOS CTI Digest — 17 décembre 2026
 
-> Généré le 16/12/2026 à 03:01 UTC  ·  124 items analysés  ·  17 sélectionnés  ·  23 sources actives
+> Généré le 17/12/2026 à 03:01 UTC  ·  196 items analysés  ·  15 sélectionnés  ·  23 sources actives
 
 ---
 
 ## 🔴 Vulnérabilités critiques
 
-### [Siemens WIBU CodeMeter Runtime](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17)
-**Source :** CISA Advisories  **Publié :** 15/12/2026 12:00 UTC  **CVE :** `CVE-2026-81572`, `CVE-2026-81573`, `CVE-2026-81574`, `CVE-2026-81575`, `CVE-2026-81576`
+### [CISA Adds 22 Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog)
+**Source :** CISA Advisories  **Publié :** 16/12/2026 12:00 UTC  **CVE :** `CVE-2024-25608`, `CVE-2023-45648`, `CVE-2025-4388`, `CVE-2022-32793`, `CVE-2024-3157`
 `cve` `vulnerability`
-Siemens a publié des mises à jour pour CodeMeter Runtime affecté par plusieurs vulnérabilités.
+CISA a ajouté 22 vulnérabilités à son catalogue des vulnérabilités exploitées, dont CVE-2022-0342 sur les pare-feu Zyxel.
 
 ---
 
-### [Siemens COMOS](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07)
-**Source :** CISA Advisories  **Publié :** 15/12/2026 12:00 UTC  **CVE :** `CVE-2026-6306`, `CVE-2026-6361`, `CVE-2026-6305`, `CVE-2026-4455`, `CVE-2026-2648`
+### [New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions](https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html)
+**Source :** The Hacker News  **Publié :** 17/12/2026 00:56 UTC  **CVE :** `CVE-2026-145930`
 `cve` `vulnerability`
-COMOS est impacté par des vulnérabilités de débordement de tampon et Siemens a mis à disposition une nouvelle version.
+Un nouveauflaw Linux appelé Dirty Wrap permet aux utilisateurs locaux non privilégiés d'obtenir des droits root sur certains systèmes.
 
 ---
 
-### [Siemens Polarion](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08)
-**Source :** CISA Advisories  **Publié :** 15/12/2026 12:00 UTC  **CVE :** `CVE-2026-103861`, `CVE-2026-33859`, `CVE-2026-33861`, `CVE-2026-33860`, `CVE-2026-103862`
+### [Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls](https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html)
+**Source :** The Hacker News  **Publié :** 17/12/2026 00:19 UTC  **CVE :** `CVE-2026-131524`
 `cve` `vulnerability`
-Siemens Polarion V2506 est affecté par plusieurs vulnérabilités potentiellement exploitable.
+Cisco a mis en garde contre une vulnérabilité critique CVE-2026-131524 exploité dans le pare-feu ASA et FTD, permettant l'exécution de code root.
 
 ---
 
-### [Siemens SIMATIC S7-1500](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15)
-**Source :** CISA Advisories  **Publié :** 15/12/2026 12:00 UTC  **CVE :** `CVE-2026-136162`, `CVE-2026-136161`
-`cve` `vulnerability`
-SIMATIC S7-1500 comporte deux vulnérabilités qui pourraient être exploitées par un attaquant non authentifié.
+### [GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images](https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html)
+**Source :** The Hacker News  **Publié :** 16/12/2026 16:54 UTC  **CVE :** `CVE-2026-151084`
+`cve` `patch` `vulnerability`
+GitLab a corrigé une vulnérabilité critique CVE-2026-151084 dans Image::ExifTool permettant l'exécution de code arbitraire.
 
 ---
 
-### [Siemens Building X Access for Android/iOS](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06)
-**Source :** CISA Advisories  **Publié :** 15/12/2026 12:00 UTC  **CVE :** `CVE-2026-101199`, `CVE-2026-101194`
-`cve` `vulnerability`
-La version Building X Access pour Android/iOS est affectée par des vulnérabilités d'autorisation OAuth.
+### [Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts](https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html)
+**Source :** The Hacker News  **Publié :** 16/12/2026 15:54 UTC  **CVE :** `CVE-2026-120017`
+`apt` `cve` `vulnerability`
+Threat actors exploitent une vulnérabilité CVE-2026-120017, CVSS 10.0, chez SAP NetWeaver AS ABAP et ABAP Platform.
 
 ---
 
-### [Siemens Tecnomatix Plant Simulation](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16)
-**Source :** CISA Advisories  **Publié :** 15/12/2026 12:00 UTC  **CVE :** `CVE-2026-121004`, `CVE-2026-121005`
+### [CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks](https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html)
+**Source :** The Hacker News  **Publié :** 16/12/2026 11:16 UTC  **CVE :** `CVE-2026-123903`
 `cve` `vulnerability`
-Tecnomatix Plant Simulation contient deux vulnérabilités de lecture de fichiers qui pourraient provoquer un plantage.
-
----
-
-### [Siemens SCALANCE LPE9403 and LPE9423](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10)
-**Source :** CISA Advisories  **Publié :** 15/12/2026 12:00 UTC  **CVE :** `CVE-2026-101197`, `CVE-2026-101198`
-`cve` `vulnerability`
-SCALANCE LPE9403 et LPE9423 avec Firmware ≤ V5.0 sont affectés par des vulnérabilités de corruption de mémoire.
-
----
-
-### [Schneider Electric Google Brotli Decoder](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03)
-**Source :** CISA Advisories  **Publié :** 15/12/2026 12:00 UTC  **CVE :** `CVE-2026-111497`, `CVE-2026-1114`
-`breach` `cve` `malware` `vulnerability`
-Schneider Electric a identifié une vulnérabilité critique dans le décodeur Brotli Google, impactant plusieurs produits.
+CISA a ajouté des vulnérabilités critiques de VMware vCenter et ONLYOFFICE au catalogue KEV, exploitées en réalité.
 
 ---
 
 ## 🟠 Campagnes & groupes actifs
 
-### [Volfoni (via La Bonne App)](https://frenchbreaches.com/alertes/volfoni-via-la-bonne-app-mxpd2xf7h53scco4d67)
-**Source :** FrenchBreaches  **Publié :** 16/12/2026 00:56 UTC
+### [Transports publics lausannois (TL)](https://frenchbreaches.com/alertes/transports-publics-lausannois-tl-mxqtd8wqq83skod6uy)
+**Source :** FrenchBreaches  **Publié :** 17/12/2026 01:19 UTC
 `malware`
-La fuite de données chez La Bonne App pourrait affecter les clients des restaurants italiens Volfoni.
+Les transports publics de Lausanne ont été victimes d'une cyberattaque, mettant plusieurs services numériques hors service.
 
 ---
 
-### [Hippopotamus (via La Bonne App)](https://frenchbreaches.com/alertes/hippopotamus-via-la-bonne-app-mxpcqfhhlvt84wfpxg)
-**Source :** FrenchBreaches  **Publié :** 16/12/2026 00:44 UTC
+### [Wonder e-card](https://frenchbreaches.com/alertes/wonder-e-card-mxqszodfibe7nox2l0f)
+**Source :** FrenchBreaches  **Publié :** 17/12/2026 01:08 UTC
 `malware`
-Les données des clients d'Hippopotamus sont exposées après le piratage de La Bonne App.
+Wonder e-card a subi une cyberattaque entraînant la perte de cartes cadeaux chez des clients.
 
 ---
 
-### [Darjeeling (via Yotpo)](https://frenchbreaches.com/alertes/darjeeling-via-yotpo-mxpcdtjlj0kwix93av)
-**Source :** FrenchBreaches  **Publié :** 16/12/2026 00:35 UTC
+### [OMEGA](https://frenchbreaches.com/alertes/omega-mxqs9fjnrahm1a8e)
+**Source :** FrenchBreaches  **Publié :** 17/12/2026 00:44 UTC
 `breach` `malware`
-Fuite de données chez Darjeeling après le piratage de Yotpo.
+OMEGA, horloger suisse, a confirmé une fuite de données personnelles après un piratage informatique sur sa boutique en ligne.
 
 ---
 
-### [Office de tourisme Belledonne-Chartreuse (via Nurtik)](https://frenchbreaches.com/alertes/office-de-tourisme-belledonne-chartreuse-via-nurtik-mxpc2sbcku2ucbx425)
-**Source :** FrenchBreaches  **Publié :** 16/12/2026 00:27 UTC
-`malware`
-Cyberattaque sur l'office de tourisme Belledonne-Chartreuse en Isère.
+### [🏴‍☠️ Thegentlemen has just published a new victim : COPAG](https://www.ransomware.live/id/Q09QQUdAdGhlZ2VudGxlbWVu)
+**Source :** Ransomware.live News  **Publié :** 17/12/2026 00:43 UTC
+`cve` `malware`
+Le groupe COPAG, qui gère des coopératives agricoles au Maroc, a été victime d'une cyberattaque.
 
 ---
 
-### [Office de tourisme de Bénodet (via Nurtik)](https://frenchbreaches.com/alertes/office-de-tourisme-de-b-nodet-via-nurtik-mxpbzmh0y484xfljd6)
-**Source :** FrenchBreaches  **Publié :** 16/12/2026 00:25 UTC
+### [🏴‍☠️ Thegentlemen has just published a new victim : Pentiuk Couvreur Kobiljak P C](https://www.ransomware.live/id/UGVudGl1ayBDb3V2cmV1ciBLb2JpbGphayBQIENAdGhlZ2VudGxlbWVu)
+**Source :** Ransomware.live News  **Publié :** 17/12/2026 00:43 UTC
 `malware`
-Fuite de données chez l'office de tourisme de Bénodet, Finistère.
+Pentiuk, Couvreur & Kobiljak, P.C., une firme de droit immobilier américaine, a été victime d'une cyberattaque qui a entraîné la perte de plus de 600 Go de données.
 
 ---
 
-### [Office de tourisme du Pays Bigouden (via Nurtik)](https://frenchbreaches.com/alertes/office-de-tourisme-du-pays-bigouden-via-nurtik-mxpbwrlqt4c4vg9341o)
-**Source :** FrenchBreaches  **Publié :** 16/12/2026 00:22 UTC
+### [🏴‍☠️ Thegentlemen has just published a new victim : Ziebart](https://www.ransomware.live/id/WmllYmFydEB0aGVnZW50bGVtZW4)
+**Source :** Ransomware.live News  **Publié :** 17/12/2026 00:42 UTC
 `malware`
-L'office de tourisme du Pays Bigouden victime du piratage de Nurtik Les visiteurs et les professionnels du tourisme du Pays Bigouden, dans le Finistère, sont concernés par une fuite de données personnelles. L'office de tourisme confirme avoir été touché par une cyberattaque visan…
+Ziebart International Corporation, une franchise automobile américaine fondée en 1959, a été la cible d'une cyberattaque potentiellement menaçante pour ses informations financières et de gestion.
 
 ---
 
 ## 📖 Top 3 à lire
 
-### 1. [Healthcare imaging giant RadNet reports multiple AI-backed cyber intrusions](https://therecord.media/radnet-radiology-company-reports-cyberattacks)
-**Source :** The Record  **Publié :** 15/12/2026 16:11 UTC  **Score :** 35
+### 1. [Luxury watchmaker OMEGA discloses data breach impacting customers](https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/)
+**Source :** Bleeping Computer  **Publié :** 16/12/2026 17:32 UTC  **Score :** 25
+`breach` `cve` `vulnerability`
+La marque horlogère suisse OMEGA a divulgué un vol de données personnelles des clients après que des hackers ont exploité une vulnérabilité dans un composant tiers.
+
+### 2. [Hostelworld data breach exposes guest bookings, contact details](https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/)
+**Source :** Bleeping Computer  **Publié :** 16/12/2026 16:37 UTC  **Score :** 25
+`breach` `cve` `vulnerability`
+Le site Hostelworld a informé ses utilisateurs d'un vol de données incluant les réservations et les informations de contact après que des hackers ont profité d'une vulnérabilité dans son système.
+
+### 3. [Resy dining reservation service taken offline after security incident](https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/)
+**Source :** Bleeping Computer  **Publié :** 16/12/2026 15:46 UTC  **Score :** 25
 `breach`
-A report to the SEC by RadNet lists three incidents in October, November and December — each of which likely exposed patient data.
-
-### 2. [Au Bureau (via La Bonne App)](https://frenchbreaches.com/alertes/au-bureau-via-la-bonne-app-mxpcub90t0tsgryrsy)
-**Source :** FrenchBreaches  **Publié :** 16/12/2026 00:47 UTC  **Score :** 25
-`breach`
-Fuite de données chez Au Bureau concernant le programme de fidélité des restaurants.
-
-### 3. [Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands](https://thehackernews.com/2026/12/citizen-developer-security-why-every.html)
-**Source :** The Hacker News  **Publié :** 15/12/2026 16:30 UTC  **Score :** 25
-`breach`
-TL;DR:
-
-
-  The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup.
-  Your riskiest new developers sit in finance and marketing: AI assistants let anyon
+Le service Resy pour la réservation de repas a été mis hors ligne pendant plus de sept heures suite à une incident de sécurité non précisé.
 
 ---
 
 *ARGOS CTI Digest · Defence Intelligence · [defintelligence.fr](https://defintelligence.fr)*  
-*Archivé dans `/archive/2026-12/digest-2026-12-16.md`*
+*Archivé dans `/archive/2026-12/digest-2026-12-17.md`*
