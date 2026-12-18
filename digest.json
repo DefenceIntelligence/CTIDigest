@@ -1,270 +1,306 @@
 {
   "schema_version": "1.0",
-  "date": "2026-12-17",
-  "generated_at": "2026-12-17T03:01:26.301547+00:00",
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T03:01:42.311989+00:00",
   "github": {},
   "sections": {
     "vulnerabilities": [
       {
-        "guid": "1a15c2cb8a0522da",
-        "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
-        "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+        "guid": "839d72e6d7cd700f",
+        "title": "DPS Telecom NetGuardian832-G5",
+        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
         "source": "CISA Advisories",
         "category": "Vulnérabilités",
         "cve": [
-          "CVE-2024-25608",
-          "CVE-2023-45648",
-          "CVE-2025-4388",
-          "CVE-2022-32793",
-          "CVE-2024-3157",
-          "CVE-2025-4123",
-          "CVE-2022-0342",
-          "CVE-2024-37152",
-          "CVE-2022-26771",
-          "CVE-2024-38474"
+          "CVE-2026-134906",
+          "CVE-2026-149190",
+          "CVE-2026-134590",
+          "CVE-2026-146745",
+          "CVE-2026-144495",
+          "CVE-2026-146852",
+          "CVE-2026-147469",
+          "CVE-2026-140439",
+          "CVE-2026-141678",
+          "CVE-2026-147462"
         ],
         "tags": [
           "cve",
           "vulnerability"
         ],
-        "summary": "CISA a ajouté 22 vulnérabilités à son catalogue des vulnérabilités exploitées, dont CVE-2022-0342 sur les pare-feu Zyxel.",
-        "published_at": "2026-12-16T12:00:00",
+        "summary": "Les versions NetGuardian832-G5 >=v5.0B et <=v5.6I.0093 sont affectées par des vulnérabilités pouvant permettre à un attaquant de prendre le contrôle total du dispositif.",
+        "published_at": "2026-12-17T12:00:00",
         "score": 15
       },
       {
-        "guid": "1e69b37c91b259e0",
-        "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-        "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
-        "source": "The Hacker News",
-        "category": "Général",
+        "guid": "acc099df956b2d4b",
+        "title": "Tenda Technology Co. HG15",
+        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
+        "source": "CISA Advisories",
+        "category": "Vulnérabilités",
         "cve": [
-          "CVE-2026-145930"
+          "CVE-2026-134905",
+          "CVE-2026-146410"
         ],
         "tags": [
           "cve",
+          "malware",
           "vulnerability"
         ],
-        "summary": "Un nouveauflaw Linux appelé Dirty Wrap permet aux utilisateurs locaux non privilégiés d'obtenir des droits root sur certains systèmes.",
-        "published_at": "2026-12-17T00:56:51",
-        "score": 20
+        "summary": "Les versions Tenda HG15 AX1500 Wi-Fi VoIP XPON ONT < 4.0.0-26030 sont vulnérables, permettant à un attaquant d'obtenir l'accès administratif total et de modifier les règles du pare-feu.",
+        "published_at": "2026-12-17T12:00:00",
+        "score": 27
       },
       {
-        "guid": "d8f6cddd33a4352d",
-        "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-        "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-        "source": "The Hacker News",
-        "category": "Général",
+        "guid": "a8450cd9847aae89",
+        "title": "Oxford Instruments Imaris Viewer",
+        "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
+        "source": "CISA Advisories",
+        "category": "Vulnérabilités",
         "cve": [
-          "CVE-2026-131524"
+          "CVE-2026-12345",
+          "CVE-2026-1234"
         ],
         "tags": [
           "cve",
           "vulnerability"
         ],
-        "summary": "Cisco a mis en garde contre une vulnérabilité critique CVE-2026-131524 exploité dans le pare-feu ASA et FTD, permettant l'exécution de code root.",
-        "published_at": "2026-12-17T00:19:03",
-        "score": 20
+        "summary": "Les versions Imaris Viewer <=11.01 sont affectées par des vulnérabilités permettant une divulgation d'informations et l'exécution de code arbitraire.",
+        "published_at": "2026-12-17T12:00:00",
+        "score": 15
       },
       {
-        "guid": "72b760fec6c5dba0",
-        "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
-        "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
-        "source": "The Hacker News",
-        "category": "Général",
+        "guid": "e3f0ffc754feb7a0",
+        "title": "OFFIS DCMTK",
+        "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01",
+        "source": "CISA Advisories",
+        "category": "Vulnérabilités",
         "cve": [
-          "CVE-2026-151084"
+          "CVE-2026-44031",
+          "CVE-2026-125131"
         ],
         "tags": [
           "cve",
-          "patch",
           "vulnerability"
         ],
-        "summary": "GitLab a corrigé une vulnérabilité critique CVE-2026-151084 dans Image::ExifTool permettant l'exécution de code arbitraire.",
-        "published_at": "2026-12-16T16:54:34",
-        "score": 20
+        "summary": "Les versions OFFIS DCMTK <3.6.9, <3.7.1 sont vulnérables à des failles pouvant entraîner une fuite de mémoire ou un refus de service.",
+        "published_at": "2026-12-17T12:00:00",
+        "score": 15
       },
       {
-        "guid": "ee943723d5a73678",
-        "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
-        "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
-        "source": "The Hacker News",
-        "category": "Général",
+        "guid": "9b76e45182f93be8",
+        "title": "LPD-MAX LPD-503",
+        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
+        "source": "CISA Advisories",
+        "category": "Vulnérabilités",
         "cve": [
-          "CVE-2026-120017"
+          "CVE-2026-123793"
         ],
         "tags": [
-          "apt",
           "cve",
+          "malware",
           "vulnerability"
         ],
-        "summary": "Threat actors exploitent une vulnérabilité CVE-2026-120017, CVSS 10.0, chez SAP NetWeaver AS ABAP et ABAP Platform.",
-        "published_at": "2026-12-16T15:54:02",
-        "score": 20
+        "summary": "Tous les modèles LPD-MAX LPD-503 sont affectés par une vulnérabilité permettant la modification non autorisée de la configuration réseau et Modbus.",
+        "published_at": "2026-12-17T12:00:00",
+        "score": 27
       },
       {
-        "guid": "40b071ccb9f9c1a5",
-        "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
-        "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
-        "source": "The Hacker News",
-        "category": "Général",
+        "guid": "5a26ed7bd1ab6eff",
+        "title": "Netis Systems MW5360",
+        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
+        "source": "CISA Advisories",
+        "category": "Vulnérabilités",
         "cve": [
-          "CVE-2026-123903"
+          "CVE-2026-144285"
         ],
         "tags": [
           "cve",
+          "malware",
           "vulnerability"
         ],
-        "summary": "CISA a ajouté des vulnérabilités critiques de VMware vCenter et ONLYOFFICE au catalogue KEV, exploitées en réalité.",
-        "published_at": "2026-12-16T11:16:48",
-        "score": 20
+        "summary": "La version MW5360 Router <=V1.0.1.7563 est vulnérable, permettant un attaquant de prendre le contrôle total du dispositif ou d'interrompre la connectivité réseau.",
+        "published_at": "2026-12-17T12:00:00",
+        "score": 27
+      },
+      {
+        "guid": "162279e0b0b79cfe",
+        "title": "Tycon Systems TPDIN-SC48-20",
+        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
+        "source": "CISA Advisories",
+        "category": "Vulnérabilités",
+        "cve": [
+          "CVE-2026-149932"
+        ],
+        "tags": [
+          "cve",
+          "malware",
+          "vulnerability"
+        ],
+        "summary": "Les versions TPDIN-SC48-20 sont vulnérables, permettant un attaquant de contrôler des relais et des ports sans autorisation, divulguer les informations d'identification stockées ou exécuter du code arbitraire.",
+        "published_at": "2026-12-17T12:00:00",
+        "score": 27
+      },
+      {
+        "guid": "beb4cb02a0dc57a7",
+        "title": "Tozed Kangwei ZLT X300 5G CPE Router",
+        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08",
+        "source": "CISA Advisories",
+        "category": "Vulnérabilités",
+        "cve": [
+          "CVE-2026-147761"
+        ],
+        "tags": [
+          "cve",
+          "malware",
+          "vulnerability"
+        ],
+        "summary": "Les versions ZLT X300 / X300A 5G CPE Router < V7.0.0.0 sont vulnérables, permettant l'exécution de commandes arbitraires et la code exécution.",
+        "published_at": "2026-12-17T12:00:00",
+        "score": 27
       }
     ],
     "campaigns": [
       {
-        "guid": "1224e3a3d37989eb",
-        "title": "Transports publics lausannois (TL)",
-        "url": "https://frenchbreaches.com/alertes/transports-publics-lausannois-tl-mxqtd8wqq83skod6uy",
-        "source": "FrenchBreaches",
+        "guid": "6d4d281d740f0a51",
+        "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+        "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+        "source": "The Hacker News",
         "category": "Général",
         "cve": [],
         "tags": [
-          "malware"
+          "malware",
+          "vulnerability"
         ],
-        "summary": "Les transports publics de Lausanne ont été victimes d'une cyberattaque, mettant plusieurs services numériques hors service.",
-        "published_at": "2026-12-17T01:19:00",
+        "summary": "Des vulnérabilités existantes profitent toujours aux attaquants, montrant que peu d'efforts sont nécessaires pour prendre le contrôle d'un compte ou trouver des systèmes vulnérables.",
+        "published_at": "2026-12-18T00:25:47",
         "score": 17
       },
       {
-        "guid": "fb42a90ad68fb42c",
-        "title": "Wonder e-card",
-        "url": "https://frenchbreaches.com/alertes/wonder-e-card-mxqszodfibe7nox2l0f",
+        "guid": "560ab35b3d0768bf",
+        "title": "Dieppe-Maritime (via GESBAC)",
+        "url": "https://frenchbreaches.com/alertes/dieppe-maritime-via-gesbac-mxs6b615ve99vt988je",
         "source": "FrenchBreaches",
         "category": "Général",
         "cve": [],
         "tags": [
           "malware"
         ],
-        "summary": "Wonder e-card a subi une cyberattaque entraînant la perte de cartes cadeaux chez des clients.",
-        "published_at": "2026-12-17T01:08:00",
+        "summary": "Dieppe-Maritime est confrontée à une cyberattaque sur GESBAC, son prestataire informatique. Les données personnelles des usagers de la communauté d'agglomération pourraient être exposées.",
+        "published_at": "2026-12-18T00:06:00",
         "score": 17
       },
       {
-        "guid": "bb441ef3779ad80d",
-        "title": "OMEGA",
-        "url": "https://frenchbreaches.com/alertes/omega-mxqs9fjnrahm1a8e",
+        "guid": "3c63131a215ed825",
+        "title": "Interco Normandie Sud Eure (via GESBAC)",
+        "url": "https://frenchbreaches.com/alertes/interco-normandie-sud-eure-via-gesbac-mxs64l1zsuba6or85t",
         "source": "FrenchBreaches",
         "category": "Général",
         "cve": [],
         "tags": [
-          "breach",
           "malware"
         ],
-        "summary": "OMEGA, horloger suisse, a confirmé une fuite de données personnelles après un piratage informatique sur sa boutique en ligne.",
-        "published_at": "2026-12-17T00:44:00",
-        "score": 37
+        "summary": "L'Interco Normandie Sud Eure a été victime d'une cyberattaque, exposant potentiellement les données de 41 communes.",
+        "published_at": "2026-12-18T00:04:00",
+        "score": 17
       },
       {
-        "guid": "039825a20233554a",
-        "title": "🏴‍☠️ Thegentlemen has just published a new victim : COPAG",
-        "url": "https://www.ransomware.live/id/Q09QQUdAdGhlZ2VudGxlbWVu",
-        "source": "Ransomware.live News",
-        "category": "Ransomware",
-        "cve": [],
-        "tags": [
-          "cve",
-          "malware"
-        ],
-        "summary": "Le groupe COPAG, qui gère des coopératives agricoles au Maroc, a été victime d'une cyberattaque.",
-        "published_at": "2026-12-17T00:43:40",
-        "score": 12
-      },
-      {
-        "guid": "251859f4d3cb1714",
-        "title": "🏴‍☠️ Thegentlemen has just published a new victim : Pentiuk Couvreur Kobiljak P C",
-        "url": "https://www.ransomware.live/id/UGVudGl1ayBDb3V2cmV1ciBLb2JpbGphayBQIENAdGhlZ2VudGxlbWVu",
-        "source": "Ransomware.live News",
-        "category": "Ransomware",
+        "guid": "0fb9c2ab726bb88d",
+        "title": "GESBAC",
+        "url": "https://frenchbreaches.com/alertes/gesbac-mxs5uf7bxnsbaxvtps",
+        "source": "FrenchBreaches",
+        "category": "Général",
         "cve": [],
         "tags": [
           "malware"
         ],
-        "summary": "Pentiuk, Couvreur & Kobiljak, P.C., une firme de droit immobilier américaine, a été victime d'une cyberattaque qui a entraîné la perte de plus de 600 Go de données.",
-        "published_at": "2026-12-17T00:43:37",
-        "score": 12
+        "summary": "GESBAC, prestataire informatique, a subi une cyberattaque, mettant en danger les informations personnelles des résidents de 49 collectivités.",
+        "published_at": "2026-12-17T23:56:00",
+        "score": 17
       },
       {
-        "guid": "484f8f3d38e278d6",
-        "title": "🏴‍☠️ Thegentlemen has just published a new victim : Ziebart",
-        "url": "https://www.ransomware.live/id/WmllYmFydEB0aGVnZW50bGVtZW4",
-        "source": "Ransomware.live News",
-        "category": "Ransomware",
+        "guid": "a534a319f523d7f5",
+        "title": "Les médiathèques du Mans",
+        "url": "https://frenchbreaches.com/alertes/les-m-diath-ques-du-mans-mxs5rrekx7yqjnvzka",
+        "source": "FrenchBreaches",
+        "category": "Général",
         "cve": [],
         "tags": [
           "malware"
         ],
-        "summary": "Ziebart International Corporation, une franchise automobile américaine fondée en 1959, a été la cible d'une cyberattaque potentiellement menaçante pour ses informations financières et de gestion.",
-        "published_at": "2026-12-17T00:42:58",
-        "score": 12
+        "summary": "Les cinq médiathèques du Mans ont été victimes d'une cyberattaque, entraînant l'arrêt de leur site Internet et la divulgation de certaines données.",
+        "published_at": "2026-12-17T23:53:00",
+        "score": 17
+      },
+      {
+        "guid": "cfa6662545384b31",
+        "title": "Sonepar",
+        "url": "https://frenchbreaches.com/alertes/sonepar-mxs4vglmi0dfukerm8",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "malware",
+          "ransomware"
+        ],
+        "summary": "Sonepar a fait l'objet d'une cyberattaque, avec des données de salariés dans 10 pays menacées de divulgation.",
+        "published_at": "2026-12-17T23:28:00",
+        "score": 17
       }
     ],
     "top_reads": [
       {
-        "guid": "3dbed5f941478125",
-        "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
-        "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
-        "source": "Bleeping Computer",
-        "category": "Général",
+        "guid": "94836e64ac9e7364",
+        "title": "Pour one out for our incident response friends",
+        "url": "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/",
+        "source": "Cisco Talos",
+        "category": "Éditorial",
         "cve": [],
         "tags": [
-          "breach",
-          "cve",
-          "vulnerability"
+          "breach"
         ],
-        "summary": "La marque horlogère suisse OMEGA a divulgué un vol de données personnelles des clients après que des hackers ont exploité une vulnérabilité dans un composant tiers.",
-        "published_at": "2026-12-16T17:32:21",
-        "score": 25,
+        "summary": "Joe aborde les nouvelles attaques basées sur AOF et offre des conseils pour soutenir les répondants en cas d'incident.",
+        "published_at": "2026-12-17T19:00:00",
+        "score": 35,
         "rank": 1
       },
       {
-        "guid": "00976150bd8fd327",
-        "title": "Hostelworld data breach exposes guest bookings, contact details",
-        "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
-        "source": "Bleeping Computer",
+        "guid": "ca2385b206f2f8c4",
+        "title": "Club Employés",
+        "url": "https://frenchbreaches.com/alertes/club-employ-s-mxrnn9o616cafy6zgq9",
+        "source": "FrenchBreaches",
         "category": "Général",
         "cve": [],
         "tags": [
-          "breach",
-          "cve",
-          "vulnerability"
+          "breach"
         ],
-        "summary": "Le site Hostelworld a informé ses utilisateurs d'un vol de données incluant les réservations et les informations de contact après que des hackers ont profité d'une vulnérabilité dans son système.",
-        "published_at": "2026-12-16T16:37:40",
+        "summary": "Club Employés a connu un incident de sécurité, compromettant les données personnelles et les avantages salariés pour plus de 1,6 million d'utilisateurs.",
+        "published_at": "2026-12-17T15:25:00",
         "score": 25,
         "rank": 2
       },
       {
-        "guid": "1d22c7ca7ab15950",
-        "title": "Resy dining reservation service taken offline after security incident",
-        "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+        "guid": "590df60742ef4212",
+        "title": "Booking.com warns of third-party breach exposing ID verification data",
+        "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
         "source": "Bleeping Computer",
         "category": "Général",
         "cve": [],
         "tags": [
           "breach"
         ],
-        "summary": "Le service Resy pour la réservation de repas a été mis hors ligne pendant plus de sept heures suite à une incident de sécurité non précisé.",
-        "published_at": "2026-12-16T15:46:03",
+        "summary": "Booking.com alerte sur une fuite de données chez un fournisseur tiers de vérification d'identité, exposant potentiellement des informations personnelles sensibles.",
+        "published_at": "2026-12-17T15:19:23",
         "score": 25,
         "rank": 3
       }
     ]
   },
   "meta": {
-    "items_analyzed": 196,
-    "items_selected": 15,
+    "items_analyzed": 171,
+    "items_selected": 17,
     "window_hours": 24,
     "sources_active": 23,
-    "cves_total": 15,
+    "cves_total": 20,
     "llm_provider": "ollama",
     "llm_rejected": 0,
     "argos_version": "2.0.0"
