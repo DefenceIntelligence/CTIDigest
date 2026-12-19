@@ -1,129 +1,115 @@
-# 🛡️ ARGOS CTI Digest — 18 décembre 2026
+# 🛡️ ARGOS CTI Digest — 19 décembre 2026
 
-> Généré le 18/12/2026 à 03:01 UTC  ·  171 items analysés  ·  17 sélectionnés  ·  23 sources actives
+> Généré le 19/12/2026 à 03:01 UTC  ·  81 items analysés  ·  15 sélectionnés  ·  23 sources actives
 
 ---
 
 ## 🔴 Vulnérabilités critiques
 
-### [DPS Telecom NetGuardian832-G5](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02)
-**Source :** CISA Advisories  **Publié :** 17/12/2026 12:00 UTC  **CVE :** `CVE-2026-134906`, `CVE-2026-149190`, `CVE-2026-134590`, `CVE-2026-146745`, `CVE-2026-144495`
+### [Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs](https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html)
+**Source :** The Hacker News  **Publié :** 18/12/2026 23:14 UTC  **CVE :** `CVE-2026-146888`
+`apt` `cve` `vulnerability`
+Mitel a confirmé que des vulnérabilités dans MiCollab et MiVoice étaient exploitées, malgré une mise à jour de script de durcissement récente.
+
+---
+
+### [British tax agency was hacked and never told 8.5 million people their data was stolen](https://therecord.media/british-tax-agency-hacked-and-never-told-victims)
+**Source :** The Record  **Publié :** 18/12/2026 15:22 UTC  **CVE :** `CVE-2017-10271`
+`breach` `cve` `vulnerability`
+L'Office des impôts britannique a été reprimandé pour sa non-patchage d'une vulnérabilité critique dans Oracle WebLogic, malgré son annonce en 2017.
+
+---
+
+### [CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal](https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html)
+**Source :** The Hacker News  **Publié :** 18/12/2026 14:26 UTC  **CVE :** `CVE-2026-133146`
 `cve` `vulnerability`
-Les versions NetGuardian832-G5 >=v5.0B et <=v5.6I.0093 sont affectées par des vulnérabilités pouvant permettre à un attaquant de prendre le contrôle total du dispositif.
+CISA a ajouté trois vulnérabilités à sa liste de vulnérabilités exploitées, dont celles affectant Ping Identity, Barracuda ESG et Drupal.
 
 ---
 
-### [Tenda Technology Co. HG15](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07)
-**Source :** CISA Advisories  **Publié :** 17/12/2026 12:00 UTC  **CVE :** `CVE-2026-134905`, `CVE-2026-146410`
+### [Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution](https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html)
+**Source :** The Hacker News  **Publié :** 18/12/2026 10:51 UTC  **CVE :** `CVE-2026-138442`
 `cve` `malware` `vulnerability`
-Les versions Tenda HG15 AX1500 Wi-Fi VoIP XPON ONT < 4.0.0-26030 sont vulnérables, permettant à un attaquant d'obtenir l'accès administratif total et de modifier les règles du pare-feu.
+ServiceNow a corrigé une vulnérabilité critique de son AI Platform permettant l'exécution arbitraire de code non authentifié.
 
 ---
 
-### [Oxford Instruments Imaris Viewer](https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02)
-**Source :** CISA Advisories  **Publié :** 17/12/2026 12:00 UTC  **CVE :** `CVE-2026-12345`, `CVE-2026-1234`
+### [SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability](https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html)
+**Source :** The Hacker News  **Publié :** 18/12/2026 10:51 UTC  **CVE :** `CVE-2026-152654`
 `cve` `vulnerability`
-Les versions Imaris Viewer <=11.01 sont affectées par des vulnérabilités permettant une divulgation d'informations et l'exécution de code arbitraire.
+SonicWall a lancé des mises à jour pour corriger une vulnérabilité critique dans SMA 1000, soupçonnée d'avoir été exploitée.
 
 ---
 
-### [OFFIS DCMTK](https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01)
-**Source :** CISA Advisories  **Publié :** 17/12/2026 12:00 UTC  **CVE :** `CVE-2026-44031`, `CVE-2026-125131`
+### [Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts](https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html)
+**Source :** The Hacker News  **Publié :** 18/12/2026 10:48 UTC  **CVE :** `CVE-2026-149556`
 `cve` `vulnerability`
-Les versions OFFIS DCMTK <3.6.9, <3.7.1 sont vulnérables à des failles pouvant entraîner une fuite de mémoire ou un refus de service.
-
----
-
-### [LPD-MAX LPD-503](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04)
-**Source :** CISA Advisories  **Publié :** 17/12/2026 12:00 UTC  **CVE :** `CVE-2026-123793`
-`cve` `malware` `vulnerability`
-Tous les modèles LPD-MAX LPD-503 sont affectés par une vulnérabilité permettant la modification non autorisée de la configuration réseau et Modbus.
-
----
-
-### [Netis Systems MW5360](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06)
-**Source :** CISA Advisories  **Publié :** 17/12/2026 12:00 UTC  **CVE :** `CVE-2026-144285`
-`cve` `malware` `vulnerability`
-La version MW5360 Router <=V1.0.1.7563 est vulnérable, permettant un attaquant de prendre le contrôle total du dispositif ou d'interrompre la connectivité réseau.
-
----
-
-### [Tycon Systems TPDIN-SC48-20](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09)
-**Source :** CISA Advisories  **Publié :** 17/12/2026 12:00 UTC  **CVE :** `CVE-2026-149932`
-`cve` `malware` `vulnerability`
-Les versions TPDIN-SC48-20 sont vulnérables, permettant un attaquant de contrôler des relais et des ports sans autorisation, divulguer les informations d'identification stockées ou exécuter du code arbitraire.
-
----
-
-### [Tozed Kangwei ZLT X300 5G CPE Router](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08)
-**Source :** CISA Advisories  **Publié :** 17/12/2026 12:00 UTC  **CVE :** `CVE-2026-147761`
-`cve` `malware` `vulnerability`
-Les versions ZLT X300 / X300A 5G CPE Router < V7.0.0.0 sont vulnérables, permettant l'exécution de commandes arbitraires et la code exécution.
+VMware a corrigé quatre vulnérabilités critiques permettant l'échappement de la VM et l'exécution arbitraire de code sur le système.
 
 ---
 
 ## 🟠 Campagnes & groupes actifs
 
-### [ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories](https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html)
-**Source :** The Hacker News  **Publié :** 18/12/2026 00:25 UTC
-`malware` `vulnerability`
-Des vulnérabilités existantes profitent toujours aux attaquants, montrant que peu d'efforts sont nécessaires pour prendre le contrôle d'un compte ou trouver des systèmes vulnérables.
-
----
-
-### [Dieppe-Maritime (via GESBAC)](https://frenchbreaches.com/alertes/dieppe-maritime-via-gesbac-mxs6b615ve99vt988je)
-**Source :** FrenchBreaches  **Publié :** 18/12/2026 00:06 UTC
+### [Cycletyres  (via Yotpo)](https://frenchbreaches.com/alertes/cycletyres-via-yotpo-mxtmlxk4sq1zl4lod8j)
+**Source :** FrenchBreaches  **Publié :** 19/12/2026 00:33 UTC
 `malware`
-Dieppe-Maritime est confrontée à une cyberattaque sur GESBAC, son prestataire informatique. Les données personnelles des usagers de la communauté d'agglomération pourraient être exposées.
+Cycletyres a informé ses clients d'un piratage chez son prestataire Yotpo compromettant leurs données personnelles.
 
 ---
 
-### [Interco Normandie Sud Eure (via GESBAC)](https://frenchbreaches.com/alertes/interco-normandie-sud-eure-via-gesbac-mxs64l1zsuba6or85t)
-**Source :** FrenchBreaches  **Publié :** 18/12/2026 00:04 UTC
+### [Lecyclo (via Yotpo)](https://frenchbreaches.com/alertes/lecyclo-via-yotpo-mxtmf66ght9mnydtyec)
+**Source :** FrenchBreaches  **Publié :** 19/12/2026 00:28 UTC
+`breach` `malware`
+Lecyclo a confirmé être touché par le même piratage de Yotpo, affectant également ses clients.
+
+---
+
+### [Les Sables d'Olonne Agglomération (via GESBAC)](https://frenchbreaches.com/alertes/les-sables-d-olonne-agglom-ration-via-gesbac-mxtlc2uqiwbdgz44li)
+**Source :** FrenchBreaches  **Publié :** 18/12/2026 23:57 UTC
 `malware`
-L'Interco Normandie Sud Eure a été victime d'une cyberattaque, exposant potentiellement les données de 41 communes.
+Les Sables d'Olonne Agglomération a été victime du piratage de GESBAC, exposant des données personnelles d'habitants.
 
 ---
 
-### [GESBAC](https://frenchbreaches.com/alertes/gesbac-mxs5uf7bxnsbaxvtps)
-**Source :** FrenchBreaches  **Publié :** 17/12/2026 23:56 UTC
+### [New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks](https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html)
+**Source :** The Hacker News  **Publié :** 18/12/2026 23:15 UTC
+`breach` `malware` `phishing`
+Un backdoor Rust basé sur ClickFix est déployé via le système TDS pour mener des attaques de type worming.
+
+---
+
+### [🏴‍☠️ Tempest has just published a new victim : MERCURY DRUG CORPORATION](https://www.ransomware.live/id/TUVSQ1VSWSBEUlVHIENPUlBPUkFUSU9OQFRlbXBlc3Q)
+**Source :** Ransomware.live News  **Publié :** 18/12/2026 22:04 UTC
+`cve` `malware`
+Tempest a volé des informations personnelles de 14,675 employés de la chaîne de pharmacie dominante philippine MERCURY DRUG CORPORATION.
+
+---
+
+### [Friday Squid Blogging: Two Hours of Squid](https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html)
+**Source :** Schneier on Security  **Publié :** 18/12/2026 22:03 UTC
 `malware`
-GESBAC, prestataire informatique, a subi une cyberattaque, mettant en danger les informations personnelles des résidents de 49 collectivités.
-
----
-
-### [Les médiathèques du Mans](https://frenchbreaches.com/alertes/les-m-diath-ques-du-mans-mxs5rrekx7yqjnvzka)
-**Source :** FrenchBreaches  **Publié :** 17/12/2026 23:53 UTC
-`malware`
-Les cinq médiathèques du Mans ont été victimes d'une cyberattaque, entraînant l'arrêt de leur site Internet et la divulgation de certaines données.
-
----
-
-### [Sonepar](https://frenchbreaches.com/alertes/sonepar-mxs4vglmi0dfukerm8)
-**Source :** FrenchBreaches  **Publié :** 17/12/2026 23:28 UTC
-`malware` `ransomware`
-Sonepar a fait l'objet d'une cyberattaque, avec des données de salariés dans 10 pays menacées de divulgation.
+Le Monterey Bay Aquarium a partagé un vidéo de deux heures des squids dans leur aquarium, avec une mention d'un incident d'encre.
 
 ---
 
 ## 📖 Top 3 à lire
 
-### 1. [Pour one out for our incident response friends](https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/)
-**Source :** Cisco Talos  **Publié :** 17/12/2026 19:00 UTC  **Score :** 35
+### 1. [Xpollens (Bitstack)](https://frenchbreaches.com/alertes/xpollens-bitstack-mxt9gazik090a77vm3q)
+**Source :** FrenchBreaches  **Publié :** 18/12/2026 18:23 UTC  **Score :** 25
 `breach`
-Joe aborde les nouvelles attaques basées sur AOF et offre des conseils pour soutenir les répondants en cas d'incident.
+Xpollens, prestataire pour Bitstack, a exposé des données bancaires de clients liées à l'épargne en Bitcoin.
 
-### 2. [Club Employés](https://frenchbreaches.com/alertes/club-employ-s-mxrnn9o616cafy6zgq9)
-**Source :** FrenchBreaches  **Publié :** 17/12/2026 15:25 UTC  **Score :** 25
+### 2. [Ministères des Affaires sociales (DGCS)](https://frenchbreaches.com/alertes/minist-res-des-affaires-sociales-dgcs-mxswh8slzb3db5zplym)
+**Source :** FrenchBreaches  **Publié :** 18/12/2026 12:20 UTC  **Score :** 25
 `breach`
-Club Employés a connu un incident de sécurité, compromettant les données personnelles et les avantages salariés pour plus de 1,6 million d'utilisateurs.
+Le ministère français des Affaires sociales alerte sur un incident de sécurité informatique potentiellement compromettant les données personnelles liées à des signalements.
 
-### 3. [Booking.com warns of third-party breach exposing ID verification data](https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/)
-**Source :** Bleeping Computer  **Publié :** 17/12/2026 15:19 UTC  **Score :** 25
+### 3. [1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft](https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html)
+**Source :** The Hacker News  **Publié :** 18/12/2026 11:34 UTC  **Score :** 25
 `breach`
-Booking.com alerte sur une fuite de données chez un fournisseur tiers de vérification d'identité, exposant potentiellement des informations personnelles sensibles.
+Un hacker a utilisé un token développeur volé pour pirater 1Password et télécharger des informations de comptes clients avant que les répondants ne rétablissent le service.
 
 ---
 
 *ARGOS CTI Digest · Defence Intelligence · [defintelligence.fr](https://defintelligence.fr)*  
-*Archivé dans `/archive/2026-12/digest-2026-12-18.md`*
+*Archivé dans `/archive/2026-12/digest-2026-12-19.md`*
