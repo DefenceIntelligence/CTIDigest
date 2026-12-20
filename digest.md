@@ -1,115 +1,75 @@
-# 🛡️ ARGOS CTI Digest — 19 décembre 2026
+# 🛡️ ARGOS CTI Digest — 20 décembre 2026
 
-> Généré le 19/12/2026 à 03:01 UTC  ·  81 items analysés  ·  15 sélectionnés  ·  23 sources actives
+> Généré le 20/12/2026 à 03:00 UTC  ·  65 items analysés  ·  9 sélectionnés  ·  23 sources actives
 
 ---
 
 ## 🔴 Vulnérabilités critiques
 
-### [Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs](https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html)
-**Source :** The Hacker News  **Publié :** 18/12/2026 23:14 UTC  **CVE :** `CVE-2026-146888`
-`apt` `cve` `vulnerability`
-Mitel a confirmé que des vulnérabilités dans MiCollab et MiVoice étaient exploitées, malgré une mise à jour de script de durcissement récente.
-
----
-
-### [British tax agency was hacked and never told 8.5 million people their data was stolen](https://therecord.media/british-tax-agency-hacked-and-never-told-victims)
-**Source :** The Record  **Publié :** 18/12/2026 15:22 UTC  **CVE :** `CVE-2017-10271`
-`breach` `cve` `vulnerability`
-L'Office des impôts britannique a été reprimandé pour sa non-patchage d'une vulnérabilité critique dans Oracle WebLogic, malgré son annonce en 2017.
-
----
-
-### [CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal](https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html)
-**Source :** The Hacker News  **Publié :** 18/12/2026 14:26 UTC  **CVE :** `CVE-2026-133146`
-`cve` `vulnerability`
-CISA a ajouté trois vulnérabilités à sa liste de vulnérabilités exploitées, dont celles affectant Ping Identity, Barracuda ESG et Drupal.
-
----
-
-### [Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution](https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html)
-**Source :** The Hacker News  **Publié :** 18/12/2026 10:51 UTC  **CVE :** `CVE-2026-138442`
-`cve` `malware` `vulnerability`
-ServiceNow a corrigé une vulnérabilité critique de son AI Platform permettant l'exécution arbitraire de code non authentifié.
-
----
-
-### [SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability](https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html)
-**Source :** The Hacker News  **Publié :** 18/12/2026 10:51 UTC  **CVE :** `CVE-2026-152654`
-`cve` `vulnerability`
-SonicWall a lancé des mises à jour pour corriger une vulnérabilité critique dans SMA 1000, soupçonnée d'avoir été exploitée.
-
----
-
-### [Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts](https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html)
-**Source :** The Hacker News  **Publié :** 18/12/2026 10:48 UTC  **CVE :** `CVE-2026-149556`
-`cve` `vulnerability`
-VMware a corrigé quatre vulnérabilités critiques permettant l'échappement de la VM et l'exécution arbitraire de code sur le système.
-
----
+*Aucune vulnérabilité critique détectée dans la fenêtre de 24h.*
 
 ## 🟠 Campagnes & groupes actifs
 
-### [Cycletyres  (via Yotpo)](https://frenchbreaches.com/alertes/cycletyres-via-yotpo-mxtmlxk4sq1zl4lod8j)
-**Source :** FrenchBreaches  **Publié :** 19/12/2026 00:33 UTC
-`malware`
-Cycletyres a informé ses clients d'un piratage chez son prestataire Yotpo compromettant leurs données personnelles.
-
----
-
-### [Lecyclo (via Yotpo)](https://frenchbreaches.com/alertes/lecyclo-via-yotpo-mxtmf66ght9mnydtyec)
-**Source :** FrenchBreaches  **Publié :** 19/12/2026 00:28 UTC
+### [Université de Bâle (Universität Basel)](https://frenchbreaches.com/alertes/universit-de-b-le-universit-t-basel-mxv0y3l8glfnbvrkbou)
+**Source :** FrenchBreaches  **Publié :** 20/12/2026 00:02 UTC
 `breach` `malware`
-Lecyclo a confirmé être touché par le même piratage de Yotpo, affectant également ses clients.
+L'Université de Bâle a été victime d'une cyberattaque, entraînant le vol de données personnelles d'environ 54 000 individus.
 
 ---
 
-### [Les Sables d'Olonne Agglomération (via GESBAC)](https://frenchbreaches.com/alertes/les-sables-d-olonne-agglom-ration-via-gesbac-mxtlc2uqiwbdgz44li)
-**Source :** FrenchBreaches  **Publié :** 18/12/2026 23:57 UTC
+### [🏴‍☠️ Sanguis has just published a new victim : ISCKSA](https://www.ransomware.live/id/SVNDS1NBQFNhbmd1aXM)
+**Source :** Ransomware.live News  **Publié :** 19/12/2026 23:31 UTC
 `malware`
-Les Sables d'Olonne Agglomération a été victime du piratage de GESBAC, exposant des données personnelles d'habitants.
+ISCKSA a été victime d'une fuite de données sur un portail de maintenance pour une entreprise de contrat en Suisse, affectant 2 034 comptes.
 
 ---
 
-### [New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks](https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html)
-**Source :** The Hacker News  **Publié :** 18/12/2026 23:15 UTC
-`breach` `malware` `phishing`
-Un backdoor Rust basé sur ClickFix est déployé via le système TDS pour mener des attaques de type worming.
-
----
-
-### [🏴‍☠️ Tempest has just published a new victim : MERCURY DRUG CORPORATION](https://www.ransomware.live/id/TUVSQ1VSWSBEUlVHIENPUlBPUkFUSU9OQFRlbXBlc3Q)
-**Source :** Ransomware.live News  **Publié :** 18/12/2026 22:04 UTC
+### [🏴‍☠️ Sanguis has just published a new victim : NAZIH GROUP](https://www.ransomware.live/id/TkFaSUggR1JPVVBAU2FuZ3Vpcw)
+**Source :** Ransomware.live News  **Publié :** 19/12/2026 23:31 UTC
 `cve` `malware`
-Tempest a volé des informations personnelles de 14,675 employés de la chaîne de pharmacie dominante philippine MERCURY DRUG CORPORATION.
+Une faille de sécurité a permis à des hackers d'accéder à une installation Odoo 8, compromettant les données de 32 274 utilisateurs.
 
 ---
 
-### [Friday Squid Blogging: Two Hours of Squid](https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html)
-**Source :** Schneier on Security  **Publié :** 18/12/2026 22:03 UTC
+### [Kimai Valais (JM Contactless)](https://frenchbreaches.com/alertes/kimai-valais-jm-contactless-mxuyw7aa1un3lguxk7)
+**Source :** FrenchBreaches  **Publié :** 19/12/2026 23:02 UTC
 `malware`
-Le Monterey Bay Aquarium a partagé un vidéo de deux heures des squids dans leur aquarium, avec une mention d'un incident d'encre.
+Plusieurs organisations suisses ont été touchées par une fuite de données liée au prestataire Kimai Valais, exposant des informations professionnelles de salariés.
+
+---
+
+### [Fédération des magistrats, des enseignants et du personnel de l'État du Valais (FMEP)](https://frenchbreaches.com/alertes/f-d-ration-des-magistrats-des-enseignants-et-du-personnel-de-l-tat-du-valais-fmep-mxuyp6adbr3r46eou3u)
+**Source :** FrenchBreaches  **Publié :** 19/12/2026 22:58 UTC
+`breach` `malware`
+La FMEP a été victime d'une fuite de données, avec FrenchBreaches ayant analysé une archive réclamée par les hackers ce 19 décembre 2026.
+
+---
+
+### [Tunnel du Grand-Saint-Bernard (TGSB / SISEX)](https://frenchbreaches.com/alertes/tunnel-du-grand-saint-bernard-tgsb-sisex-mxuyhyh6sdzerzsydk)
+**Source :** FrenchBreaches  **Publié :** 19/12/2026 22:52 UTC
+`breach` `malware`
+Des informations sensibles du tunnel Grand-Saint-Bernard ont été divulguées par des pirates, avec FrenchBreaches analysant une archive de 3 241 fichiers.
 
 ---
 
 ## 📖 Top 3 à lire
 
-### 1. [Xpollens (Bitstack)](https://frenchbreaches.com/alertes/xpollens-bitstack-mxt9gazik090a77vm3q)
-**Source :** FrenchBreaches  **Publié :** 18/12/2026 18:23 UTC  **Score :** 25
+### 1. [Unigift](https://frenchbreaches.com/alertes/unigift-mxv0zft4hkdr508h4kc)
+**Source :** FrenchBreaches  **Publié :** 20/12/2026 00:04 UTC  **Score :** 25
 `breach`
-Xpollens, prestataire pour Bitstack, a exposé des données bancaires de clients liées à l'épargne en Bitcoin.
+Unigift a été victime d'une intrusion informatique potentielle, exposant les données des clients du groupe belge spécialisé dans les cartes-cadeaux.
 
-### 2. [Ministères des Affaires sociales (DGCS)](https://frenchbreaches.com/alertes/minist-res-des-affaires-sociales-dgcs-mxswh8slzb3db5zplym)
-**Source :** FrenchBreaches  **Publié :** 18/12/2026 12:20 UTC  **Score :** 25
+### 2. [Konami breach impacts up to 2.24 million accounts dating back to 2003](https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/)
+**Source :** Bleeping Computer  **Publié :** 19/12/2026 10:17 UTC  **Score :** 25
 `breach`
-Le ministère français des Affaires sociales alerte sur un incident de sécurité informatique potentiellement compromettant les données personnelles liées à des signalements.
+Konami a annoncé que ses systèmes d'enregistrement de comptes depuis 2003 ont été compromis, affectant jusqu'à 2.24 millions de comptes.
 
-### 3. [1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft](https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html)
-**Source :** The Hacker News  **Publié :** 18/12/2026 11:34 UTC  **Score :** 25
-`breach`
-Un hacker a utilisé un token développeur volé pour pirater 1Password et télécharger des informations de comptes clients avant que les répondants ne rétablissent le service.
+### 3. [🏴‍☠️ Ven0m has just published a new victim : JMCO Full Festivals](https://www.ransomware.live/id/Sk1DTyBGdWxsIEZlc3RpdmFsc0B2ZW4wbQ)
+**Source :** Ransomware.live News  **Publié :** 19/12/2026 20:36 UTC  **Score :** 20
+`breach` `cve`
+JMCO Full Festivals a été victime d'une fuite de données sur un portail de cashless event et un système publicitaire pour festivals, affectant 4 Go de données.
 
 ---
 
 *ARGOS CTI Digest · Defence Intelligence · [defintelligence.fr](https://defintelligence.fr)*  
-*Archivé dans `/archive/2026-12/digest-2026-12-19.md`*
+*Archivé dans `/archive/2026-12/digest-2026-12-20.md`*
