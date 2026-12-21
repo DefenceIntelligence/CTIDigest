@@ -1,0 +1,156 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T03:00:46.049848+00:00",
+  "github": {},
+  "sections": {
+    "vulnerabilities": [],
+    "campaigns": [
+      {
+        "guid": "a6a47c42a022c609",
+        "title": "Commune de Liddes",
+        "url": "https://frenchbreaches.com/alertes/commune-de-liddes-mxwelsvuficywcvc8u",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "La commune de Liddes en Suisse a été victime d'une cyberattaque, entraînant une fuite de données personnelles des habitants et employés.",
+        "published_at": "2026-12-20T23:17:00",
+        "score": 17
+      },
+      {
+        "guid": "260e03153015f77c",
+        "title": "Auto Contrôle Savoyard",
+        "url": "https://frenchbreaches.com/alertes/auto-contr-le-savoyard-rw_UVhWMGJ5QkRiMjUwY3NPMGJHVWdVMkYyYjNsaGNtUkFRV3hrZFdsdQ",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "Un centre de contrôle technique en Savoie a été piraté, compromettant les données de plus de 6 000 clients et 670 000 véhicules.",
+        "published_at": "2026-12-20T23:11:00",
+        "score": 17
+      },
+      {
+        "guid": "0bc6e9de4866bb72",
+        "title": "🏴‍☠️ Rhysida has just published a new victim : Somerset Academy of Las Vegas, Las Vegas, Nevada",
+        "url": "https://www.ransomware.live/id/U29tZXJzZXQgQWNhZGVteSBvZiBMYXMgVmVnYXMsIExhcyBWZWdhcywgTmV2YWRhQHJoeXNpZGE",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "cve",
+          "malware",
+          "ransomware"
+        ],
+        "summary": "Somerset Academy of Las Vegas a subi une cyberattaque, avec la fuite de données de 1,171,439 fichiers et 1,906 Go d'informations.",
+        "published_at": "2026-12-20T21:55:06",
+        "score": 12
+      },
+      {
+        "guid": "f32b836d0a708af8",
+        "title": "Meet5",
+        "url": "https://frenchbreaches.com/alertes/meet5-mxwawjrau5k3o3cjby",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "L'application de rencontres amicales Meet5 a été piratée, exposant des informations personnelles de ses utilisateurs.",
+        "published_at": "2026-12-20T21:29:00",
+        "score": 17
+      },
+      {
+        "guid": "87e8269ad164ed2d",
+        "title": "Loop Earplugs (via Yotpo)",
+        "url": "https://frenchbreaches.com/alertes/loop-earplugs-via-yotpo-mxwar8rsubjy9n4da1",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach",
+          "malware"
+        ],
+        "summary": "Les données de clients de Loop Earplugs ont été compromises depuis 2022 en raison d'une fuite chez son prestataire.",
+        "published_at": "2026-12-20T21:25:00",
+        "score": 37
+      },
+      {
+        "guid": "6c16bc70a416db4d",
+        "title": "🏴‍☠️ Wallstreet has just published a new victim : QSR24h",
+        "url": "https://www.ransomware.live/id/UVNSMjRoQFdhbGxzdHJlZXQ",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "malware",
+          "ransomware"
+        ],
+        "summary": "QSR24h, entreprise spécialisée dans le contrôle technique automobile, a été victime d'un incident de cybersécurité potentiellement compromettant les données des clients.",
+        "published_at": "2026-12-20T18:58:21",
+        "score": 12
+      }
+    ],
+    "top_reads": [
+      {
+        "guid": "579f4a1a87d631fe",
+        "title": "Eurostar",
+        "url": "https://frenchbreaches.com/alertes/eurostar-mxvu0jwi0nmwai30",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach"
+        ],
+        "summary": "Eurostar a signalé un incident de cybersécurité, posant une menace potentielle sur les données personnelles des voyageurs.",
+        "published_at": "2026-12-20T13:33:00",
+        "score": 25,
+        "rank": 1
+      },
+      {
+        "guid": "5ad59466314a6acc",
+        "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+        "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+        "source": "Bleeping Computer",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach"
+        ],
+        "summary": "Un hacker russe a été condamné à 100 mois de prison pour avoir participé à des attaques contre le secteur énergétique américain.",
+        "published_at": "2026-12-20T10:26:44",
+        "score": 25,
+        "rank": 2
+      },
+      {
+        "guid": "621f3fd0c0b529ff",
+        "title": "🏴‍☠️ Barracuda has just published a new victim : Standish-Sterling Community Schools",
+        "url": "https://www.ransomware.live/id/U3RhbmRpc2gtU3RlcmxpbmcgQ29tbXVuaXR5IFNjaG9vbHNAQmFycmFjdWRh",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "breach"
+        ],
+        "summary": "Des données compromises au Standish-Sterling Community Schools sont mis en vente, incluant informations sur les élèves et le personnel.",
+        "published_at": "2026-12-20T13:51:25",
+        "score": 20,
+        "rank": 3
+      }
+    ]
+  },
+  "meta": {
+    "items_analyzed": 40,
+    "items_selected": 9,
+    "window_hours": 24,
+    "sources_active": 23,
+    "cves_total": 0,
+    "llm_provider": "ollama",
+    "llm_rejected": 0,
+    "argos_version": "2.0.0"
+  }
+}
