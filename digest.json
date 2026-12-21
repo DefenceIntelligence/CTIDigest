@@ -1,73 +1,73 @@
 {
   "schema_version": "1.0",
-  "date": "2026-12-20",
-  "generated_at": "2026-12-20T03:00:50.835574+00:00",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T03:00:46.049848+00:00",
   "github": {},
   "sections": {
     "vulnerabilities": [],
     "campaigns": [
       {
-        "guid": "1e7070a90b863bb2",
-        "title": "Université de Bâle (Universität Basel)",
-        "url": "https://frenchbreaches.com/alertes/universit-de-b-le-universit-t-basel-mxv0y3l8glfnbvrkbou",
+        "guid": "a6a47c42a022c609",
+        "title": "Commune de Liddes",
+        "url": "https://frenchbreaches.com/alertes/commune-de-liddes-mxwelsvuficywcvc8u",
         "source": "FrenchBreaches",
         "category": "Général",
         "cve": [],
         "tags": [
-          "breach",
           "malware"
         ],
-        "summary": "L'Université de Bâle a été victime d'une cyberattaque, entraînant le vol de données personnelles d'environ 54 000 individus.",
-        "published_at": "2026-12-20T00:02:00",
-        "score": 37
+        "summary": "La commune de Liddes en Suisse a été victime d'une cyberattaque, entraînant une fuite de données personnelles des habitants et employés.",
+        "published_at": "2026-12-20T23:17:00",
+        "score": 17
       },
       {
-        "guid": "d0121f53a2d25d17",
-        "title": "🏴‍☠️ Sanguis has just published a new victim : ISCKSA",
-        "url": "https://www.ransomware.live/id/SVNDS1NBQFNhbmd1aXM",
-        "source": "Ransomware.live News",
-        "category": "Ransomware",
+        "guid": "260e03153015f77c",
+        "title": "Auto Contrôle Savoyard",
+        "url": "https://frenchbreaches.com/alertes/auto-contr-le-savoyard-rw_UVhWMGJ5QkRiMjUwY3NPMGJHVWdVMkYyYjNsaGNtUkFRV3hrZFdsdQ",
+        "source": "FrenchBreaches",
+        "category": "Général",
         "cve": [],
         "tags": [
           "malware"
         ],
-        "summary": "ISCKSA a été victime d'une fuite de données sur un portail de maintenance pour une entreprise de contrat en Suisse, affectant 2 034 comptes.",
-        "published_at": "2026-12-19T23:31:46",
-        "score": 12
+        "summary": "Un centre de contrôle technique en Savoie a été piraté, compromettant les données de plus de 6 000 clients et 670 000 véhicules.",
+        "published_at": "2026-12-20T23:11:00",
+        "score": 17
       },
       {
-        "guid": "8274a0a02839a568",
-        "title": "🏴‍☠️ Sanguis has just published a new victim : NAZIH GROUP",
-        "url": "https://www.ransomware.live/id/TkFaSUggR1JPVVBAU2FuZ3Vpcw",
+        "guid": "0bc6e9de4866bb72",
+        "title": "🏴‍☠️ Rhysida has just published a new victim : Somerset Academy of Las Vegas, Las Vegas, Nevada",
+        "url": "https://www.ransomware.live/id/U29tZXJzZXQgQWNhZGVteSBvZiBMYXMgVmVnYXMsIExhcyBWZWdhcywgTmV2YWRhQHJoeXNpZGE",
         "source": "Ransomware.live News",
         "category": "Ransomware",
         "cve": [],
         "tags": [
           "cve",
-          "malware"
+          "malware",
+          "ransomware"
         ],
-        "summary": "Une faille de sécurité a permis à des hackers d'accéder à une installation Odoo 8, compromettant les données de 32 274 utilisateurs.",
-        "published_at": "2026-12-19T23:31:10",
+        "summary": "Somerset Academy of Las Vegas a subi une cyberattaque, avec la fuite de données de 1,171,439 fichiers et 1,906 Go d'informations.",
+        "published_at": "2026-12-20T21:55:06",
         "score": 12
       },
       {
-        "guid": "aa662144d1c9af3c",
-        "title": "Kimai Valais (JM Contactless)",
-        "url": "https://frenchbreaches.com/alertes/kimai-valais-jm-contactless-mxuyw7aa1un3lguxk7",
+        "guid": "f32b836d0a708af8",
+        "title": "Meet5",
+        "url": "https://frenchbreaches.com/alertes/meet5-mxwawjrau5k3o3cjby",
         "source": "FrenchBreaches",
         "category": "Général",
         "cve": [],
         "tags": [
           "malware"
         ],
-        "summary": "Plusieurs organisations suisses ont été touchées par une fuite de données liée au prestataire Kimai Valais, exposant des informations professionnelles de salariés.",
-        "published_at": "2026-12-19T23:02:00",
+        "summary": "L'application de rencontres amicales Meet5 a été piratée, exposant des informations personnelles de ses utilisateurs.",
+        "published_at": "2026-12-20T21:29:00",
         "score": 17
       },
       {
-        "guid": "7b6d590329a2a74e",
-        "title": "Fédération des magistrats, des enseignants et du personnel de l'État du Valais (FMEP)",
-        "url": "https://frenchbreaches.com/alertes/f-d-ration-des-magistrats-des-enseignants-et-du-personnel-de-l-tat-du-valais-fmep-mxuyp6adbr3r46eou3u",
+        "guid": "87e8269ad164ed2d",
+        "title": "Loop Earplugs (via Yotpo)",
+        "url": "https://frenchbreaches.com/alertes/loop-earplugs-via-yotpo-mxwar8rsubjy9n4da1",
         "source": "FrenchBreaches",
         "category": "Général",
         "cve": [],
@@ -75,77 +75,76 @@
           "breach",
           "malware"
         ],
-        "summary": "La FMEP a été victime d'une fuite de données, avec FrenchBreaches ayant analysé une archive réclamée par les hackers ce 19 décembre 2026.",
-        "published_at": "2026-12-19T22:58:00",
+        "summary": "Les données de clients de Loop Earplugs ont été compromises depuis 2022 en raison d'une fuite chez son prestataire.",
+        "published_at": "2026-12-20T21:25:00",
         "score": 37
       },
       {
-        "guid": "7310f3d1d40f4442",
-        "title": "Tunnel du Grand-Saint-Bernard (TGSB / SISEX)",
-        "url": "https://frenchbreaches.com/alertes/tunnel-du-grand-saint-bernard-tgsb-sisex-mxuyhyh6sdzerzsydk",
-        "source": "FrenchBreaches",
-        "category": "Général",
+        "guid": "6c16bc70a416db4d",
+        "title": "🏴‍☠️ Wallstreet has just published a new victim : QSR24h",
+        "url": "https://www.ransomware.live/id/UVNSMjRoQFdhbGxzdHJlZXQ",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
         "cve": [],
         "tags": [
-          "breach",
-          "malware"
+          "malware",
+          "ransomware"
         ],
-        "summary": "Des informations sensibles du tunnel Grand-Saint-Bernard ont été divulguées par des pirates, avec FrenchBreaches analysant une archive de 3 241 fichiers.",
-        "published_at": "2026-12-19T22:52:00",
-        "score": 37
+        "summary": "QSR24h, entreprise spécialisée dans le contrôle technique automobile, a été victime d'un incident de cybersécurité potentiellement compromettant les données des clients.",
+        "published_at": "2026-12-20T18:58:21",
+        "score": 12
       }
     ],
     "top_reads": [
       {
-        "guid": "1aa320727e45bd05",
-        "title": "Unigift",
-        "url": "https://frenchbreaches.com/alertes/unigift-mxv0zft4hkdr508h4kc",
+        "guid": "579f4a1a87d631fe",
+        "title": "Eurostar",
+        "url": "https://frenchbreaches.com/alertes/eurostar-mxvu0jwi0nmwai30",
         "source": "FrenchBreaches",
         "category": "Général",
         "cve": [],
         "tags": [
           "breach"
         ],
-        "summary": "Unigift a été victime d'une intrusion informatique potentielle, exposant les données des clients du groupe belge spécialisé dans les cartes-cadeaux.",
-        "published_at": "2026-12-20T00:04:00",
+        "summary": "Eurostar a signalé un incident de cybersécurité, posant une menace potentielle sur les données personnelles des voyageurs.",
+        "published_at": "2026-12-20T13:33:00",
         "score": 25,
         "rank": 1
       },
       {
-        "guid": "e15f782c649bb5ae",
-        "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
-        "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+        "guid": "5ad59466314a6acc",
+        "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+        "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
         "source": "Bleeping Computer",
         "category": "Général",
         "cve": [],
         "tags": [
           "breach"
         ],
-        "summary": "Konami a annoncé que ses systèmes d'enregistrement de comptes depuis 2003 ont été compromis, affectant jusqu'à 2.24 millions de comptes.",
-        "published_at": "2026-12-19T10:17:34",
+        "summary": "Un hacker russe a été condamné à 100 mois de prison pour avoir participé à des attaques contre le secteur énergétique américain.",
+        "published_at": "2026-12-20T10:26:44",
         "score": 25,
         "rank": 2
       },
       {
-        "guid": "e4bd26889cb4732d",
-        "title": "🏴‍☠️ Ven0m has just published a new victim : JMCO Full Festivals",
-        "url": "https://www.ransomware.live/id/Sk1DTyBGdWxsIEZlc3RpdmFsc0B2ZW4wbQ",
+        "guid": "621f3fd0c0b529ff",
+        "title": "🏴‍☠️ Barracuda has just published a new victim : Standish-Sterling Community Schools",
+        "url": "https://www.ransomware.live/id/U3RhbmRpc2gtU3RlcmxpbmcgQ29tbXVuaXR5IFNjaG9vbHNAQmFycmFjdWRh",
         "source": "Ransomware.live News",
         "category": "Ransomware",
         "cve": [],
         "tags": [
-          "breach",
-          "cve"
+          "breach"
         ],
-        "summary": "JMCO Full Festivals a été victime d'une fuite de données sur un portail de cashless event et un système publicitaire pour festivals, affectant 4 Go de données.",
-        "published_at": "2026-12-19T20:36:27",
+        "summary": "Des données compromises au Standish-Sterling Community Schools sont mis en vente, incluant informations sur les élèves et le personnel.",
+        "published_at": "2026-12-20T13:51:25",
         "score": 20,
         "rank": 3
       }
     ]
   },
   "meta": {
-    "items_analyzed": 65,
+    "items_analyzed": 40,
     "items_selected": 9,
     "window_hours": 24,
     "sources_active": 23,
