@@ -1,6 +1,6 @@
-# 🛡️ ARGOS CTI Digest — 20 décembre 2026
+# 🛡️ ARGOS CTI Digest — 21 décembre 2026
 
-> Généré le 20/12/2026 à 03:00 UTC  ·  65 items analysés  ·  9 sélectionnés  ·  23 sources actives
+> Généré le 21/12/2026 à 03:00 UTC  ·  40 items analysés  ·  9 sélectionnés  ·  23 sources actives
 
 ---
 
@@ -10,66 +10,66 @@
 
 ## 🟠 Campagnes & groupes actifs
 
-### [Université de Bâle (Universität Basel)](https://frenchbreaches.com/alertes/universit-de-b-le-universit-t-basel-mxv0y3l8glfnbvrkbou)
-**Source :** FrenchBreaches  **Publié :** 20/12/2026 00:02 UTC
-`breach` `malware`
-L'Université de Bâle a été victime d'une cyberattaque, entraînant le vol de données personnelles d'environ 54 000 individus.
-
----
-
-### [🏴‍☠️ Sanguis has just published a new victim : ISCKSA](https://www.ransomware.live/id/SVNDS1NBQFNhbmd1aXM)
-**Source :** Ransomware.live News  **Publié :** 19/12/2026 23:31 UTC
+### [Commune de Liddes](https://frenchbreaches.com/alertes/commune-de-liddes-mxwelsvuficywcvc8u)
+**Source :** FrenchBreaches  **Publié :** 20/12/2026 23:17 UTC
 `malware`
-ISCKSA a été victime d'une fuite de données sur un portail de maintenance pour une entreprise de contrat en Suisse, affectant 2 034 comptes.
+La commune de Liddes en Suisse a été victime d'une cyberattaque, entraînant une fuite de données personnelles des habitants et employés.
 
 ---
 
-### [🏴‍☠️ Sanguis has just published a new victim : NAZIH GROUP](https://www.ransomware.live/id/TkFaSUggR1JPVVBAU2FuZ3Vpcw)
-**Source :** Ransomware.live News  **Publié :** 19/12/2026 23:31 UTC
-`cve` `malware`
-Une faille de sécurité a permis à des hackers d'accéder à une installation Odoo 8, compromettant les données de 32 274 utilisateurs.
-
----
-
-### [Kimai Valais (JM Contactless)](https://frenchbreaches.com/alertes/kimai-valais-jm-contactless-mxuyw7aa1un3lguxk7)
-**Source :** FrenchBreaches  **Publié :** 19/12/2026 23:02 UTC
+### [Auto Contrôle Savoyard](https://frenchbreaches.com/alertes/auto-contr-le-savoyard-rw_UVhWMGJ5QkRiMjUwY3NPMGJHVWdVMkYyYjNsaGNtUkFRV3hrZFdsdQ)
+**Source :** FrenchBreaches  **Publié :** 20/12/2026 23:11 UTC
 `malware`
-Plusieurs organisations suisses ont été touchées par une fuite de données liée au prestataire Kimai Valais, exposant des informations professionnelles de salariés.
+Un centre de contrôle technique en Savoie a été piraté, compromettant les données de plus de 6 000 clients et 670 000 véhicules.
 
 ---
 
-### [Fédération des magistrats, des enseignants et du personnel de l'État du Valais (FMEP)](https://frenchbreaches.com/alertes/f-d-ration-des-magistrats-des-enseignants-et-du-personnel-de-l-tat-du-valais-fmep-mxuyp6adbr3r46eou3u)
-**Source :** FrenchBreaches  **Publié :** 19/12/2026 22:58 UTC
-`breach` `malware`
-La FMEP a été victime d'une fuite de données, avec FrenchBreaches ayant analysé une archive réclamée par les hackers ce 19 décembre 2026.
+### [🏴‍☠️ Rhysida has just published a new victim : Somerset Academy of Las Vegas, Las Vegas, Nevada](https://www.ransomware.live/id/U29tZXJzZXQgQWNhZGVteSBvZiBMYXMgVmVnYXMsIExhcyBWZWdhcywgTmV2YWRhQHJoeXNpZGE)
+**Source :** Ransomware.live News  **Publié :** 20/12/2026 21:55 UTC
+`cve` `malware` `ransomware`
+Somerset Academy of Las Vegas a subi une cyberattaque, avec la fuite de données de 1,171,439 fichiers et 1,906 Go d'informations.
 
 ---
 
-### [Tunnel du Grand-Saint-Bernard (TGSB / SISEX)](https://frenchbreaches.com/alertes/tunnel-du-grand-saint-bernard-tgsb-sisex-mxuyhyh6sdzerzsydk)
-**Source :** FrenchBreaches  **Publié :** 19/12/2026 22:52 UTC
+### [Meet5](https://frenchbreaches.com/alertes/meet5-mxwawjrau5k3o3cjby)
+**Source :** FrenchBreaches  **Publié :** 20/12/2026 21:29 UTC
+`malware`
+L'application de rencontres amicales Meet5 a été piratée, exposant des informations personnelles de ses utilisateurs.
+
+---
+
+### [Loop Earplugs (via Yotpo)](https://frenchbreaches.com/alertes/loop-earplugs-via-yotpo-mxwar8rsubjy9n4da1)
+**Source :** FrenchBreaches  **Publié :** 20/12/2026 21:25 UTC
 `breach` `malware`
-Des informations sensibles du tunnel Grand-Saint-Bernard ont été divulguées par des pirates, avec FrenchBreaches analysant une archive de 3 241 fichiers.
+Les données de clients de Loop Earplugs ont été compromises depuis 2022 en raison d'une fuite chez son prestataire.
+
+---
+
+### [🏴‍☠️ Wallstreet has just published a new victim : QSR24h](https://www.ransomware.live/id/UVNSMjRoQFdhbGxzdHJlZXQ)
+**Source :** Ransomware.live News  **Publié :** 20/12/2026 18:58 UTC
+`malware` `ransomware`
+QSR24h, entreprise spécialisée dans le contrôle technique automobile, a été victime d'un incident de cybersécurité potentiellement compromettant les données des clients.
 
 ---
 
 ## 📖 Top 3 à lire
 
-### 1. [Unigift](https://frenchbreaches.com/alertes/unigift-mxv0zft4hkdr508h4kc)
-**Source :** FrenchBreaches  **Publié :** 20/12/2026 00:04 UTC  **Score :** 25
+### 1. [Eurostar](https://frenchbreaches.com/alertes/eurostar-mxvu0jwi0nmwai30)
+**Source :** FrenchBreaches  **Publié :** 20/12/2026 13:33 UTC  **Score :** 25
 `breach`
-Unigift a été victime d'une intrusion informatique potentielle, exposant les données des clients du groupe belge spécialisé dans les cartes-cadeaux.
+Eurostar a signalé un incident de cybersécurité, posant une menace potentielle sur les données personnelles des voyageurs.
 
-### 2. [Konami breach impacts up to 2.24 million accounts dating back to 2003](https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/)
-**Source :** Bleeping Computer  **Publié :** 19/12/2026 10:17 UTC  **Score :** 25
+### 2. [Hacker sentenced for Russian-backed attacks on U.S. energy sector](https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/)
+**Source :** Bleeping Computer  **Publié :** 20/12/2026 10:26 UTC  **Score :** 25
 `breach`
-Konami a annoncé que ses systèmes d'enregistrement de comptes depuis 2003 ont été compromis, affectant jusqu'à 2.24 millions de comptes.
+Un hacker russe a été condamné à 100 mois de prison pour avoir participé à des attaques contre le secteur énergétique américain.
 
-### 3. [🏴‍☠️ Ven0m has just published a new victim : JMCO Full Festivals](https://www.ransomware.live/id/Sk1DTyBGdWxsIEZlc3RpdmFsc0B2ZW4wbQ)
-**Source :** Ransomware.live News  **Publié :** 19/12/2026 20:36 UTC  **Score :** 20
-`breach` `cve`
-JMCO Full Festivals a été victime d'une fuite de données sur un portail de cashless event et un système publicitaire pour festivals, affectant 4 Go de données.
+### 3. [🏴‍☠️ Barracuda has just published a new victim : Standish-Sterling Community Schools](https://www.ransomware.live/id/U3RhbmRpc2gtU3RlcmxpbmcgQ29tbXVuaXR5IFNjaG9vbHNAQmFycmFjdWRh)
+**Source :** Ransomware.live News  **Publié :** 20/12/2026 13:51 UTC  **Score :** 20
+`breach`
+Des données compromises au Standish-Sterling Community Schools sont mis en vente, incluant informations sur les élèves et le personnel.
 
 ---
 
 *ARGOS CTI Digest · Defence Intelligence · [defintelligence.fr](https://defintelligence.fr)*  
-*Archivé dans `/archive/2026-12/digest-2026-12-20.md`*
+*Archivé dans `/archive/2026-12/digest-2026-12-21.md`*
