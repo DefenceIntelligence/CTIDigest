@@ -1,6 +1,6 @@
-# 🛡️ ARGOS CTI Digest — 21 décembre 2026
+# 🛡️ ARGOS CTI Digest — 22 décembre 2026
 
-> Généré le 21/12/2026 à 03:00 UTC  ·  40 items analysés  ·  9 sélectionnés  ·  23 sources actives
+> Généré le 22/12/2026 à 03:00 UTC  ·  112 items analysés  ·  9 sélectionnés  ·  23 sources actives
 
 ---
 
@@ -10,66 +10,66 @@
 
 ## 🟠 Campagnes & groupes actifs
 
-### [Commune de Liddes](https://frenchbreaches.com/alertes/commune-de-liddes-mxwelsvuficywcvc8u)
-**Source :** FrenchBreaches  **Publié :** 20/12/2026 23:17 UTC
-`malware`
-La commune de Liddes en Suisse a été victime d'une cyberattaque, entraînant une fuite de données personnelles des habitants et employés.
-
----
-
-### [Auto Contrôle Savoyard](https://frenchbreaches.com/alertes/auto-contr-le-savoyard-rw_UVhWMGJ5QkRiMjUwY3NPMGJHVWdVMkYyYjNsaGNtUkFRV3hrZFdsdQ)
-**Source :** FrenchBreaches  **Publié :** 20/12/2026 23:11 UTC
-`malware`
-Un centre de contrôle technique en Savoie a été piraté, compromettant les données de plus de 6 000 clients et 670 000 véhicules.
-
----
-
-### [🏴‍☠️ Rhysida has just published a new victim : Somerset Academy of Las Vegas, Las Vegas, Nevada](https://www.ransomware.live/id/U29tZXJzZXQgQWNhZGVteSBvZiBMYXMgVmVnYXMsIExhcyBWZWdhcywgTmV2YWRhQHJoeXNpZGE)
-**Source :** Ransomware.live News  **Publié :** 20/12/2026 21:55 UTC
-`cve` `malware` `ransomware`
-Somerset Academy of Las Vegas a subi une cyberattaque, avec la fuite de données de 1,171,439 fichiers et 1,906 Go d'informations.
-
----
-
-### [Meet5](https://frenchbreaches.com/alertes/meet5-mxwawjrau5k3o3cjby)
-**Source :** FrenchBreaches  **Publié :** 20/12/2026 21:29 UTC
-`malware`
-L'application de rencontres amicales Meet5 a été piratée, exposant des informations personnelles de ses utilisateurs.
-
----
-
-### [Loop Earplugs (via Yotpo)](https://frenchbreaches.com/alertes/loop-earplugs-via-yotpo-mxwar8rsubjy9n4da1)
-**Source :** FrenchBreaches  **Publié :** 20/12/2026 21:25 UTC
+### [Loge Pythagore](https://frenchbreaches.com/alertes/loge-pythagore-suisse-piratage-fuite-donnees-francs-macons-mxxxpp7ctv401vz8ik)
+**Source :** FrenchBreaches  **Publié :** 22/12/2026 00:58 UTC
 `breach` `malware`
-Les données de clients de Loop Earplugs ont été compromises depuis 2022 en raison d'une fuite chez son prestataire.
+La loge maçonnique Pythagore à Aubonne en Suisse a été visée par un piratage revendiqué le 21 décembre 2026.
 
 ---
 
-### [🏴‍☠️ Wallstreet has just published a new victim : QSR24h](https://www.ransomware.live/id/UVNSMjRoQFdhbGxzdHJlZXQ)
-**Source :** Ransomware.live News  **Publié :** 20/12/2026 18:58 UTC
+### [Les Frères Gourmands](https://frenchbreaches.com/alertes/freres-gourmands-piratage-fuite-donnees-clients-iban-mxxx4vvcdg5nov0xd57)
+**Source :** FrenchBreaches  **Publié :** 22/12/2026 00:36 UTC
+`malware`
+Un piratage de Frères Gourmands a compromis près de 10 000 fiches clients le 21 décembre 2026.
+
+---
+
+### [Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks](https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html)
+**Source :** The Hacker News  **Publié :** 21/12/2026 23:26 UTC
+`apt` `malware` `phishing`
+Un groupe de cyberattaques connu pour cibler principalement l'Asie et la Russie a visé le Belarus avec ValleyRAT, un logiciel espion, en octobre 2026.
+
+---
+
+### [Le Point (via OPPER)](https://frenchbreaches.com/alertes/le-point-cyberattaque-fuite-donnees-abonnes-opper-mxxu30if9ypvyn6co49)
+**Source :** FrenchBreaches  **Publié :** 21/12/2026 23:14 UTC
 `malware` `ransomware`
-QSR24h, entreprise spécialisée dans le contrôle technique automobile, a été victime d'un incident de cybersécurité potentiellement compromettant les données des clients.
+Le Point a confirmé que son site a été victime d'une cyberattaque visant OPPER le 21 décembre 2026.
+
+---
+
+### [🏴‍☠️ Dark project has just published a new victim : Pioneer Drive Baptist Church](https://www.ransomware.live/id/UGlvbmVlciBEcml2ZSBCYXB0aXN0IENodXJjaEBEYXJrIFByb2plY3Q)
+**Source :** Ransomware.live News  **Publié :** 21/12/2026 22:21 UTC
+`apt` `malware`
+La Pioneer Drive Baptist Church, une église américaine, a été compromise dans un cyberattaque.
+
+---
+
+### [L'Express (via OPPER)](https://frenchbreaches.com/alertes/lexpress-cyberattaque-fuite-donnees-abonnes-opper-mxxs87wwg2llu1hgog)
+**Source :** FrenchBreaches  **Publié :** 21/12/2026 22:21 UTC
+`malware`
+Cyberattaque dans la presse française : les données personnelles des abonnés de L'Express potentiellement dérobées Après Charlie Hebdo, L'Humanité et Alternatives Économiques, c'est au tour de L'Express d'alerter ses abonnés après une cyberattaque visant un prestataire informatiq…
 
 ---
 
 ## 📖 Top 3 à lire
 
-### 1. [Eurostar](https://frenchbreaches.com/alertes/eurostar-mxvu0jwi0nmwai30)
-**Source :** FrenchBreaches  **Publié :** 20/12/2026 13:33 UTC  **Score :** 25
+### 1. [US unseals indictment of two alleged members of ShinyHunters cybercrime group](https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed)
+**Source :** The Record  **Publié :** 21/12/2026 21:20 UTC  **Score :** 35
 `breach`
-Eurostar a signalé un incident de cybersécurité, posant une menace potentielle sur les données personnelles des voyageurs.
+Des individus ont accédé au compte de paiement Nirio via des identifiants volés sur le prestataire XPollens.
 
-### 2. [Hacker sentenced for Russian-backed attacks on U.S. energy sector](https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/)
-**Source :** Bleeping Computer  **Publié :** 20/12/2026 10:26 UTC  **Score :** 25
+### 2. [Nirio - FDJ United (via Xpollens)](https://frenchbreaches.com/alertes/nirio-fdj-cyberattaque-fuite-donnees-bancaires-clients-xpollens-mxxvnn2vdl4drupp0ys)
+**Source :** FrenchBreaches  **Publié :** 22/12/2026 00:28 UTC  **Score :** 25
 `breach`
-Un hacker russe a été condamné à 100 mois de prison pour avoir participé à des attaques contre le secteur énergétique américain.
+Nirio, service de paiement FDJ United, a confirmé une fuite de données via XPollens.
 
-### 3. [🏴‍☠️ Barracuda has just published a new victim : Standish-Sterling Community Schools](https://www.ransomware.live/id/U3RhbmRpc2gtU3RlcmxpbmcgQ29tbXVuaXR5IFNjaG9vbHNAQmFycmFjdWRh)
-**Source :** Ransomware.live News  **Publié :** 20/12/2026 13:51 UTC  **Score :** 20
-`breach`
-Des données compromises au Standish-Sterling Community Schools sont mis en vente, incluant informations sur les élèves et le personnel.
+### 3. [Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365](https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html)
+**Source :** The Hacker News  **Publié :** 22/12/2026 00:23 UTC  **Score :** 25
+`breach` `patch`
+Ivanti a suspendu son service cloud ITSM après l'accès par des cybercriminels à un database de leurs identifiants.
 
 ---
 
 *ARGOS CTI Digest · Defence Intelligence · [defintelligence.fr](https://defintelligence.fr)*  
-*Archivé dans `/archive/2026-12/digest-2026-12-21.md`*
+*Archivé dans `/archive/2026-12/digest-2026-12-22.md`*
