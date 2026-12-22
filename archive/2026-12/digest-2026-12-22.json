@@ -1,0 +1,158 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T03:00:51.571936+00:00",
+  "github": {},
+  "sections": {
+    "vulnerabilities": [],
+    "campaigns": [
+      {
+        "guid": "4fb9bef1d978bd4c",
+        "title": "Loge Pythagore",
+        "url": "https://frenchbreaches.com/alertes/loge-pythagore-suisse-piratage-fuite-donnees-francs-macons-mxxxpp7ctv401vz8ik",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach",
+          "malware"
+        ],
+        "summary": "La loge maçonnique Pythagore à Aubonne en Suisse a été visée par un piratage revendiqué le 21 décembre 2026.",
+        "published_at": "2026-12-22T00:58:00",
+        "score": 37
+      },
+      {
+        "guid": "f2529510c49d51e1",
+        "title": "Les Frères Gourmands",
+        "url": "https://frenchbreaches.com/alertes/freres-gourmands-piratage-fuite-donnees-clients-iban-mxxx4vvcdg5nov0xd57",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "Un piratage de Frères Gourmands a compromis près de 10 000 fiches clients le 21 décembre 2026.",
+        "published_at": "2026-12-22T00:36:00",
+        "score": 17
+      },
+      {
+        "guid": "80448a21c39ca408",
+        "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+        "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "apt",
+          "malware",
+          "phishing"
+        ],
+        "summary": "Un groupe de cyberattaques connu pour cibler principalement l'Asie et la Russie a visé le Belarus avec ValleyRAT, un logiciel espion, en octobre 2026.",
+        "published_at": "2026-12-21T23:26:57",
+        "score": 27
+      },
+      {
+        "guid": "bb843f327f423bbb",
+        "title": "Le Point (via OPPER)",
+        "url": "https://frenchbreaches.com/alertes/le-point-cyberattaque-fuite-donnees-abonnes-opper-mxxu30if9ypvyn6co49",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "malware",
+          "ransomware"
+        ],
+        "summary": "Le Point a confirmé que son site a été victime d'une cyberattaque visant OPPER le 21 décembre 2026.",
+        "published_at": "2026-12-21T23:14:00",
+        "score": 17
+      },
+      {
+        "guid": "4fe4c9c4d72564ce",
+        "title": "🏴‍☠️ Dark project has just published a new victim : Pioneer Drive Baptist Church",
+        "url": "https://www.ransomware.live/id/UGlvbmVlciBEcml2ZSBCYXB0aXN0IENodXJjaEBEYXJrIFByb2plY3Q",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "apt",
+          "malware"
+        ],
+        "summary": "La Pioneer Drive Baptist Church, une église américaine, a été compromise dans un cyberattaque.",
+        "published_at": "2026-12-21T22:21:33",
+        "score": 12
+      },
+      {
+        "guid": "22d535403c87cd6f",
+        "title": "L'Express (via OPPER)",
+        "url": "https://frenchbreaches.com/alertes/lexpress-cyberattaque-fuite-donnees-abonnes-opper-mxxs87wwg2llu1hgog",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "Cyberattaque dans la presse française : les données personnelles des abonnés de L'Express potentiellement dérobées Après Charlie Hebdo, L'Humanité et Alternatives Économiques, c'est au tour de L'Express d'alerter ses abonnés après une cyberattaque visant un prestataire informatiq…",
+        "published_at": "2026-12-21T22:21:00",
+        "score": 17
+      }
+    ],
+    "top_reads": [
+      {
+        "guid": "4f499bfeb7d78c3a",
+        "title": "US unseals indictment of two alleged members of ShinyHunters cybercrime group",
+        "url": "https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed",
+        "source": "The Record",
+        "category": "Éditorial",
+        "cve": [],
+        "tags": [
+          "breach"
+        ],
+        "summary": "Des individus ont accédé au compte de paiement Nirio via des identifiants volés sur le prestataire XPollens.",
+        "published_at": "2026-12-21T21:20:00",
+        "score": 35,
+        "rank": 1
+      },
+      {
+        "guid": "975156704a164636",
+        "title": "Nirio - FDJ United (via Xpollens)",
+        "url": "https://frenchbreaches.com/alertes/nirio-fdj-cyberattaque-fuite-donnees-bancaires-clients-xpollens-mxxvnn2vdl4drupp0ys",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach"
+        ],
+        "summary": "Nirio, service de paiement FDJ United, a confirmé une fuite de données via XPollens.",
+        "published_at": "2026-12-22T00:28:00",
+        "score": 25,
+        "rank": 2
+      },
+      {
+        "guid": "902c6213c13668e8",
+        "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+        "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach",
+          "patch"
+        ],
+        "summary": "Ivanti a suspendu son service cloud ITSM après l'accès par des cybercriminels à un database de leurs identifiants.",
+        "published_at": "2026-12-22T00:23:31",
+        "score": 25,
+        "rank": 3
+      }
+    ]
+  },
+  "meta": {
+    "items_analyzed": 112,
+    "items_selected": 9,
+    "window_hours": 24,
+    "sources_active": 23,
+    "cves_total": 0,
+    "llm_provider": "ollama",
+    "llm_rejected": 1,
+    "argos_version": "2.0.0"
+  }
+}
