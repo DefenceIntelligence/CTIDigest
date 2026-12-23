@@ -1,75 +1,87 @@
-# 🛡️ ARGOS CTI Digest — 22 décembre 2026
+# 🛡️ ARGOS CTI Digest — 23 décembre 2026
 
-> Généré le 22/12/2026 à 03:00 UTC  ·  112 items analysés  ·  9 sélectionnés  ·  23 sources actives
+> Généré le 23/12/2026 à 03:01 UTC  ·  97 items analysés  ·  11 sélectionnés  ·  23 sources actives
 
 ---
 
 ## 🔴 Vulnérabilités critiques
 
-*Aucune vulnérabilité critique détectée dans la fenêtre de 24h.*
+### [Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks](https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html)
+**Source :** The Hacker News  **Publié :** 22/12/2026 08:09 UTC  **CVE :** `CVE-2026-145459`
+`cve` `vulnerability`
+Apple a publié une nouvelle version de iOS et iPadOS pour corriger un vulnérabilité zéro-jour exploitée dans des attaques ciblées.
+
+---
+
+### [1.1.1.1 Leaves Belgium: What About Your IoT Devices&#x3f;, (Tue, Dec 22nd)](https://isc.sans.edu/diary/rss/33648)
+**Source :** SANS ISC  **Publié :** 22/12/2026 06:48 UTC
+`apt` `cve`
+Cloudflare arrêtera les réponses valides aux adresses IP belges à partir du 9 janvier 2027, suite à un conflit avec la Belgique.
+
+---
 
 ## 🟠 Campagnes & groupes actifs
 
-### [Loge Pythagore](https://frenchbreaches.com/alertes/loge-pythagore-suisse-piratage-fuite-donnees-francs-macons-mxxxpp7ctv401vz8ik)
-**Source :** FrenchBreaches  **Publié :** 22/12/2026 00:58 UTC
+### [IKEA Suisse (via Yotpo)](https://frenchbreaches.com/alertes/ikea-suisse-cyberattaque-fuite-donnees-723000-clients-yotpo-mxzaz28o3p22ijyg0od)
+**Source :** FrenchBreaches  **Publié :** 22/12/2026 23:54 UTC
+`malware`
+IKEA Suisse confirme le vol de données personnelles de 723 000 clients après une attaque cybersur Yotpo, prestataire informatique du groupe.
+
+---
+
+### [ENEMAT](https://frenchbreaches.com/alertes/enemat-cyberattaque-fuite-donnees-primes-energie-cee-mxz6csx767zgvgzgnsv)
+**Source :** FrenchBreaches  **Publié :** 22/12/2026 21:43 UTC
 `breach` `malware`
-La loge maçonnique Pythagore à Aubonne en Suisse a été visée par un piratage revendiqué le 21 décembre 2026.
+ENEMAT alerte ses clients suite à un incident de cybersécurité touchant un outil de gestion des certificats.
 
 ---
 
-### [Les Frères Gourmands](https://frenchbreaches.com/alertes/freres-gourmands-piratage-fuite-donnees-clients-iban-mxxx4vvcdg5nov0xd57)
-**Source :** FrenchBreaches  **Publié :** 22/12/2026 00:36 UTC
+### [🏴‍☠️ Redwire has just published a new victim : Aster DM Healthcare](https://www.ransomware.live/id/QXN0ZXIgRE0gSGVhbHRoY2FyZUBSZWR3aXJl)
+**Source :** Ransomware.live News  **Publié :** 22/12/2026 21:36 UTC
 `malware`
-Un piratage de Frères Gourmands a compromis près de 10 000 fiches clients le 21 décembre 2026.
+Redwire a signalé une nouvelle victime, Aster DM Healthcare, avec des données personnelles de 7.4 millions d'patients compromises.
 
 ---
 
-### [Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks](https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html)
-**Source :** The Hacker News  **Publié :** 21/12/2026 23:26 UTC
-`apt` `malware` `phishing`
-Un groupe de cyberattaques connu pour cibler principalement l'Asie et la Russie a visé le Belarus avec ValleyRAT, un logiciel espion, en octobre 2026.
-
----
-
-### [Le Point (via OPPER)](https://frenchbreaches.com/alertes/le-point-cyberattaque-fuite-donnees-abonnes-opper-mxxu30if9ypvyn6co49)
-**Source :** FrenchBreaches  **Publié :** 21/12/2026 23:14 UTC
-`malware` `ransomware`
-Le Point a confirmé que son site a été victime d'une cyberattaque visant OPPER le 21 décembre 2026.
-
----
-
-### [🏴‍☠️ Dark project has just published a new victim : Pioneer Drive Baptist Church](https://www.ransomware.live/id/UGlvbmVlciBEcml2ZSBCYXB0aXN0IENodXJjaEBEYXJrIFByb2plY3Q)
-**Source :** Ransomware.live News  **Publié :** 21/12/2026 22:21 UTC
-`apt` `malware`
-La Pioneer Drive Baptist Church, une église américaine, a été compromise dans un cyberattaque.
-
----
-
-### [L'Express (via OPPER)](https://frenchbreaches.com/alertes/lexpress-cyberattaque-fuite-donnees-abonnes-opper-mxxs87wwg2llu1hgog)
-**Source :** FrenchBreaches  **Publié :** 21/12/2026 22:21 UTC
+### [🏴‍☠️ Redwire has just published a new victim : Coyote Logistics](https://www.ransomware.live/id/Q295b3RlIExvZ2lzdGljc0BSZWR3aXJl)
+**Source :** Ransomware.live News  **Publié :** 22/12/2026 21:34 UTC
 `malware`
-Cyberattaque dans la presse française : les données personnelles des abonnés de L'Express potentiellement dérobées Après Charlie Hebdo, L'Humanité et Alternatives Économiques, c'est au tour de L'Express d'alerter ses abonnés après une cyberattaque visant un prestataire informatiq…
+Redwire a révélé que Coyote Logistics est une nouvelle victime, avec des informations de 6.3 millions de clients fédéraux et de fret volées.
+
+---
+
+### [🏴‍☠️ Redwire has just published a new victim : CommonSpirit Health](https://www.ransomware.live/id/Q29tbW9uU3Bpcml0IEhlYWx0aEBSZWR3aXJl)
+**Source :** Ransomware.live News  **Publié :** 22/12/2026 21:31 UTC
+`malware`
+Redwire a divulgué que CommonSpirit Health est une nouvelle victime, avec des données personnelles de 337 000 employés compromises.
+
+---
+
+### [🏴‍☠️ Redwire has just published a new victim : Pitt Ohio](https://www.ransomware.live/id/UGl0dCBPaGlvQFJlZHdpcmU)
+**Source :** Ransomware.live News  **Publié :** 22/12/2026 21:31 UTC
+`malware`
+Redwire a annoncé que Pitt Ohio est une nouvelle victime, avec des informations détaillées sur 2 millions de colis volées.
 
 ---
 
 ## 📖 Top 3 à lire
 
-### 1. [US unseals indictment of two alleged members of ShinyHunters cybercrime group](https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed)
-**Source :** The Record  **Publié :** 21/12/2026 21:20 UTC  **Score :** 35
+### 1. [UK Labour Party confirms member data ‘accessed’ in cyber incident](https://therecord.media/uk-labor-party-data-breach)
+**Source :** The Record  **Publié :** 22/12/2026 17:39 UTC  **Score :** 35
 `breach`
-Des individus ont accédé au compte de paiement Nirio via des identifiants volés sur le prestataire XPollens.
+Le Parti travailliste britannique a confirmé que des données personnelles de membres et de soutiens ont été compromise dans une attaque cybers.
 
-### 2. [Nirio - FDJ United (via Xpollens)](https://frenchbreaches.com/alertes/nirio-fdj-cyberattaque-fuite-donnees-bancaires-clients-xpollens-mxxvnn2vdl4drupp0ys)
-**Source :** FrenchBreaches  **Publié :** 22/12/2026 00:28 UTC  **Score :** 25
+### 2. [Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes](https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html)
+**Source :** The Hacker News  **Publié :** 22/12/2026 23:12 UTC  **Score :** 25
+`breach` `vulnerability`
+Un hacker a exploité une vulnérabilité critique du validateur HTML W3C pour voler des hashes de mot-de-passe d'accounts.
+
+### 3. [Insurance giant Sompo warns of breach exposing 27.6 million records](https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/)
+**Source :** Bleeping Computer  **Publié :** 22/12/2026 17:32 UTC  **Score :** 25
 `breach`
-Nirio, service de paiement FDJ United, a confirmé une fuite de données via XPollens.
-
-### 3. [Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365](https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html)
-**Source :** The Hacker News  **Publié :** 22/12/2026 00:23 UTC  **Score :** 25
-`breach` `patch`
-Ivanti a suspendu son service cloud ITSM après l'accès par des cybercriminels à un database de leurs identifiants.
+Sompo Japan Insurance a prévenu qu'un incident de cybersécurité révélé il y a peu pourrait avoir exposé jusqu'à 27,57 millions de dossiers clients.
 
 ---
 
 *ARGOS CTI Digest · Defence Intelligence · [defintelligence.fr](https://defintelligence.fr)*  
-*Archivé dans `/archive/2026-12/digest-2026-12-22.md`*
+*Archivé dans `/archive/2026-12/digest-2026-12-23.md`*
