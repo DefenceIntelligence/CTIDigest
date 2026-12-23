@@ -1,0 +1,187 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T03:01:03.035772+00:00",
+  "github": {},
+  "sections": {
+    "vulnerabilities": [
+      {
+        "guid": "07af3e732152ad2d",
+        "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+        "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [
+          "CVE-2026-145459"
+        ],
+        "tags": [
+          "cve",
+          "vulnerability"
+        ],
+        "summary": "Apple a publié une nouvelle version de iOS et iPadOS pour corriger un vulnérabilité zéro-jour exploitée dans des attaques ciblées.",
+        "published_at": "2026-12-22T08:09:40",
+        "score": 20
+      },
+      {
+        "guid": "8c334f42d51d3b9a",
+        "title": "1.1.1.1 Leaves Belgium: What About Your IoT Devices&#x3f;, (Tue, Dec 22nd)",
+        "url": "https://isc.sans.edu/diary/rss/33648",
+        "source": "SANS ISC",
+        "category": "Vulnérabilités",
+        "cve": [],
+        "tags": [
+          "apt",
+          "cve"
+        ],
+        "summary": "Cloudflare arrêtera les réponses valides aux adresses IP belges à partir du 9 janvier 2027, suite à un conflit avec la Belgique.",
+        "published_at": "2026-12-22T06:48:16",
+        "score": 0
+      }
+    ],
+    "campaigns": [
+      {
+        "guid": "b9a2c9be4ef2583b",
+        "title": "IKEA Suisse (via Yotpo)",
+        "url": "https://frenchbreaches.com/alertes/ikea-suisse-cyberattaque-fuite-donnees-723000-clients-yotpo-mxzaz28o3p22ijyg0od",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "IKEA Suisse confirme le vol de données personnelles de 723 000 clients après une attaque cybersur Yotpo, prestataire informatique du groupe.",
+        "published_at": "2026-12-22T23:54:00",
+        "score": 17
+      },
+      {
+        "guid": "2ba66b6998eebb45",
+        "title": "ENEMAT",
+        "url": "https://frenchbreaches.com/alertes/enemat-cyberattaque-fuite-donnees-primes-energie-cee-mxz6csx767zgvgzgnsv",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach",
+          "malware"
+        ],
+        "summary": "ENEMAT alerte ses clients suite à un incident de cybersécurité touchant un outil de gestion des certificats.",
+        "published_at": "2026-12-22T21:43:00",
+        "score": 37
+      },
+      {
+        "guid": "44c8ee5be9eb5ae3",
+        "title": "🏴‍☠️ Redwire has just published a new victim : Aster DM Healthcare",
+        "url": "https://www.ransomware.live/id/QXN0ZXIgRE0gSGVhbHRoY2FyZUBSZWR3aXJl",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "Redwire a signalé une nouvelle victime, Aster DM Healthcare, avec des données personnelles de 7.4 millions d'patients compromises.",
+        "published_at": "2026-12-22T21:36:29",
+        "score": 12
+      },
+      {
+        "guid": "5a32f738837f085e",
+        "title": "🏴‍☠️ Redwire has just published a new victim : Coyote Logistics",
+        "url": "https://www.ransomware.live/id/Q295b3RlIExvZ2lzdGljc0BSZWR3aXJl",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "Redwire a révélé que Coyote Logistics est une nouvelle victime, avec des informations de 6.3 millions de clients fédéraux et de fret volées.",
+        "published_at": "2026-12-22T21:34:59",
+        "score": 12
+      },
+      {
+        "guid": "840779acead741c4",
+        "title": "🏴‍☠️ Redwire has just published a new victim : CommonSpirit Health",
+        "url": "https://www.ransomware.live/id/Q29tbW9uU3Bpcml0IEhlYWx0aEBSZWR3aXJl",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "Redwire a divulgué que CommonSpirit Health est une nouvelle victime, avec des données personnelles de 337 000 employés compromises.",
+        "published_at": "2026-12-22T21:31:45",
+        "score": 12
+      },
+      {
+        "guid": "bb9e217c053e6878",
+        "title": "🏴‍☠️ Redwire has just published a new victim : Pitt Ohio",
+        "url": "https://www.ransomware.live/id/UGl0dCBPaGlvQFJlZHdpcmU",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "Redwire a annoncé que Pitt Ohio est une nouvelle victime, avec des informations détaillées sur 2 millions de colis volées.",
+        "published_at": "2026-12-22T21:31:02",
+        "score": 12
+      }
+    ],
+    "top_reads": [
+      {
+        "guid": "837a30f6de65afe9",
+        "title": "UK Labour Party confirms member data ‘accessed’ in cyber incident",
+        "url": "https://therecord.media/uk-labor-party-data-breach",
+        "source": "The Record",
+        "category": "Éditorial",
+        "cve": [],
+        "tags": [
+          "breach"
+        ],
+        "summary": "Le Parti travailliste britannique a confirmé que des données personnelles de membres et de soutiens ont été compromise dans une attaque cybers.",
+        "published_at": "2026-12-22T17:39:00",
+        "score": 35,
+        "rank": 1
+      },
+      {
+        "guid": "46df46070528e5d4",
+        "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+        "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach",
+          "vulnerability"
+        ],
+        "summary": "Un hacker a exploité une vulnérabilité critique du validateur HTML W3C pour voler des hashes de mot-de-passe d'accounts.",
+        "published_at": "2026-12-22T23:12:41",
+        "score": 25,
+        "rank": 2
+      },
+      {
+        "guid": "91c93e7c196a9a3b",
+        "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+        "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+        "source": "Bleeping Computer",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach"
+        ],
+        "summary": "Sompo Japan Insurance a prévenu qu'un incident de cybersécurité révélé il y a peu pourrait avoir exposé jusqu'à 27,57 millions de dossiers clients.",
+        "published_at": "2026-12-22T17:32:06",
+        "score": 25,
+        "rank": 3
+      }
+    ]
+  },
+  "meta": {
+    "items_analyzed": 97,
+    "items_selected": 11,
+    "window_hours": 24,
+    "sources_active": 23,
+    "cves_total": 1,
+    "llm_provider": "ollama",
+    "llm_rejected": 0,
+    "argos_version": "2.0.0"
+  }
+}
