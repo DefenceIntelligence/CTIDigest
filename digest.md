@@ -1,87 +1,80 @@
-# 🛡️ ARGOS CTI Digest — 23 décembre 2026
+# 🛡️ ARGOS CTI Digest — 24 décembre 2026
 
-> Généré le 23/12/2026 à 03:01 UTC  ·  97 items analysés  ·  11 sélectionnés  ·  23 sources actives
+> Généré le 24/12/2026 à 03:00 UTC  ·  111 items analysés  ·  10 sélectionnés  ·  23 sources actives
 
 ---
 
 ## 🔴 Vulnérabilités critiques
 
-### [Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks](https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html)
-**Source :** The Hacker News  **Publié :** 22/12/2026 08:09 UTC  **CVE :** `CVE-2026-145459`
+### [Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords](https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html)
+**Source :** The Hacker News  **Publié :** 23/12/2026 21:39 UTC  **CVE :** `CVE-2026-155101`
 `cve` `vulnerability`
-Apple a publié une nouvelle version de iOS et iPadOS pour corriger un vulnérabilité zéro-jour exploitée dans des attaques ciblées.
-
----
-
-### [1.1.1.1 Leaves Belgium: What About Your IoT Devices&#x3f;, (Tue, Dec 22nd)](https://isc.sans.edu/diary/rss/33648)
-**Source :** SANS ISC  **Publié :** 22/12/2026 06:48 UTC
-`apt` `cve`
-Cloudflare arrêtera les réponses valides aux adresses IP belges à partir du 9 janvier 2027, suite à un conflit avec la Belgique.
+Une faille critique dans MongoDB Ops Manager permet aux attaquants non authentifiés de réinitialiser les mots de passe des comptes d’utilisateurs locaux, y compris le Global Owner.
 
 ---
 
 ## 🟠 Campagnes & groupes actifs
 
-### [IKEA Suisse (via Yotpo)](https://frenchbreaches.com/alertes/ikea-suisse-cyberattaque-fuite-donnees-723000-clients-yotpo-mxzaz28o3p22ijyg0od)
-**Source :** FrenchBreaches  **Publié :** 22/12/2026 23:54 UTC
-`malware`
-IKEA Suisse confirme le vol de données personnelles de 723 000 clients après une attaque cybersur Yotpo, prestataire informatique du groupe.
+### [🏴‍☠️ Sanguis has just published a new victim : ISCC / JAROUDI GROUP](https://www.ransomware.live/id/SVNDQyAvIEpBUk9VREkgR1JPVVBAU2FuZ3Vpcw)
+**Source :** Ransomware.live News  **Publié :** 23/12/2026 22:56 UTC
+`breach` `malware` `ransomware`
+L’acteur Sanguis a ciblé la société ISCC / JAROUDI GROUP, en volant 52 212 enregistrements et demandant un rachat de 250 000 XMR.
 
 ---
 
-### [ENEMAT](https://frenchbreaches.com/alertes/enemat-cyberattaque-fuite-donnees-primes-energie-cee-mxz6csx767zgvgzgnsv)
-**Source :** FrenchBreaches  **Publié :** 22/12/2026 21:43 UTC
+### [New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords](https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html)
+**Source :** The Hacker News  **Publié :** 23/12/2026 22:20 UTC
+`apt` `malware`
+Des chercheurs ont révélé une opération d’arnaque utilisant WhatsApp pour voler des comptes d’entreprises dans la région Asie-Pacifique, en envoyant des factures frauduleuses et en volant des informations bancaires.
+
+---
+
+### [MoneyGram agrees to $5 million settlement after 2024 cyberattack](https://therecord.media/moneygram-new-york-state-5-million-settlement)
+**Source :** The Record  **Publié :** 23/12/2026 21:25 UTC
+`malware`
+MoneyGram a accepté un règlement de 5 millions de dollars après un cyberattaque en 2024, pour violation des régulations de cybersécurité.
+
+---
+
+### [Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware](https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html)
+**Source :** The Hacker News  **Publié :** 23/12/2026 20:59 UTC
 `breach` `malware`
-ENEMAT alerte ses clients suite à un incident de cybersécurité touchant un outil de gestion des certificats.
+Un attaquant russe a utilisé une IA pour compromettre cinq sites de téléchargement et y insérer du logiciel malveillant permettant un accès distant.
 
 ---
 
-### [🏴‍☠️ Redwire has just published a new victim : Aster DM Healthcare](https://www.ransomware.live/id/QXN0ZXIgRE0gSGVhbHRoY2FyZUBSZWR3aXJl)
-**Source :** Ransomware.live News  **Publié :** 22/12/2026 21:36 UTC
+### [MGEN (Mutuelle générale de l'Éducation nationale)](https://frenchbreaches.com/alertes/mgen-cyberattaque-fuite-donnees-securite-sociale-bancaires-my0k17hvvmovpppt)
+**Source :** FrenchBreaches  **Publié :** 23/12/2026 20:53 UTC
 `malware`
-Redwire a signalé une nouvelle victime, Aster DM Healthcare, avec des données personnelles de 7.4 millions d'patients compromises.
+La MGEN, mutuelle française, est potentiellement victime d’une cyberattaque qui a compromis des données sensibles de ses adhérents.
 
 ---
 
-### [🏴‍☠️ Redwire has just published a new victim : Coyote Logistics](https://www.ransomware.live/id/Q295b3RlIExvZ2lzdGljc0BSZWR3aXJl)
-**Source :** Ransomware.live News  **Publié :** 22/12/2026 21:34 UTC
+### [Manuscrit (via Yotpo)](https://frenchbreaches.com/alertes/manucurist-cyberattaque-fuite-donnees-clients-yotpo-my0jbcnof7cftv0meec)
+**Source :** FrenchBreaches  **Publié :** 23/12/2026 20:36 UTC
 `malware`
-Redwire a révélé que Coyote Logistics est une nouvelle victime, avec des informations de 6.3 millions de clients fédéraux et de fret volées.
-
----
-
-### [🏴‍☠️ Redwire has just published a new victim : CommonSpirit Health](https://www.ransomware.live/id/Q29tbW9uU3Bpcml0IEhlYWx0aEBSZWR3aXJl)
-**Source :** Ransomware.live News  **Publié :** 22/12/2026 21:31 UTC
-`malware`
-Redwire a divulgué que CommonSpirit Health est une nouvelle victime, avec des données personnelles de 337 000 employés compromises.
-
----
-
-### [🏴‍☠️ Redwire has just published a new victim : Pitt Ohio](https://www.ransomware.live/id/UGl0dCBPaGlvQFJlZHdpcmU)
-**Source :** Ransomware.live News  **Publié :** 22/12/2026 21:31 UTC
-`malware`
-Redwire a annoncé que Pitt Ohio est une nouvelle victime, avec des informations détaillées sur 2 millions de colis volées.
+Yotpo, prestataire de Manucurist, a été piraté, exposant les informations personnelles et les achats des clients de la marque française.
 
 ---
 
 ## 📖 Top 3 à lire
 
-### 1. [UK Labour Party confirms member data ‘accessed’ in cyber incident](https://therecord.media/uk-labor-party-data-breach)
-**Source :** The Record  **Publié :** 22/12/2026 17:39 UTC  **Score :** 35
+### 1. [Fidelity becomes latest UK investment platform to report data breach](https://therecord.media/fidelity-uk-investment-platform-data-breach)
+**Source :** The Record  **Publié :** 23/12/2026 16:30 UTC  **Score :** 35
 `breach`
-Le Parti travailliste britannique a confirmé que des données personnelles de membres et de soutiens ont été compromise dans une attaque cybers.
+Fidelity International, une plateforme d’investissement britannique, a fait état d’une fuite de données dans un contexte croissant de cyberattaques en décembre.
 
-### 2. [Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes](https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html)
-**Source :** The Hacker News  **Publié :** 22/12/2026 23:12 UTC  **Score :** 25
-`breach` `vulnerability`
-Un hacker a exploité une vulnérabilité critique du validateur HTML W3C pour voler des hashes de mot-de-passe d'accounts.
-
-### 3. [Insurance giant Sompo warns of breach exposing 27.6 million records](https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/)
-**Source :** Bleeping Computer  **Publié :** 22/12/2026 17:32 UTC  **Score :** 25
+### 2. [Stanley Black & Decker - 4,571,203 breached accounts](https://haveibeenpwned.com/Breach/StanleyBlackAndDecker)
+**Source :** Have I Been Pwned  **Publié :** 23/12/2026 18:38 UTC  **Score :** 25
 `breach`
-Sompo Japan Insurance a prévenu qu'un incident de cybersécurité révélé il y a peu pourrait avoir exposé jusqu'à 27,57 millions de dossiers clients.
+Des comptes de 4 571 203 utilisateurs ont été compromises chez Stanley Black & Decker, sans précision sur l’identité du voleur.
+
+### 3. [Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach](https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html)
+**Source :** The Hacker News  **Publié :** 23/12/2026 17:39 UTC  **Score :** 25
+`breach`
+Des qualifications dérobées lors d’une fuite chez Redis ont été utilisées pour accéder non autorisé, mais aucune autre entreprise n’a été impactée.
 
 ---
 
 *ARGOS CTI Digest · Defence Intelligence · [defintelligence.fr](https://defintelligence.fr)*  
-*Archivé dans `/archive/2026-12/digest-2026-12-23.md`*
+*Archivé dans `/archive/2026-12/digest-2026-12-24.md`*
