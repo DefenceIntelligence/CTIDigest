@@ -1,0 +1,174 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T03:00:55.987270+00:00",
+  "github": {},
+  "sections": {
+    "vulnerabilities": [
+      {
+        "guid": "57e59fae6e6864b1",
+        "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+        "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [
+          "CVE-2026-155101"
+        ],
+        "tags": [
+          "cve",
+          "vulnerability"
+        ],
+        "summary": "Une faille critique dans MongoDB Ops Manager permet aux attaquants non authentifiés de réinitialiser les mots de passe des comptes d’utilisateurs locaux, y compris le Global Owner.",
+        "published_at": "2026-12-23T21:39:00",
+        "score": 20
+      }
+    ],
+    "campaigns": [
+      {
+        "guid": "a47586d7c7187252",
+        "title": "🏴‍☠️ Sanguis has just published a new victim : ISCC / JAROUDI GROUP",
+        "url": "https://www.ransomware.live/id/SVNDQyAvIEpBUk9VREkgR1JPVVBAU2FuZ3Vpcw",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "breach",
+          "malware",
+          "ransomware"
+        ],
+        "summary": "L’acteur Sanguis a ciblé la société ISCC / JAROUDI GROUP, en volant 52 212 enregistrements et demandant un rachat de 250 000 XMR.",
+        "published_at": "2026-12-23T22:56:03",
+        "score": 32
+      },
+      {
+        "guid": "01ae908e599fe392",
+        "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+        "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "apt",
+          "malware"
+        ],
+        "summary": "Des chercheurs ont révélé une opération d’arnaque utilisant WhatsApp pour voler des comptes d’entreprises dans la région Asie-Pacifique, en envoyant des factures frauduleuses et en volant des informations bancaires.",
+        "published_at": "2026-12-23T22:20:51",
+        "score": 17
+      },
+      {
+        "guid": "b5ca3143e301204f",
+        "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
+        "url": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
+        "source": "The Record",
+        "category": "Éditorial",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "MoneyGram a accepté un règlement de 5 millions de dollars après un cyberattaque en 2024, pour violation des régulations de cybersécurité.",
+        "published_at": "2026-12-23T21:25:00",
+        "score": 27
+      },
+      {
+        "guid": "f0a88e25d306d7f1",
+        "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+        "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach",
+          "malware"
+        ],
+        "summary": "Un attaquant russe a utilisé une IA pour compromettre cinq sites de téléchargement et y insérer du logiciel malveillant permettant un accès distant.",
+        "published_at": "2026-12-23T20:59:06",
+        "score": 37
+      },
+      {
+        "guid": "b0bbf4aca1aeeb66",
+        "title": "MGEN (Mutuelle générale de l'Éducation nationale)",
+        "url": "https://frenchbreaches.com/alertes/mgen-cyberattaque-fuite-donnees-securite-sociale-bancaires-my0k17hvvmovpppt",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "La MGEN, mutuelle française, est potentiellement victime d’une cyberattaque qui a compromis des données sensibles de ses adhérents.",
+        "published_at": "2026-12-23T20:53:00",
+        "score": 17
+      },
+      {
+        "guid": "186d7baabfbc6c94",
+        "title": "Manuscrit (via Yotpo)",
+        "url": "https://frenchbreaches.com/alertes/manucurist-cyberattaque-fuite-donnees-clients-yotpo-my0jbcnof7cftv0meec",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "Yotpo, prestataire de Manucurist, a été piraté, exposant les informations personnelles et les achats des clients de la marque française.",
+        "published_at": "2026-12-23T20:36:00",
+        "score": 17
+      }
+    ],
+    "top_reads": [
+      {
+        "guid": "3120c03ae65549ab",
+        "title": "Fidelity becomes latest UK investment platform to report data breach",
+        "url": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
+        "source": "The Record",
+        "category": "Éditorial",
+        "cve": [],
+        "tags": [
+          "breach"
+        ],
+        "summary": "Fidelity International, une plateforme d’investissement britannique, a fait état d’une fuite de données dans un contexte croissant de cyberattaques en décembre.",
+        "published_at": "2026-12-23T16:30:00",
+        "score": 35,
+        "rank": 1
+      },
+      {
+        "guid": "08cafa4d7e07c0ef",
+        "title": "Stanley Black & Decker - 4,571,203 breached accounts",
+        "url": "https://haveibeenpwned.com/Breach/StanleyBlackAndDecker",
+        "source": "Have I Been Pwned",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach"
+        ],
+        "summary": "Des comptes de 4 571 203 utilisateurs ont été compromises chez Stanley Black & Decker, sans précision sur l’identité du voleur.",
+        "published_at": "2026-12-23T18:38:13",
+        "score": 25,
+        "rank": 2
+      },
+      {
+        "guid": "98330d53110eafe9",
+        "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+        "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach"
+        ],
+        "summary": "Des qualifications dérobées lors d’une fuite chez Redis ont été utilisées pour accéder non autorisé, mais aucune autre entreprise n’a été impactée.",
+        "published_at": "2026-12-23T17:39:21",
+        "score": 25,
+        "rank": 3
+      }
+    ]
+  },
+  "meta": {
+    "items_analyzed": 111,
+    "items_selected": 10,
+    "window_hours": 24,
+    "sources_active": 23,
+    "cves_total": 1,
+    "llm_provider": "ollama",
+    "llm_rejected": 0,
+    "argos_version": "2.0.0"
+  }
+}
