@@ -1,80 +1,87 @@
-# 🛡️ ARGOS CTI Digest — 24 décembre 2026
+# 🛡️ ARGOS CTI Digest — 25 décembre 2026
 
-> Généré le 24/12/2026 à 03:00 UTC  ·  111 items analysés  ·  10 sélectionnés  ·  23 sources actives
+> Généré le 25/12/2026 à 03:00 UTC  ·  75 items analysés  ·  11 sélectionnés  ·  23 sources actives
 
 ---
 
 ## 🔴 Vulnérabilités critiques
 
-### [Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords](https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html)
-**Source :** The Hacker News  **Publié :** 23/12/2026 21:39 UTC  **CVE :** `CVE-2026-155101`
+### [Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw](https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html)
+**Source :** The Hacker News  **Publié :** 24/12/2026 14:54 UTC  **CVE :** `CVE-2026-107101`
 `cve` `vulnerability`
-Une faille critique dans MongoDB Ops Manager permet aux attaquants non authentifiés de réinitialiser les mots de passe des comptes d’utilisateurs locaux, y compris le Global Owner.
+Trois vulnérabilités critiques exploitées sur les appareils Trellix HX, dont une permettant l'exécution de commandes avec un CVSS 10.0.
+
+---
+
+### [Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files](https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html)
+**Source :** The Hacker News  **Publié :** 24/12/2026 11:18 UTC  **CVE :** `CVE-2026-156441`
+`cve` `vulnerability`
+Quatre vulnérabilités sur Six Apart Movable Type et Quantum CatDV exploitées, notamment une qui permet d'exécuter des fonctions critiques sans authentification.
 
 ---
 
 ## 🟠 Campagnes & groupes actifs
 
-### [🏴‍☠️ Sanguis has just published a new victim : ISCC / JAROUDI GROUP](https://www.ransomware.live/id/SVNDQyAvIEpBUk9VREkgR1JPVVBAU2FuZ3Vpcw)
-**Source :** Ransomware.live News  **Publié :** 23/12/2026 22:56 UTC
-`breach` `malware` `ransomware`
-L’acteur Sanguis a ciblé la société ISCC / JAROUDI GROUP, en volant 52 212 enregistrements et demandant un rachat de 250 000 XMR.
-
----
-
-### [New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords](https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html)
-**Source :** The Hacker News  **Publié :** 23/12/2026 22:20 UTC
-`apt` `malware`
-Des chercheurs ont révélé une opération d’arnaque utilisant WhatsApp pour voler des comptes d’entreprises dans la région Asie-Pacifique, en envoyant des factures frauduleuses et en volant des informations bancaires.
-
----
-
-### [MoneyGram agrees to $5 million settlement after 2024 cyberattack](https://therecord.media/moneygram-new-york-state-5-million-settlement)
-**Source :** The Record  **Publié :** 23/12/2026 21:25 UTC
+### [DiviaMobilités (Keolis Dijon Multimodalité)](https://frenchbreaches.com/alertes/diviamobilites-dijon-cyberattaque-fuite-donnees-stationnement-my2a6r7u7opztfx2sw6)
+**Source :** FrenchBreaches  **Publié :** 25/12/2026 00:48 UTC
 `malware`
-MoneyGram a accepté un règlement de 5 millions de dollars après un cyberattaque en 2024, pour violation des régulations de cybersécurité.
+DiviaMobilités a été victime d'une cyberattaque visant le stationnement à Dijon, avec vol de données personnelles des usagers.
 
 ---
 
-### [Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware](https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html)
-**Source :** The Hacker News  **Publié :** 23/12/2026 20:59 UTC
+### [🏴‍☠️ Vexy ransomware has just published a new victim : UniNet](https://www.ransomware.live/id/VW5pTmV0QFZleHkgUmFuc29td2FyZQ)
+**Source :** Ransomware.live News  **Publié :** 24/12/2026 23:29 UTC
+`ransomware`
+Le rançongiciel Vexy a ciblé l’Office du réseau national et éducatif thaïlandais, exigeant le paiement de rançon.
+
+---
+
+### [PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers](https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html)
+**Source :** The Hacker News  **Publié :** 24/12/2026 21:32 UTC
+`apt` `cve` `malware`
+PaperCut prévient des attaques AI contre ses serveurs internet exposés, soulignant la menace croissante d'attaques sophistiquées.
+
+---
+
+### [TotalEnergies Belgique](https://frenchbreaches.com/alertes/totalenergies-belgique-cyberattaque-fuite-donnees-clients-my20iavgshy0f8u2)
+**Source :** FrenchBreaches  **Publié :** 24/12/2026 21:23 UTC
 `breach` `malware`
-Un attaquant russe a utilisé une IA pour compromettre cinq sites de téléchargement et y insérer du logiciel malveillant permettant un accès distant.
+TotalEnergies Belgique a subi une cyberattaque, entraînant le blocage de l’espace client et la potentiel compromission des données personnelles des clients.
 
 ---
 
-### [MGEN (Mutuelle générale de l'Éducation nationale)](https://frenchbreaches.com/alertes/mgen-cyberattaque-fuite-donnees-securite-sociale-bancaires-my0k17hvvmovpppt)
-**Source :** FrenchBreaches  **Publié :** 23/12/2026 20:53 UTC
-`malware`
-La MGEN, mutuelle française, est potentiellement victime d’une cyberattaque qui a compromis des données sensibles de ses adhérents.
+### [🏴‍☠️ Whitearmor has just published a new victim : Erotikk1.no](https://www.ransomware.live/id/RXJvdGlrazEubm9AV2hpdGVhcm1vcg)
+**Source :** Ransomware.live News  **Publié :** 24/12/2026 21:04 UTC
+`apt` `malware`
+Whitearmor a ciblé Erotikk1.no, une boutique en ligne de jouets sexuels norvégienne, demandant le paiement d'une rançon avant la divulgation des données.
 
 ---
 
-### [Manuscrit (via Yotpo)](https://frenchbreaches.com/alertes/manucurist-cyberattaque-fuite-donnees-clients-yotpo-my0jbcnof7cftv0meec)
-**Source :** FrenchBreaches  **Publié :** 23/12/2026 20:36 UTC
+### [Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals](https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html)
+**Source :** The Hacker News  **Publié :** 24/12/2026 19:39 UTC
 `malware`
-Yotpo, prestataire de Manucurist, a été piraté, exposant les informations personnelles et les achats des clients de la marque française.
+Des skieurs ont été installés sur plus de 300 pages de paiement, y compris des portails fiscaux et sociaux, pour voler des informations bancaires.
 
 ---
 
 ## 📖 Top 3 à lire
 
-### 1. [Fidelity becomes latest UK investment platform to report data breach](https://therecord.media/fidelity-uk-investment-platform-data-breach)
-**Source :** The Record  **Publié :** 23/12/2026 16:30 UTC  **Score :** 35
+### 1. [Ville de Lyon (via Flowbird)](https://frenchbreaches.com/alertes/ville-lyon-cyberattaque-fuite-donnees-stationnement-my2a9qjkswalpefoafn)
+**Source :** FrenchBreaches  **Publié :** 25/12/2026 01:57 UTC  **Score :** 25
 `breach`
-Fidelity International, une plateforme d’investissement britannique, a fait état d’une fuite de données dans un contexte croissant de cyberattaques en décembre.
+Les données personnelles des automobilistes lyonnais ont été compromises dans un incident de cybersécurité chez Flowbird, le prestataire du stationnement résidentiel.
 
-### 2. [Stanley Black & Decker - 4,571,203 breached accounts](https://haveibeenpwned.com/Breach/StanleyBlackAndDecker)
-**Source :** Have I Been Pwned  **Publié :** 23/12/2026 18:38 UTC  **Score :** 25
+### 2. [KFC Japan warns of data breach affecting up to 17.45 million customers](https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/)
+**Source :** Bleeping Computer  **Publié :** 24/12/2026 09:00 UTC  **Score :** 25
 `breach`
-Des comptes de 4 571 203 utilisateurs ont été compromises chez Stanley Black & Decker, sans précision sur l’identité du voleur.
+KFC Japan a informé ses clients d'une fuite de données potentiellement affectant 17,45 millions d'abonnés à son application.
 
-### 3. [Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach](https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html)
-**Source :** The Hacker News  **Publié :** 23/12/2026 17:39 UTC  **Score :** 25
+### 3. [🏴‍☠️ Interlock has just published a new victim : DeQueen Public School](https://www.ransomware.live/id/RGVRdWVlbiBQdWJsaWMgU2Nob29sQGludGVybG9jaw)
+**Source :** Ransomware.live News  **Publié :** 24/12/2026 18:10 UTC  **Score :** 20
 `breach`
-Des qualifications dérobées lors d’une fuite chez Redis ont été utilisées pour accéder non autorisé, mais aucune autre entreprise n’a été impactée.
+La DeQueen Public School a été compromise, menant au vol de données sur les élèves et les enseignants. L'acteur responsable a eu une solution pacifique pour préserver la vie privée des élèves mais a opté pour l'intérêt personnel.
 
 ---
 
 *ARGOS CTI Digest · Defence Intelligence · [defintelligence.fr](https://defintelligence.fr)*  
-*Archivé dans `/archive/2026-12/digest-2026-12-24.md`*
+*Archivé dans `/archive/2026-12/digest-2026-12-25.md`*
