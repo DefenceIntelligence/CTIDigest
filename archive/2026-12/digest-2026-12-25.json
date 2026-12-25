@@ -1,0 +1,191 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T03:00:58.657486+00:00",
+  "github": {},
+  "sections": {
+    "vulnerabilities": [
+      {
+        "guid": "81ef746f7e398615",
+        "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+        "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [
+          "CVE-2026-107101"
+        ],
+        "tags": [
+          "cve",
+          "vulnerability"
+        ],
+        "summary": "Trois vulnérabilités critiques exploitées sur les appareils Trellix HX, dont une permettant l'exécution de commandes avec un CVSS 10.0.",
+        "published_at": "2026-12-24T14:54:16",
+        "score": 20
+      },
+      {
+        "guid": "d15703d73cb6a22c",
+        "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [
+          "CVE-2026-156441"
+        ],
+        "tags": [
+          "cve",
+          "vulnerability"
+        ],
+        "summary": "Quatre vulnérabilités sur Six Apart Movable Type et Quantum CatDV exploitées, notamment une qui permet d'exécuter des fonctions critiques sans authentification.",
+        "published_at": "2026-12-24T11:18:28",
+        "score": 20
+      }
+    ],
+    "campaigns": [
+      {
+        "guid": "f87794d5d6a202cb",
+        "title": "DiviaMobilités (Keolis Dijon Multimodalité)",
+        "url": "https://frenchbreaches.com/alertes/diviamobilites-dijon-cyberattaque-fuite-donnees-stationnement-my2a6r7u7opztfx2sw6",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "DiviaMobilités a été victime d'une cyberattaque visant le stationnement à Dijon, avec vol de données personnelles des usagers.",
+        "published_at": "2026-12-25T00:48:00",
+        "score": 17
+      },
+      {
+        "guid": "17c5174439df8688",
+        "title": "🏴‍☠️ Vexy ransomware has just published a new victim : UniNet",
+        "url": "https://www.ransomware.live/id/VW5pTmV0QFZleHkgUmFuc29td2FyZQ",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "ransomware"
+        ],
+        "summary": "Le rançongiciel Vexy a ciblé l’Office du réseau national et éducatif thaïlandais, exigeant le paiement de rançon.",
+        "published_at": "2026-12-24T23:29:25",
+        "score": 0
+      },
+      {
+        "guid": "19a1803817bbbc8e",
+        "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+        "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "apt",
+          "cve",
+          "malware"
+        ],
+        "summary": "PaperCut prévient des attaques AI contre ses serveurs internet exposés, soulignant la menace croissante d'attaques sophistiquées.",
+        "published_at": "2026-12-24T21:32:30",
+        "score": 17
+      },
+      {
+        "guid": "eddb6edfcdbb64ec",
+        "title": "TotalEnergies Belgique",
+        "url": "https://frenchbreaches.com/alertes/totalenergies-belgique-cyberattaque-fuite-donnees-clients-my20iavgshy0f8u2",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach",
+          "malware"
+        ],
+        "summary": "TotalEnergies Belgique a subi une cyberattaque, entraînant le blocage de l’espace client et la potentiel compromission des données personnelles des clients.",
+        "published_at": "2026-12-24T21:23:00",
+        "score": 37
+      },
+      {
+        "guid": "24686d61d710a927",
+        "title": "🏴‍☠️ Whitearmor has just published a new victim : Erotikk1.no",
+        "url": "https://www.ransomware.live/id/RXJvdGlrazEubm9AV2hpdGVhcm1vcg",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "apt",
+          "malware"
+        ],
+        "summary": "Whitearmor a ciblé Erotikk1.no, une boutique en ligne de jouets sexuels norvégienne, demandant le paiement d'une rançon avant la divulgation des données.",
+        "published_at": "2026-12-24T21:04:01",
+        "score": 12
+      },
+      {
+        "guid": "a9f2b6473d1c49f8",
+        "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+        "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "Des skieurs ont été installés sur plus de 300 pages de paiement, y compris des portails fiscaux et sociaux, pour voler des informations bancaires.",
+        "published_at": "2026-12-24T19:39:37",
+        "score": 17
+      }
+    ],
+    "top_reads": [
+      {
+        "guid": "525dcfe811462445",
+        "title": "Ville de Lyon (via Flowbird)",
+        "url": "https://frenchbreaches.com/alertes/ville-lyon-cyberattaque-fuite-donnees-stationnement-my2a9qjkswalpefoafn",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach"
+        ],
+        "summary": "Les données personnelles des automobilistes lyonnais ont été compromises dans un incident de cybersécurité chez Flowbird, le prestataire du stationnement résidentiel.",
+        "published_at": "2026-12-25T01:57:00",
+        "score": 25,
+        "rank": 1
+      },
+      {
+        "guid": "b9a5d86b5fbf2e12",
+        "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+        "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+        "source": "Bleeping Computer",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach"
+        ],
+        "summary": "KFC Japan a informé ses clients d'une fuite de données potentiellement affectant 17,45 millions d'abonnés à son application.",
+        "published_at": "2026-12-24T09:00:43",
+        "score": 25,
+        "rank": 2
+      },
+      {
+        "guid": "1ce5686ee9b7e197",
+        "title": "🏴‍☠️ Interlock has just published a new victim : DeQueen Public School",
+        "url": "https://www.ransomware.live/id/RGVRdWVlbiBQdWJsaWMgU2Nob29sQGludGVybG9jaw",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "breach"
+        ],
+        "summary": "La DeQueen Public School a été compromise, menant au vol de données sur les élèves et les enseignants. L'acteur responsable a eu une solution pacifique pour préserver la vie privée des élèves mais a opté pour l'intérêt personnel.",
+        "published_at": "2026-12-24T18:10:58",
+        "score": 20,
+        "rank": 3
+      }
+    ]
+  },
+  "meta": {
+    "items_analyzed": 75,
+    "items_selected": 11,
+    "window_hours": 24,
+    "sources_active": 23,
+    "cves_total": 2,
+    "llm_provider": "ollama",
+    "llm_rejected": 0,
+    "argos_version": "2.0.0"
+  }
+}
