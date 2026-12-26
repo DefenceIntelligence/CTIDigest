@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T03:00:59.478234+00:00",
+  "github": {},
+  "sections": {
+    "vulnerabilities": [
+      {
+        "guid": "6f2a4b5dc3ffb2aa",
+        "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+        "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [
+          "CVE-2026-114015"
+        ],
+        "tags": [
+          "cve",
+          "patch",
+          "vulnerability"
+        ],
+        "summary": "Une vulnérabilité dans iOS permettait à un attaquant de proximité d'envoyer des fichiers via AirDrop sans consentement, même sur des appareils configurés pour recevoir uniquement de contacts.",
+        "published_at": "2026-12-25T12:23:34",
+        "score": 20
+      }
+    ],
+    "campaigns": [
+      {
+        "guid": "db9c79e515b6c5fb",
+        "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+        "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "cve",
+          "malware",
+          "phishing"
+        ],
+        "summary": "Une opération internationale a révélé 5 760 suspects et saisi 142 millions de dollars en actifs dans une campagne contre la fraude financière cybersécurisée par INTERPOL.",
+        "published_at": "2026-12-26T03:40:54",
+        "score": 27
+      },
+      {
+        "guid": "5280b670c41176ab",
+        "title": "La Ciotat",
+        "url": "https://frenchbreaches.com/alertes/la-ciotat-cyberattaque-piratage-fuite-donnees-cartes-identit-my3mw8tzjkl4m7mg4g",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "La Ciotat a fait l'objet d'une cyberattaque revendiquée, potentiellement compromettant des données d’identité et de résidents.",
+        "published_at": "2026-12-26T00:39:00",
+        "score": 17
+      },
+      {
+        "guid": "3dc9770f49331c99",
+        "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+        "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "apt"
+        ],
+        "summary": "Un attaquant a utilisé un pare-feu universitaire pour scanner plus de 351 000 sites WordPress, selon des chercheurs en sécurité.",
+        "published_at": "2026-12-25T23:58:52",
+        "score": 5
+      },
+      {
+        "guid": "7a5f01261234768d",
+        "title": "GR Pneus",
+        "url": "https://frenchbreaches.com/alertes/gr-pneus-cyberattaque-fuite-donnees-clients-paypal-my3m7dsmqtm7c24v9ok",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "Un vendeur français de pneus a été victime d'une cyberattaque potentiellement exposant les données de 1 919 clients.",
+        "published_at": "2026-12-25T23:10:00",
+        "score": 17
+      },
+      {
+        "guid": "f0d55a053cae8716",
+        "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "cve",
+          "malware"
+        ],
+        "summary": "Des attaquants ont exploité une vulnérabilité chez Coinbase pour voler des fonds, sans pénétrer dans les systèmes ou toucher les comptes des clients.",
+        "published_at": "2026-12-25T22:49:21",
+        "score": 17
+      },
+      {
+        "guid": "2cf13348b6bd4cda",
+        "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+        "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "cve",
+          "malware",
+          "patch",
+          "vulnerability"
+        ],
+        "summary": "Adminer a publié une mise à jour corrigant un bug potentiellement critique mais l'image officielle Docker reste vulnérable.",
+        "published_at": "2026-12-25T21:23:47",
+        "score": 17
+      }
+    ],
+    "top_reads": [
+      {
+        "guid": "7a0c18511e0cc9ac",
+        "title": "Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California",
+        "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html",
+        "source": "Schneier on Security",
+        "category": "Général",
+        "cve": [],
+        "tags": [],
+        "summary": "Un changement d'El Niño entraînerait une augmentation des méduses géantes dans les eaux californiennes selon des scientifiques.",
+        "published_at": "2026-12-25T22:01:41",
+        "score": 5,
+        "rank": 1
+      },
+      {
+        "guid": "774c1755a08ff070",
+        "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+        "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [],
+        "tags": [],
+        "summary": "Des chercheurs ont découvert trois manières d' contourner la vérification du certificat client dans wolfSSL, toutes corriger par une mise à jour récente.",
+        "published_at": "2026-12-25T14:45:38",
+        "score": 5,
+        "rank": 2
+      },
+      {
+        "guid": "da74caafee970b61",
+        "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+        "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [],
+        "tags": [],
+        "summary": "Une clé de signature d'Eclipse Adoptium a été utilisée pour signer un listing de Temurin 17 avec un URL modifié, sans CVE associé.",
+        "published_at": "2026-12-25T11:39:38",
+        "score": 5,
+        "rank": 3
+      }
+    ]
+  },
+  "meta": {
+    "items_analyzed": 67,
+    "items_selected": 10,
+    "window_hours": 24,
+    "sources_active": 23,
+    "cves_total": 1,
+    "llm_provider": "ollama",
+    "llm_rejected": 0,
+    "argos_version": "2.0.0"
+  }
+}
