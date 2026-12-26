@@ -1,87 +1,77 @@
-# 🛡️ ARGOS CTI Digest — 25 décembre 2026
+# 🛡️ ARGOS CTI Digest — 26 décembre 2026
 
-> Généré le 25/12/2026 à 03:00 UTC  ·  75 items analysés  ·  11 sélectionnés  ·  23 sources actives
+> Généré le 26/12/2026 à 03:00 UTC  ·  67 items analysés  ·  10 sélectionnés  ·  23 sources actives
 
 ---
 
 ## 🔴 Vulnérabilités critiques
 
-### [Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw](https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html)
-**Source :** The Hacker News  **Publié :** 24/12/2026 14:54 UTC  **CVE :** `CVE-2026-107101`
-`cve` `vulnerability`
-Trois vulnérabilités critiques exploitées sur les appareils Trellix HX, dont une permettant l'exécution de commandes avec un CVSS 10.0.
-
----
-
-### [Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files](https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html)
-**Source :** The Hacker News  **Publié :** 24/12/2026 11:18 UTC  **CVE :** `CVE-2026-156441`
-`cve` `vulnerability`
-Quatre vulnérabilités sur Six Apart Movable Type et Quantum CatDV exploitées, notamment une qui permet d'exécuter des fonctions critiques sans authentification.
+### [iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap](https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html)
+**Source :** The Hacker News  **Publié :** 25/12/2026 12:23 UTC  **CVE :** `CVE-2026-114015`
+`cve` `patch` `vulnerability`
+Une vulnérabilité dans iOS permettait à un attaquant de proximité d'envoyer des fichiers via AirDrop sans consentement, même sur des appareils configurés pour recevoir uniquement de contacts.
 
 ---
 
 ## 🟠 Campagnes & groupes actifs
 
-### [DiviaMobilités (Keolis Dijon Multimodalité)](https://frenchbreaches.com/alertes/diviamobilites-dijon-cyberattaque-fuite-donnees-stationnement-my2a6r7u7opztfx2sw6)
-**Source :** FrenchBreaches  **Publié :** 25/12/2026 00:48 UTC
+### [INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects](https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html)
+**Source :** The Hacker News  **Publié :** 26/12/2026 03:40 UTC
+`cve` `malware` `phishing`
+Une opération internationale a révélé 5 760 suspects et saisi 142 millions de dollars en actifs dans une campagne contre la fraude financière cybersécurisée par INTERPOL.
+
+---
+
+### [La Ciotat](https://frenchbreaches.com/alertes/la-ciotat-cyberattaque-piratage-fuite-donnees-cartes-identit-my3mw8tzjkl4m7mg4g)
+**Source :** FrenchBreaches  **Publié :** 26/12/2026 00:39 UTC
 `malware`
-DiviaMobilités a été victime d'une cyberattaque visant le stationnement à Dijon, avec vol de données personnelles des usagers.
+La Ciotat a fait l'objet d'une cyberattaque revendiquée, potentiellement compromettant des données d’identité et de résidents.
 
 ---
 
-### [🏴‍☠️ Vexy ransomware has just published a new victim : UniNet](https://www.ransomware.live/id/VW5pTmV0QFZleHkgUmFuc29td2FyZQ)
-**Source :** Ransomware.live News  **Publié :** 24/12/2026 23:29 UTC
-`ransomware`
-Le rançongiciel Vexy a ciblé l’Office du réseau national et éducatif thaïlandais, exigeant le paiement de rançon.
+### [Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites](https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html)
+**Source :** The Hacker News  **Publié :** 25/12/2026 23:58 UTC
+`apt`
+Un attaquant a utilisé un pare-feu universitaire pour scanner plus de 351 000 sites WordPress, selon des chercheurs en sécurité.
 
 ---
 
-### [PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers](https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html)
-**Source :** The Hacker News  **Publié :** 24/12/2026 21:32 UTC
-`apt` `cve` `malware`
-PaperCut prévient des attaques AI contre ses serveurs internet exposés, soulignant la menace croissante d'attaques sophistiquées.
-
----
-
-### [TotalEnergies Belgique](https://frenchbreaches.com/alertes/totalenergies-belgique-cyberattaque-fuite-donnees-clients-my20iavgshy0f8u2)
-**Source :** FrenchBreaches  **Publié :** 24/12/2026 21:23 UTC
-`breach` `malware`
-TotalEnergies Belgique a subi une cyberattaque, entraînant le blocage de l’espace client et la potentiel compromission des données personnelles des clients.
-
----
-
-### [🏴‍☠️ Whitearmor has just published a new victim : Erotikk1.no](https://www.ransomware.live/id/RXJvdGlrazEubm9AV2hpdGVhcm1vcg)
-**Source :** Ransomware.live News  **Publié :** 24/12/2026 21:04 UTC
-`apt` `malware`
-Whitearmor a ciblé Erotikk1.no, une boutique en ligne de jouets sexuels norvégienne, demandant le paiement d'une rançon avant la divulgation des données.
-
----
-
-### [Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals](https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html)
-**Source :** The Hacker News  **Publié :** 24/12/2026 19:39 UTC
+### [GR Pneus](https://frenchbreaches.com/alertes/gr-pneus-cyberattaque-fuite-donnees-clients-paypal-my3m7dsmqtm7c24v9ok)
+**Source :** FrenchBreaches  **Publié :** 25/12/2026 23:10 UTC
 `malware`
-Des skieurs ont été installés sur plus de 300 pages de paiement, y compris des portails fiscaux et sociaux, pour voler des informations bancaires.
+Un vendeur français de pneus a été victime d'une cyberattaque potentiellement exposant les données de 1 919 clients.
+
+---
+
+### [Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds](https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html)
+**Source :** The Hacker News  **Publié :** 25/12/2026 22:49 UTC
+`cve` `malware`
+Des attaquants ont exploité une vulnérabilité chez Coinbase pour voler des fonds, sans pénétrer dans les systèmes ou toucher les comptes des clients.
+
+---
+
+### [Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version](https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html)
+**Source :** The Hacker News  **Publié :** 25/12/2026 21:23 UTC
+`cve` `malware` `patch` `vulnerability`
+Adminer a publié une mise à jour corrigant un bug potentiellement critique mais l'image officielle Docker reste vulnérable.
 
 ---
 
 ## 📖 Top 3 à lire
 
-### 1. [Ville de Lyon (via Flowbird)](https://frenchbreaches.com/alertes/ville-lyon-cyberattaque-fuite-donnees-stationnement-my2a9qjkswalpefoafn)
-**Source :** FrenchBreaches  **Publié :** 25/12/2026 01:57 UTC  **Score :** 25
-`breach`
-Les données personnelles des automobilistes lyonnais ont été compromises dans un incident de cybersécurité chez Flowbird, le prestataire du stationnement résidentiel.
+### 1. [Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California](https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html)
+**Source :** Schneier on Security  **Publié :** 25/12/2026 22:01 UTC  **Score :** 5
+Un changement d'El Niño entraînerait une augmentation des méduses géantes dans les eaux californiennes selon des scientifiques.
 
-### 2. [KFC Japan warns of data breach affecting up to 17.45 million customers](https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/)
-**Source :** Bleeping Computer  **Publié :** 24/12/2026 09:00 UTC  **Score :** 25
-`breach`
-KFC Japan a informé ses clients d'une fuite de données potentiellement affectant 17,45 millions d'abonnés à son application.
+### 2. [Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track](https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html)
+**Source :** The Hacker News  **Publié :** 25/12/2026 14:45 UTC  **Score :** 5
+Des chercheurs ont découvert trois manières d' contourner la vérification du certificat client dans wolfSSL, toutes corriger par une mise à jour récente.
 
-### 3. [🏴‍☠️ Interlock has just published a new victim : DeQueen Public School](https://www.ransomware.live/id/RGVRdWVlbiBQdWJsaWMgU2Nob29sQGludGVybG9jaw)
-**Source :** Ransomware.live News  **Publié :** 24/12/2026 18:10 UTC  **Score :** 20
-`breach`
-La DeQueen Public School a été compromise, menant au vol de données sur les élèves et les enseignants. L'acteur responsable a eu une solution pacifique pour préserver la vie privée des élèves mais a opté pour l'intérêt personnel.
+### 3. [Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL](https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html)
+**Source :** The Hacker News  **Publié :** 25/12/2026 11:39 UTC  **Score :** 5
+Une clé de signature d'Eclipse Adoptium a été utilisée pour signer un listing de Temurin 17 avec un URL modifié, sans CVE associé.
 
 ---
 
 *ARGOS CTI Digest · Defence Intelligence · [defintelligence.fr](https://defintelligence.fr)*  
-*Archivé dans `/archive/2026-12/digest-2026-12-25.md`*
+*Archivé dans `/archive/2026-12/digest-2026-12-26.md`*
