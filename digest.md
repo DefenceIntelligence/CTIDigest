@@ -1,77 +1,77 @@
-# 🛡️ ARGOS CTI Digest — 26 décembre 2026
+# 🛡️ ARGOS CTI Digest — 27 décembre 2026
 
-> Généré le 26/12/2026 à 03:00 UTC  ·  67 items analysés  ·  10 sélectionnés  ·  23 sources actives
+> Généré le 27/12/2026 à 03:00 UTC  ·  67 items analysés  ·  9 sélectionnés  ·  23 sources actives
 
 ---
 
 ## 🔴 Vulnérabilités critiques
 
-### [iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap](https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html)
-**Source :** The Hacker News  **Publié :** 25/12/2026 12:23 UTC  **CVE :** `CVE-2026-114015`
-`cve` `patch` `vulnerability`
-Une vulnérabilité dans iOS permettait à un attaquant de proximité d'envoyer des fichiers via AirDrop sans consentement, même sur des appareils configurés pour recevoir uniquement de contacts.
-
----
+*Aucune vulnérabilité critique détectée dans la fenêtre de 24h.*
 
 ## 🟠 Campagnes & groupes actifs
 
-### [INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects](https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html)
-**Source :** The Hacker News  **Publié :** 26/12/2026 03:40 UTC
-`cve` `malware` `phishing`
-Une opération internationale a révélé 5 760 suspects et saisi 142 millions de dollars en actifs dans une campagne contre la fraude financière cybersécurisée par INTERPOL.
+### [Manière De Voir piraté (via Yotpo)](https://frenchbreaches.com/alertes/maniere-de-voir-piratage-fuite-donnees-clients-yotpo-my4uzz9rd8jeemsogvo)
+**Source :** FrenchBreaches  **Publié :** 26/12/2026 21:14 UTC
+`malware` `ransomware`
+Manière De Voir, une marque de prêt-à-porter britannique, a confirmé un vol de données personnelles des clients.
 
 ---
 
-### [La Ciotat](https://frenchbreaches.com/alertes/la-ciotat-cyberattaque-piratage-fuite-donnees-cartes-identit-my3mw8tzjkl4m7mg4g)
-**Source :** FrenchBreaches  **Publié :** 26/12/2026 00:39 UTC
+### [🏴‍☠️ Redwire has just published a new victim : Eating Recovery Center](https://www.ransomware.live/id/RWF0aW5nIFJlY292ZXJ5IENlbnRlckBSZWR3aXJl)
+**Source :** Ransomware.live News  **Publié :** 26/12/2026 20:28 UTC
 `malware`
-La Ciotat a fait l'objet d'une cyberattaque revendiquée, potentiellement compromettant des données d’identité et de résidents.
+L'Eating Recovery Center, réseau américain de traitement des troubles alimentaires, a été victime d'une cyberattaque exposant 3,8 millions de fichiers médicaux.
 
 ---
 
-### [Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites](https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html)
-**Source :** The Hacker News  **Publié :** 25/12/2026 23:58 UTC
-`apt`
-Un attaquant a utilisé un pare-feu universitaire pour scanner plus de 351 000 sites WordPress, selon des chercheurs en sécurité.
-
----
-
-### [GR Pneus](https://frenchbreaches.com/alertes/gr-pneus-cyberattaque-fuite-donnees-clients-paypal-my3m7dsmqtm7c24v9ok)
-**Source :** FrenchBreaches  **Publié :** 25/12/2026 23:10 UTC
+### [Novencia (via Maileva)](https://frenchbreaches.com/alertes/novencia-cyberattaque-fuite-donnees-personnelles-maileva-my4t3gosgz20w2mktrb)
+**Source :** FrenchBreaches  **Publié :** 26/12/2026 20:19 UTC
 `malware`
-Un vendeur français de pneus a été victime d'une cyberattaque potentiellement exposant les données de 1 919 clients.
+Novencia, société de conseil informatique, a confirmé une compromission de données personnelles visant sa filiale Maileva.
 
 ---
 
-### [Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds](https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html)
-**Source :** The Hacker News  **Publié :** 25/12/2026 22:49 UTC
-`cve` `malware`
-Des attaquants ont exploité une vulnérabilité chez Coinbase pour voler des fonds, sans pénétrer dans les systèmes ou toucher les comptes des clients.
+### [Technology & Strategy (via Maileva)](https://frenchbreaches.com/alertes/technology-strategy-cyberattaque-fuite-donnees-maileva-my4syvxtg07qsdgdxoe)
+**Source :** FrenchBreaches  **Publié :** 26/12/2026 20:17 UTC
+`malware`
+Technology & Strategy, groupe français spécialisé en ingénierie numérique, a été victime d'une cyberattaque sur ses données personnelles.
 
 ---
 
-### [Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version](https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html)
-**Source :** The Hacker News  **Publié :** 25/12/2026 21:23 UTC
-`cve` `malware` `patch` `vulnerability`
-Adminer a publié une mise à jour corrigant un bug potentiellement critique mais l'image officielle Docker reste vulnérable.
+### [SEMEA (via Maileva)](https://frenchbreaches.com/alertes/semea-cyberattaque-fuite-donnees-abonnes-eau-maileva-my4swid0y4nljjwa3rd)
+**Source :** FrenchBreaches  **Publié :** 26/12/2026 20:13 UTC
+`malware`
+La SEMEA, entreprise publique de distribution d'eau potable, a confirmé un vol de données personnelles des abonnés.
+
+---
+
+### [Monsieur Bricolage](https://frenchbreaches.com/alertes/mr-bricolage-cyberattaque-fuite-donnees-clients-historique-achats-my4qoidn3nkzzuu2oi6)
+**Source :** FrenchBreaches  **Publié :** 26/12/2026 19:12 UTC
+`breach` `malware`
+Mr. Bricolage, enseigne de bricolage, a informé que l'adresse et la date de naissance de ses clients ont été exposées en raison d'une cyberattaque.
 
 ---
 
 ## 📖 Top 3 à lire
 
-### 1. [Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California](https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html)
-**Source :** Schneier on Security  **Publié :** 25/12/2026 22:01 UTC  **Score :** 5
-Un changement d'El Niño entraînerait une augmentation des méduses géantes dans les eaux californiennes selon des scientifiques.
+### 1. [Hôtel Le Quartier Bercy Square](https://frenchbreaches.com/alertes/hotel-quartier-bercy-square-paris-piratage-fuite-donnees-my4v2s78fo3cxwhyq1e)
+**Source :** FrenchBreaches  **Publié :** 26/12/2026 21:16 UTC  **Score :** 25
+`breach`
+L'hôtel Le Quartier Bercy Square, à Paris, a informé ses clients d'une fuite de données personnelles suite à un incident chez son prestataire.
 
-### 2. [Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track](https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html)
-**Source :** The Hacker News  **Publié :** 25/12/2026 14:45 UTC  **Score :** 5
-Des chercheurs ont découvert trois manières d' contourner la vérification du certificat client dans wolfSSL, toutes corriger par une mise à jour récente.
+### 2. [La Poste Mobile (via INFFLUX)](https://frenchbreaches.com/alertes/la-poste-mobile-cyberattaque-fuite-donnees-clients-infflux-my4njlxbqteyw7tk76m)
+**Source :** FrenchBreaches  **Publié :** 26/12/2026 17:00 UTC  **Score :** 25
+`breach`
+La Poste Mobile, opérateur mobile publicitaire, a informé ses clients d'un vol de données personnelles après une cyberattaque sur son prestataire INFFLUX.
 
-### 3. [Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL](https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html)
-**Source :** The Hacker News  **Publié :** 25/12/2026 11:39 UTC  **Score :** 5
-Une clé de signature d'Eclipse Adoptium a été utilisée pour signer un listing de Temurin 17 avec un URL modifié, sans CVE associé.
+### 3. [Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs](https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html)
+**Source :** The Hacker News  **Publié :** 26/12/2026 14:17 UTC  **Score :** 25
+`breach`
+Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a "limited number" of customers.
+
+The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain
 
 ---
 
 *ARGOS CTI Digest · Defence Intelligence · [defintelligence.fr](https://defintelligence.fr)*  
-*Archivé dans `/archive/2026-12/digest-2026-12-26.md`*
+*Archivé dans `/archive/2026-12/digest-2026-12-27.md`*
