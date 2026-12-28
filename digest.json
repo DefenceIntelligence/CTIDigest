@@ -1,86 +1,30 @@
 {
   "schema_version": "1.0",
-  "date": "2026-12-27",
-  "generated_at": "2026-12-27T03:00:41.021898+00:00",
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T03:00:52.371193+00:00",
   "github": {},
   "sections": {
-    "vulnerabilities": [],
+    "vulnerabilities": [
+      {
+        "guid": "ad84ae62ca3c80c9",
+        "title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
+        "url": "https://isc.sans.edu/diary/rss/33656",
+        "source": "SANS ISC",
+        "category": "Vulnérabilités",
+        "cve": [],
+        "tags": [
+          "vulnerability"
+        ],
+        "summary": "Wireshark 5.0.1 a été relâché pour corriger 17 vulnérabilités et 8 bugs.",
+        "published_at": "2026-12-27T09:37:43",
+        "score": 0
+      }
+    ],
     "campaigns": [
       {
-        "guid": "4f38fa211ac9d1ab",
-        "title": "Manière De Voir piraté (via Yotpo)",
-        "url": "https://frenchbreaches.com/alertes/maniere-de-voir-piratage-fuite-donnees-clients-yotpo-my4uzz9rd8jeemsogvo",
-        "source": "FrenchBreaches",
-        "category": "Général",
-        "cve": [],
-        "tags": [
-          "malware",
-          "ransomware"
-        ],
-        "summary": "Manière De Voir, une marque de prêt-à-porter britannique, a confirmé un vol de données personnelles des clients.",
-        "published_at": "2026-12-26T21:14:00",
-        "score": 17
-      },
-      {
-        "guid": "bdfe6917686d563a",
-        "title": "🏴‍☠️ Redwire has just published a new victim : Eating Recovery Center",
-        "url": "https://www.ransomware.live/id/RWF0aW5nIFJlY292ZXJ5IENlbnRlckBSZWR3aXJl",
-        "source": "Ransomware.live News",
-        "category": "Ransomware",
-        "cve": [],
-        "tags": [
-          "malware"
-        ],
-        "summary": "L'Eating Recovery Center, réseau américain de traitement des troubles alimentaires, a été victime d'une cyberattaque exposant 3,8 millions de fichiers médicaux.",
-        "published_at": "2026-12-26T20:28:43",
-        "score": 12
-      },
-      {
-        "guid": "047f48f355ef5704",
-        "title": "Novencia (via Maileva)",
-        "url": "https://frenchbreaches.com/alertes/novencia-cyberattaque-fuite-donnees-personnelles-maileva-my4t3gosgz20w2mktrb",
-        "source": "FrenchBreaches",
-        "category": "Général",
-        "cve": [],
-        "tags": [
-          "malware"
-        ],
-        "summary": "Novencia, société de conseil informatique, a confirmé une compromission de données personnelles visant sa filiale Maileva.",
-        "published_at": "2026-12-26T20:19:00",
-        "score": 17
-      },
-      {
-        "guid": "b06d20ff609198a1",
-        "title": "Technology & Strategy (via Maileva)",
-        "url": "https://frenchbreaches.com/alertes/technology-strategy-cyberattaque-fuite-donnees-maileva-my4syvxtg07qsdgdxoe",
-        "source": "FrenchBreaches",
-        "category": "Général",
-        "cve": [],
-        "tags": [
-          "malware"
-        ],
-        "summary": "Technology & Strategy, groupe français spécialisé en ingénierie numérique, a été victime d'une cyberattaque sur ses données personnelles.",
-        "published_at": "2026-12-26T20:17:00",
-        "score": 17
-      },
-      {
-        "guid": "464c7d6e89a29336",
-        "title": "SEMEA (via Maileva)",
-        "url": "https://frenchbreaches.com/alertes/semea-cyberattaque-fuite-donnees-abonnes-eau-maileva-my4swid0y4nljjwa3rd",
-        "source": "FrenchBreaches",
-        "category": "Général",
-        "cve": [],
-        "tags": [
-          "malware"
-        ],
-        "summary": "La SEMEA, entreprise publique de distribution d'eau potable, a confirmé un vol de données personnelles des abonnés.",
-        "published_at": "2026-12-26T20:13:00",
-        "score": 17
-      },
-      {
-        "guid": "424b83769610f764",
-        "title": "Monsieur Bricolage",
-        "url": "https://frenchbreaches.com/alertes/mr-bricolage-cyberattaque-fuite-donnees-clients-historique-achats-my4qoidn3nkzzuu2oi6",
+        "guid": "37eb2f76b1095fb3",
+        "title": "Fédération Wallonie-Bruxelles",
+        "url": "https://frenchbreaches.com/alertes/federation-wallonie-bruxelles-cyberattaque-services-my6h35xl0qaylik59b1g",
         "source": "FrenchBreaches",
         "category": "Général",
         "cve": [],
@@ -88,67 +32,138 @@
           "breach",
           "malware"
         ],
-        "summary": "Mr. Bricolage, enseigne de bricolage, a informé que l'adresse et la date de naissance de ses clients ont été exposées en raison d'une cyberattaque.",
-        "published_at": "2026-12-26T19:12:00",
+        "summary": "La Fédération Wallonie-Bruxelles a fait l'objet d'une cyberattaque majeure, perturbant plusieurs services informatiques.",
+        "published_at": "2026-12-28T00:20:00",
         "score": 37
+      },
+      {
+        "guid": "9dedba45dcd345dc",
+        "title": "🏴‍☠️ Wasp has just published a new victim : Mercer County Sheriff's Office",
+        "url": "https://www.ransomware.live/id/TWVyY2VyIENvdW50eSBTaGVyaWZmJ3MgT2ZmaWNlQFdhc3A",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "cve",
+          "malware"
+        ],
+        "summary": "[AI generated] Mercer County Sheriff&#x27;s Office is a United States law enforcement agency serving Mercer County, found in several states including New Jersey, Ohio, Pennsylvania, Illinois, Kentucky, and others. It operates within the public safety and government services industry, providing functions such as criminal investigations, jail and detention operations, court security, civil process service, and emergency response within its county jurisdiction.",
+        "published_at": "2026-12-27T21:12:37",
+        "score": 12
+      },
+      {
+        "guid": "f2a465332602911a",
+        "title": "🏴‍☠️ Wasp has just published a new victim : Armac Locação, Logística e Serviços S.A.",
+        "url": "https://www.ransomware.live/id/QXJtYWMgTG9jYcOnw6NvLCBMb2fDrXN0aWNhIGUgU2VydmnDp29zIFMuQS5AV2FzcA",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "Wasp a également affecté Armac Locação, Logística e Serviços S.A., une entreprise brésilienne de location d'équipements et de logistique.",
+        "published_at": "2026-12-27T21:12:15",
+        "score": 12
+      },
+      {
+        "guid": "9b4c6c2bec0f3877",
+        "title": "🏴‍☠️ Wasp has just published a new victim : Craig Hospital",
+        "url": "https://www.ransomware.live/id/Q3JhaWcgSG9zcGl0YWxAV2FzcA",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "Wasp a ciblé Craig Hospital, un hôpital non lucratif situé à Englewood en Colombie-Britannique, spécialisé dans le rétablissement des patients avec des lésions de la moelle épinière et des traumatismes crânien.",
+        "published_at": "2026-12-27T21:11:52",
+        "score": 12
+      },
+      {
+        "guid": "aab59fb2cee778a5",
+        "title": "🏴‍☠️ Wasp has just published a new victim : Spectrum Insurance Group",
+        "url": "https://www.ransomware.live/id/U3BlY3RydW0gSW5zdXJhbmNlIEdyb3VwQFdhc3A",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "Aucune information vérifiée sur Spectrum Insurance Group n'est disponible.",
+        "published_at": "2026-12-27T21:11:29",
+        "score": 12
+      },
+      {
+        "guid": "8f1a1afabe8c372f",
+        "title": "🏴‍☠️ Wasp has just published a new victim : Care New England Health System",
+        "url": "https://www.ransomware.live/id/Q2FyZSBOZXcgRW5nbGFuZCBIZWFsdGggU3lzdGVtQFdhc3A",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "Care New England Health System a été victime d'une cyberattaque, impactant ses services de santé et hôpitaux situés dans Rhode Island.",
+        "published_at": "2026-12-27T21:11:06",
+        "score": 12
       }
     ],
     "top_reads": [
       {
-        "guid": "6b973e9c10bea7ea",
-        "title": "Hôtel Le Quartier Bercy Square",
-        "url": "https://frenchbreaches.com/alertes/hotel-quartier-bercy-square-paris-piratage-fuite-donnees-my4v2s78fo3cxwhyq1e",
+        "guid": "96958c5511d39941",
+        "title": "Urgence Visite Médicale",
+        "url": "https://frenchbreaches.com/alertes/permis-conduire-piratage-urgence-visite-medicale-fuite-donnees-my65aoh1q2rk61lopfj",
         "source": "FrenchBreaches",
         "category": "Général",
         "cve": [],
         "tags": [
           "breach"
         ],
-        "summary": "L'hôtel Le Quartier Bercy Square, à Paris, a informé ses clients d'une fuite de données personnelles suite à un incident chez son prestataire.",
-        "published_at": "2026-12-26T21:16:00",
+        "summary": "FrenchBreaches a divulgué 1 840 fichiers contenant des informations personnelles de 85 départements concernant les permis de conduire.",
+        "published_at": "2026-12-27T18:48:00",
         "score": 25,
         "rank": 1
       },
       {
-        "guid": "7dd581d5a7ef0546",
-        "title": "La Poste Mobile (via INFFLUX)",
-        "url": "https://frenchbreaches.com/alertes/la-poste-mobile-cyberattaque-fuite-donnees-clients-infflux-my4njlxbqteyw7tk76m",
-        "source": "FrenchBreaches",
+        "guid": "12ed8db06f6656c8",
+        "title": "Vodafone data breach exposes banking details of some UK customers",
+        "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+        "source": "Bleeping Computer",
         "category": "Général",
         "cve": [],
         "tags": [
           "breach"
         ],
-        "summary": "La Poste Mobile, opérateur mobile publicitaire, a informé ses clients d'un vol de données personnelles après une cyberattaque sur son prestataire INFFLUX.",
-        "published_at": "2026-12-26T17:00:00",
+        "summary": "Vodafone a confirmé une fuite de données affectant environ 25 000 clients britanniques, exposant des informations bancaires et partielles des numéros de carte de paiement.",
+        "published_at": "2026-12-27T11:40:59",
         "score": 25,
         "rank": 2
       },
       {
-        "guid": "2ccfa8815b1b65f1",
-        "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-        "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
-        "source": "The Hacker News",
+        "guid": "b78194e7dca9628b",
+        "title": "Rogers warns of data breach impacting internet and TV customers",
+        "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+        "source": "Bleeping Computer",
         "category": "Général",
         "cve": [],
         "tags": [
           "breach"
         ],
-        "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers.\n\nThe incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction data, including card details.\n\nIn a small number of cases, the breach also led",
-        "published_at": "2026-12-26T14:17:44",
+        "summary": "Rogers a prévenu ses clients d'une fuite de données dans son système interne, exposant des informations personnelles des clients utilisant Internet et la télévision.",
+        "published_at": "2026-12-27T10:37:46",
         "score": 25,
         "rank": 3
       }
     ]
   },
   "meta": {
-    "items_analyzed": 67,
-    "items_selected": 9,
+    "items_analyzed": 84,
+    "items_selected": 10,
     "window_hours": 24,
     "sources_active": 23,
     "cves_total": 0,
     "llm_provider": "ollama",
-    "llm_rejected": 0,
+    "llm_rejected": 1,
     "argos_version": "2.0.0"
   }
 }
