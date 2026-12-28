@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T03:00:52.371193+00:00",
+  "github": {},
+  "sections": {
+    "vulnerabilities": [
+      {
+        "guid": "ad84ae62ca3c80c9",
+        "title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
+        "url": "https://isc.sans.edu/diary/rss/33656",
+        "source": "SANS ISC",
+        "category": "Vulnérabilités",
+        "cve": [],
+        "tags": [
+          "vulnerability"
+        ],
+        "summary": "Wireshark 5.0.1 a été relâché pour corriger 17 vulnérabilités et 8 bugs.",
+        "published_at": "2026-12-27T09:37:43",
+        "score": 0
+      }
+    ],
+    "campaigns": [
+      {
+        "guid": "37eb2f76b1095fb3",
+        "title": "Fédération Wallonie-Bruxelles",
+        "url": "https://frenchbreaches.com/alertes/federation-wallonie-bruxelles-cyberattaque-services-my6h35xl0qaylik59b1g",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach",
+          "malware"
+        ],
+        "summary": "La Fédération Wallonie-Bruxelles a fait l'objet d'une cyberattaque majeure, perturbant plusieurs services informatiques.",
+        "published_at": "2026-12-28T00:20:00",
+        "score": 37
+      },
+      {
+        "guid": "9dedba45dcd345dc",
+        "title": "🏴‍☠️ Wasp has just published a new victim : Mercer County Sheriff's Office",
+        "url": "https://www.ransomware.live/id/TWVyY2VyIENvdW50eSBTaGVyaWZmJ3MgT2ZmaWNlQFdhc3A",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "cve",
+          "malware"
+        ],
+        "summary": "[AI generated] Mercer County Sheriff&#x27;s Office is a United States law enforcement agency serving Mercer County, found in several states including New Jersey, Ohio, Pennsylvania, Illinois, Kentucky, and others. It operates within the public safety and government services industry, providing functions such as criminal investigations, jail and detention operations, court security, civil process service, and emergency response within its county jurisdiction.",
+        "published_at": "2026-12-27T21:12:37",
+        "score": 12
+      },
+      {
+        "guid": "f2a465332602911a",
+        "title": "🏴‍☠️ Wasp has just published a new victim : Armac Locação, Logística e Serviços S.A.",
+        "url": "https://www.ransomware.live/id/QXJtYWMgTG9jYcOnw6NvLCBMb2fDrXN0aWNhIGUgU2VydmnDp29zIFMuQS5AV2FzcA",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "Wasp a également affecté Armac Locação, Logística e Serviços S.A., une entreprise brésilienne de location d'équipements et de logistique.",
+        "published_at": "2026-12-27T21:12:15",
+        "score": 12
+      },
+      {
+        "guid": "9b4c6c2bec0f3877",
+        "title": "🏴‍☠️ Wasp has just published a new victim : Craig Hospital",
+        "url": "https://www.ransomware.live/id/Q3JhaWcgSG9zcGl0YWxAV2FzcA",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "Wasp a ciblé Craig Hospital, un hôpital non lucratif situé à Englewood en Colombie-Britannique, spécialisé dans le rétablissement des patients avec des lésions de la moelle épinière et des traumatismes crânien.",
+        "published_at": "2026-12-27T21:11:52",
+        "score": 12
+      },
+      {
+        "guid": "aab59fb2cee778a5",
+        "title": "🏴‍☠️ Wasp has just published a new victim : Spectrum Insurance Group",
+        "url": "https://www.ransomware.live/id/U3BlY3RydW0gSW5zdXJhbmNlIEdyb3VwQFdhc3A",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "Aucune information vérifiée sur Spectrum Insurance Group n'est disponible.",
+        "published_at": "2026-12-27T21:11:29",
+        "score": 12
+      },
+      {
+        "guid": "8f1a1afabe8c372f",
+        "title": "🏴‍☠️ Wasp has just published a new victim : Care New England Health System",
+        "url": "https://www.ransomware.live/id/Q2FyZSBOZXcgRW5nbGFuZCBIZWFsdGggU3lzdGVtQFdhc3A",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "Care New England Health System a été victime d'une cyberattaque, impactant ses services de santé et hôpitaux situés dans Rhode Island.",
+        "published_at": "2026-12-27T21:11:06",
+        "score": 12
+      }
+    ],
+    "top_reads": [
+      {
+        "guid": "96958c5511d39941",
+        "title": "Urgence Visite Médicale",
+        "url": "https://frenchbreaches.com/alertes/permis-conduire-piratage-urgence-visite-medicale-fuite-donnees-my65aoh1q2rk61lopfj",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach"
+        ],
+        "summary": "FrenchBreaches a divulgué 1 840 fichiers contenant des informations personnelles de 85 départements concernant les permis de conduire.",
+        "published_at": "2026-12-27T18:48:00",
+        "score": 25,
+        "rank": 1
+      },
+      {
+        "guid": "12ed8db06f6656c8",
+        "title": "Vodafone data breach exposes banking details of some UK customers",
+        "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+        "source": "Bleeping Computer",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach"
+        ],
+        "summary": "Vodafone a confirmé une fuite de données affectant environ 25 000 clients britanniques, exposant des informations bancaires et partielles des numéros de carte de paiement.",
+        "published_at": "2026-12-27T11:40:59",
+        "score": 25,
+        "rank": 2
+      },
+      {
+        "guid": "b78194e7dca9628b",
+        "title": "Rogers warns of data breach impacting internet and TV customers",
+        "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+        "source": "Bleeping Computer",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach"
+        ],
+        "summary": "Rogers a prévenu ses clients d'une fuite de données dans son système interne, exposant des informations personnelles des clients utilisant Internet et la télévision.",
+        "published_at": "2026-12-27T10:37:46",
+        "score": 25,
+        "rank": 3
+      }
+    ]
+  },
+  "meta": {
+    "items_analyzed": 84,
+    "items_selected": 10,
+    "window_hours": 24,
+    "sources_active": 23,
+    "cves_total": 0,
+    "llm_provider": "ollama",
+    "llm_rejected": 1,
+    "argos_version": "2.0.0"
+  }
+}
