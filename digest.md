@@ -1,77 +1,80 @@
-# 🛡️ ARGOS CTI Digest — 27 décembre 2026
+# 🛡️ ARGOS CTI Digest — 28 décembre 2026
 
-> Généré le 27/12/2026 à 03:00 UTC  ·  67 items analysés  ·  9 sélectionnés  ·  23 sources actives
+> Généré le 28/12/2026 à 03:00 UTC  ·  84 items analysés  ·  10 sélectionnés  ·  23 sources actives
 
 ---
 
 ## 🔴 Vulnérabilités critiques
 
-*Aucune vulnérabilité critique détectée dans la fenêtre de 24h.*
+### [Wireshark 5.0.1 Released, (Sun, Dec 27th)](https://isc.sans.edu/diary/rss/33656)
+**Source :** SANS ISC  **Publié :** 27/12/2026 09:37 UTC
+`vulnerability`
+Wireshark 5.0.1 a été relâché pour corriger 17 vulnérabilités et 8 bugs.
+
+---
 
 ## 🟠 Campagnes & groupes actifs
 
-### [Manière De Voir piraté (via Yotpo)](https://frenchbreaches.com/alertes/maniere-de-voir-piratage-fuite-donnees-clients-yotpo-my4uzz9rd8jeemsogvo)
-**Source :** FrenchBreaches  **Publié :** 26/12/2026 21:14 UTC
-`malware` `ransomware`
-Manière De Voir, une marque de prêt-à-porter britannique, a confirmé un vol de données personnelles des clients.
-
----
-
-### [🏴‍☠️ Redwire has just published a new victim : Eating Recovery Center](https://www.ransomware.live/id/RWF0aW5nIFJlY292ZXJ5IENlbnRlckBSZWR3aXJl)
-**Source :** Ransomware.live News  **Publié :** 26/12/2026 20:28 UTC
-`malware`
-L'Eating Recovery Center, réseau américain de traitement des troubles alimentaires, a été victime d'une cyberattaque exposant 3,8 millions de fichiers médicaux.
-
----
-
-### [Novencia (via Maileva)](https://frenchbreaches.com/alertes/novencia-cyberattaque-fuite-donnees-personnelles-maileva-my4t3gosgz20w2mktrb)
-**Source :** FrenchBreaches  **Publié :** 26/12/2026 20:19 UTC
-`malware`
-Novencia, société de conseil informatique, a confirmé une compromission de données personnelles visant sa filiale Maileva.
-
----
-
-### [Technology & Strategy (via Maileva)](https://frenchbreaches.com/alertes/technology-strategy-cyberattaque-fuite-donnees-maileva-my4syvxtg07qsdgdxoe)
-**Source :** FrenchBreaches  **Publié :** 26/12/2026 20:17 UTC
-`malware`
-Technology & Strategy, groupe français spécialisé en ingénierie numérique, a été victime d'une cyberattaque sur ses données personnelles.
-
----
-
-### [SEMEA (via Maileva)](https://frenchbreaches.com/alertes/semea-cyberattaque-fuite-donnees-abonnes-eau-maileva-my4swid0y4nljjwa3rd)
-**Source :** FrenchBreaches  **Publié :** 26/12/2026 20:13 UTC
-`malware`
-La SEMEA, entreprise publique de distribution d'eau potable, a confirmé un vol de données personnelles des abonnés.
-
----
-
-### [Monsieur Bricolage](https://frenchbreaches.com/alertes/mr-bricolage-cyberattaque-fuite-donnees-clients-historique-achats-my4qoidn3nkzzuu2oi6)
-**Source :** FrenchBreaches  **Publié :** 26/12/2026 19:12 UTC
+### [Fédération Wallonie-Bruxelles](https://frenchbreaches.com/alertes/federation-wallonie-bruxelles-cyberattaque-services-my6h35xl0qaylik59b1g)
+**Source :** FrenchBreaches  **Publié :** 28/12/2026 00:20 UTC
 `breach` `malware`
-Mr. Bricolage, enseigne de bricolage, a informé que l'adresse et la date de naissance de ses clients ont été exposées en raison d'une cyberattaque.
+La Fédération Wallonie-Bruxelles a fait l'objet d'une cyberattaque majeure, perturbant plusieurs services informatiques.
+
+---
+
+### [🏴‍☠️ Wasp has just published a new victim : Mercer County Sheriff's Office](https://www.ransomware.live/id/TWVyY2VyIENvdW50eSBTaGVyaWZmJ3MgT2ZmaWNlQFdhc3A)
+**Source :** Ransomware.live News  **Publié :** 27/12/2026 21:12 UTC
+`cve` `malware`
+[AI generated] Mercer County Sheriff&#x27;s Office is a United States law enforcement agency serving Mercer County, found in several states including New Jersey, Ohio, Pennsylvania, Illinois, Kentucky, and others. It operates within the public safety and government services industry, providing funct
+
+---
+
+### [🏴‍☠️ Wasp has just published a new victim : Armac Locação, Logística e Serviços S.A.](https://www.ransomware.live/id/QXJtYWMgTG9jYcOnw6NvLCBMb2fDrXN0aWNhIGUgU2VydmnDp29zIFMuQS5AV2FzcA)
+**Source :** Ransomware.live News  **Publié :** 27/12/2026 21:12 UTC
+`malware`
+Wasp a également affecté Armac Locação, Logística e Serviços S.A., une entreprise brésilienne de location d'équipements et de logistique.
+
+---
+
+### [🏴‍☠️ Wasp has just published a new victim : Craig Hospital](https://www.ransomware.live/id/Q3JhaWcgSG9zcGl0YWxAV2FzcA)
+**Source :** Ransomware.live News  **Publié :** 27/12/2026 21:11 UTC
+`malware`
+Wasp a ciblé Craig Hospital, un hôpital non lucratif situé à Englewood en Colombie-Britannique, spécialisé dans le rétablissement des patients avec des lésions de la moelle épinière et des traumatismes crânien.
+
+---
+
+### [🏴‍☠️ Wasp has just published a new victim : Spectrum Insurance Group](https://www.ransomware.live/id/U3BlY3RydW0gSW5zdXJhbmNlIEdyb3VwQFdhc3A)
+**Source :** Ransomware.live News  **Publié :** 27/12/2026 21:11 UTC
+`malware`
+Aucune information vérifiée sur Spectrum Insurance Group n'est disponible.
+
+---
+
+### [🏴‍☠️ Wasp has just published a new victim : Care New England Health System](https://www.ransomware.live/id/Q2FyZSBOZXcgRW5nbGFuZCBIZWFsdGggU3lzdGVtQFdhc3A)
+**Source :** Ransomware.live News  **Publié :** 27/12/2026 21:11 UTC
+`malware`
+Care New England Health System a été victime d'une cyberattaque, impactant ses services de santé et hôpitaux situés dans Rhode Island.
 
 ---
 
 ## 📖 Top 3 à lire
 
-### 1. [Hôtel Le Quartier Bercy Square](https://frenchbreaches.com/alertes/hotel-quartier-bercy-square-paris-piratage-fuite-donnees-my4v2s78fo3cxwhyq1e)
-**Source :** FrenchBreaches  **Publié :** 26/12/2026 21:16 UTC  **Score :** 25
+### 1. [Urgence Visite Médicale](https://frenchbreaches.com/alertes/permis-conduire-piratage-urgence-visite-medicale-fuite-donnees-my65aoh1q2rk61lopfj)
+**Source :** FrenchBreaches  **Publié :** 27/12/2026 18:48 UTC  **Score :** 25
 `breach`
-L'hôtel Le Quartier Bercy Square, à Paris, a informé ses clients d'une fuite de données personnelles suite à un incident chez son prestataire.
+FrenchBreaches a divulgué 1 840 fichiers contenant des informations personnelles de 85 départements concernant les permis de conduire.
 
-### 2. [La Poste Mobile (via INFFLUX)](https://frenchbreaches.com/alertes/la-poste-mobile-cyberattaque-fuite-donnees-clients-infflux-my4njlxbqteyw7tk76m)
-**Source :** FrenchBreaches  **Publié :** 26/12/2026 17:00 UTC  **Score :** 25
+### 2. [Vodafone data breach exposes banking details of some UK customers](https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/)
+**Source :** Bleeping Computer  **Publié :** 27/12/2026 11:40 UTC  **Score :** 25
 `breach`
-La Poste Mobile, opérateur mobile publicitaire, a informé ses clients d'un vol de données personnelles après une cyberattaque sur son prestataire INFFLUX.
+Vodafone a confirmé une fuite de données affectant environ 25 000 clients britanniques, exposant des informations bancaires et partielles des numéros de carte de paiement.
 
-### 3. [Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs](https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html)
-**Source :** The Hacker News  **Publié :** 26/12/2026 14:17 UTC  **Score :** 25
+### 3. [Rogers warns of data breach impacting internet and TV customers](https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/)
+**Source :** Bleeping Computer  **Publié :** 27/12/2026 10:37 UTC  **Score :** 25
 `breach`
-Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a "limited number" of customers.
-
-The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain
+Rogers a prévenu ses clients d'une fuite de données dans son système interne, exposant des informations personnelles des clients utilisant Internet et la télévision.
 
 ---
 
 *ARGOS CTI Digest · Defence Intelligence · [defintelligence.fr](https://defintelligence.fr)*  
-*Archivé dans `/archive/2026-12/digest-2026-12-27.md`*
+*Archivé dans `/archive/2026-12/digest-2026-12-28.md`*
