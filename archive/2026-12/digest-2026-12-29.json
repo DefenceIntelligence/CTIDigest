@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T04:40:35.584650+00:00",
+  "github": {},
+  "sections": {
+    "vulnerabilities": [
+      {
+        "guid": "39f97f6cfb8c577c",
+        "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+        "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [
+          "CVE-2026-160591"
+        ],
+        "tags": [
+          "cve",
+          "malware",
+          "vulnerability"
+        ],
+        "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday.\n\nThe editor's strict modeline setting, which limits what a file is allowed to change, does not prevent it. Patch 9.2.1608 fixes the flaw.\n\nThe flaw, tracked as CVE-2026-160591 and rated 8.5 (High) on the",
+        "published_at": "2026-12-28T08:34:29",
+        "score": 32
+      }
+    ],
+    "campaigns": [
+      {
+        "guid": "8ad6bf431374f342",
+        "title": "🏴‍☠️ Wasp has just published a new victim : Standard Insurance",
+        "url": "https://www.ransomware.live/id/U3RhbmRhcmQgSW5zdXJhbmNlQFdhc3A",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "[AI generated] Standard Insurance, commonly known as Standard Insurance Company or &quot;The Standard,&quot; is a financial services provider based in the United States, headquartered in Portland, Oregon. It operates in the insurance and financial services industry, offering group and individual disability insurance, life insurance, retirement plans, and investment management services to businesses, organizations, and individual customers across the country.",
+        "published_at": "2026-12-29T01:02:34",
+        "score": 12
+      },
+      {
+        "guid": "b1a62163861a2835",
+        "title": "Simulassur (Groupe Magnolia)",
+        "url": "https://frenchbreaches.com/alertes/simulassur-cyberattaque-fuite-donnees-iban-pret-immobilier-my7w3eduvdu6mozyahj",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach",
+          "malware"
+        ],
+        "summary": "Assurance de prêt immobilier : après Magnolia, des clients de Simulassur alertés d'un piratage IBAN, identités, montants des crédits immobiliers et questionnaires de souscription : une notification de sécurité signalée à FrenchBreaches révèle que Simulassur, plateforme du groupe…",
+        "published_at": "2026-12-29T00:07:00",
+        "score": 37
+      },
+      {
+        "guid": "38e8d064dc327dc5",
+        "title": "🏴‍☠️ Wasp has just published a new victim : iTalk Global Communications (iTalkBB)",
+        "url": "https://www.ransomware.live/id/aVRhbGsgR2xvYmFsIENvbW11bmljYXRpb25zIChpVGFsa0JCKUBXYXNw",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "[AI generated] iTalk Global Communications, operating as iTalkBB, is a telecommunications company providing internet, digital TV, and VoIP phone services. It primarily serves Chinese-speaking communities in the United States, offering bundled residential and business communication solutions including broadband internet access, home phone service, and IPTV packages. The company operates mainly in major U.S. metropolitan areas with large Chinese immigrant populations.",
+        "published_at": "2026-12-28T23:00:34",
+        "score": 12
+      },
+      {
+        "guid": "0b59374380d9e7e6",
+        "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+        "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "apt",
+          "breach"
+        ],
+        "summary": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and compromise cloud accounts.\n\nThe activity, detailed by Broadcom's cybersecurity division, took place between October 10 and 16, 2026. It involved a single IP address (\"",
+        "published_at": "2026-12-28T21:57:40",
+        "score": 25
+      },
+      {
+        "guid": "ee11c37d1bc3c2b0",
+        "title": "🏴‍☠️ Wasp has just published a new victim : Deloitte",
+        "url": "https://www.ransomware.live/id/RGVsb2l0dGVAV2FzcA",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "malware",
+          "patch"
+        ],
+        "summary": "[AI generated] Deloitte is a multinational professional services firm headquartered in London, United Kingdom, operating globally across more than 150 countries. It provides audit and assurance, tax and legal, consulting, risk advisory, and financial advisory services to businesses, governments, and organizations. Deloitte is one of the &quot;Big Four&quot; accounting firms and operates as a network of independent member firms.",
+        "published_at": "2026-12-28T21:50:23",
+        "score": 12
+      },
+      {
+        "guid": "66ac5b631474cbd6",
+        "title": "🏴‍☠️ Wasp has just published a new victim : Krka Pharma India",
+        "url": "https://www.ransomware.live/id/S3JrYSBQaGFybWEgSW5kaWFAV2FzcA",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "[AI generated] N/A\n\nI don&#x27;t have verified, reliable information about a specific entity called &quot;Krka Pharma India.&quot; Krka is a known pharmaceutical company headquartered in Novo Mesto, Slovenia, which manufactures generic medicines and operates in various international markets, but I cannot confirm specific details about an Indian subsidiary or affiliate operating under this exact name, its operations, or structure in India with confidence.",
+        "published_at": "2026-12-28T21:49:48",
+        "score": 12
+      }
+    ],
+    "top_reads": [
+      {
+        "guid": "888e7139cfed1cfb",
+        "title": "Coinbase confirms security incident after $84 million stolen on Christmas Day",
+        "url": "https://therecord.media/coinbase-crypto-theft-cyberattack",
+        "source": "The Record",
+        "category": "Éditorial",
+        "cve": [],
+        "tags": [
+          "breach"
+        ],
+        "summary": "Coinbase suffered a security incident on Christmas that involved the theft of more than $80 million worth of cryptocurrency.",
+        "published_at": "2026-12-28T16:45:00",
+        "score": 35,
+        "rank": 1
+      },
+      {
+        "guid": "dbcf0f48c1dc0b64",
+        "title": "Vision Intérim",
+        "url": "https://frenchbreaches.com/alertes/vision-interim-piratage-fuite-donnees-interimaires-my7uzqsy2dmvehom6wl",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach"
+        ],
+        "summary": "Cartes d'identité, IBAN, salaires : les données des intérimaires de Vision Intérim potentiellement compromises Des numéros de sécurité sociale, des coordonnées bancaires, des fiches de renseignement et même des documents médicaux ou des extraits de casiers judiciaires pourraient…",
+        "published_at": "2026-12-28T23:36:00",
+        "score": 25,
+        "rank": 2
+      },
+      {
+        "guid": "9b6800baa30227cc",
+        "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+        "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach",
+          "cve"
+        ],
+        "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in.\n\nSomeone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started with a tool developers use to keep an eye on software builds?\n\nIt works the other way around, too.",
+        "published_at": "2026-12-28T22:30:39",
+        "score": 25,
+        "rank": 3
+      }
+    ]
+  },
+  "meta": {
+    "items_analyzed": 73,
+    "items_selected": 10,
+    "window_hours": 24,
+    "sources_active": 23,
+    "cves_total": 1,
+    "llm_provider": "ollama",
+    "llm_rejected": 0,
+    "argos_version": "2.0.0"
+  }
+}
