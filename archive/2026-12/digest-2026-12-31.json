@@ -1,0 +1,231 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T03:01:14.310816+00:00",
+  "github": {},
+  "sections": {
+    "vulnerabilities": [
+      {
+        "guid": "2436dc471bfb5d82",
+        "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+        "source": "CISA Advisories",
+        "category": "Vulnérabilités",
+        "cve": [
+          "CVE-2026-13403",
+          "CVE-2026-107101",
+          "CVE-2026-107105",
+          "CVE-2026-94182",
+          "CVE-2026-149566"
+        ],
+        "tags": [
+          "cve",
+          "vulnerability"
+        ],
+        "summary": "CISA a ajouté huit nouvelles vulnérabilités à son catalogue de vulnérabilités exploitées, en raison d'une preuve d'exploitation active.",
+        "published_at": "2026-12-30T12:00:00",
+        "score": 15
+      },
+      {
+        "guid": "ff34192308034f1e",
+        "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+        "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [
+          "CVE-2026-19490"
+        ],
+        "tags": [
+          "cve",
+          "vulnerability"
+        ],
+        "summary": "Un hacker a exploité une faille d'authentification dans Citrix NetScaler pour obtenir 94 sessions non autorisées en 8 secondes.",
+        "published_at": "2026-12-30T20:48:58",
+        "score": 20
+      },
+      {
+        "guid": "49aa17a81e85c0f2",
+        "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+        "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [
+          "CVE-2026-162355"
+        ],
+        "tags": [
+          "cve",
+          "patch",
+          "vulnerability"
+        ],
+        "summary": "Ubiquiti a corrigé des bugs critiques dans UniFi OS, dont une faille d'authentification qui pouvait révéler des informations sensibles.",
+        "published_at": "2026-12-30T20:37:26",
+        "score": 20
+      },
+      {
+        "guid": "e73d03ba786ca448",
+        "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+        "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [
+          "CVE-2020-15175"
+        ],
+        "tags": [
+          "breach",
+          "cve",
+          "vulnerability"
+        ],
+        "summary": "CISA a ajouté quatre vulnérabilités actuellement exploitées à son catalogue de KEV, touchant GLPI, CAREL et Nu.Validator.",
+        "published_at": "2026-12-30T10:48:45",
+        "score": 40
+      }
+    ],
+    "campaigns": [
+      {
+        "guid": "89fc6f9715cb4616",
+        "title": "🏴‍☠️ Cuckleaks has just published a new victim : Sotheby's",
+        "url": "https://www.ransomware.live/id/U290aGVieSdzQEN1Y2tMZWFrcw",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "Sotheby's a été victime d'une leak d'informations personnelles et financières de clients et employés.",
+        "published_at": "2026-12-30T22:31:01",
+        "score": 12
+      },
+      {
+        "guid": "53b27cfb71019df1",
+        "title": "🏴‍☠️ Braincipher has just published a new victim : arnamarketing.com",
+        "url": "https://www.ransomware.live/id/YXJuYW1hcmtldGluZy5jb21AQnJhaW5DaXBoZXI",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "Aucune information fiable disponible concernant arnamarketing.com.",
+        "published_at": "2026-12-30T20:51:20",
+        "score": 12
+      },
+      {
+        "guid": "ef6092baa2137564",
+        "title": "🏴‍☠️ Rhysida has just published a new victim : US Conec",
+        "url": "https://www.ransomware.live/id/VVMgQ29uZWNAcmh5c2lkYQ",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "malware",
+          "ransomware"
+        ],
+        "summary": "US Conec a été victime d'une violée, révélant des données personnelles et financières de milliers d'employés.",
+        "published_at": "2026-12-30T20:39:46",
+        "score": 12
+      },
+      {
+        "guid": "763d4b94ca231936",
+        "title": "Rhode Island cancels New Year court dates after cyberattack",
+        "url": "https://therecord.media/rhode-island-cancels-court-dates-after-incident",
+        "source": "The Record",
+        "category": "Éditorial",
+        "cve": [],
+        "tags": [
+          "breach",
+          "cve",
+          "malware"
+        ],
+        "summary": "Le tribunal du Rhode Island a annulé les audiences en janvier après un cyberattaque.",
+        "published_at": "2026-12-30T19:55:00",
+        "score": 47
+      },
+      {
+        "guid": "e59b40efaeb4067c",
+        "title": "Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand",
+        "url": "https://therecord.media/singapore-cyberattacks-hiv-ai",
+        "source": "The Record",
+        "category": "Éditorial",
+        "cve": [],
+        "tags": [
+          "breach",
+          "malware"
+        ],
+        "summary": "La Singapore nonzero a reçu une demande de rançon après une attaque informatique, dans le contexte d'un pic d'attaques dans le pays.",
+        "published_at": "2026-12-30T18:30:00",
+        "score": 47
+      },
+      {
+        "guid": "ef7043c023cfa7d6",
+        "title": "Ville de Paris",
+        "url": "https://frenchbreaches.com/alertes/ville-paris-piratage-decider-paris-budget-participatif-fuite-donnees-myadi1agogclbnqzdt",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "La Ville de Paris a été visée par une revendication de piratage concernant la plateforme Décider pour Paris.",
+        "published_at": "2026-12-30T17:51:00",
+        "score": 17
+      }
+    ],
+    "top_reads": [
+      {
+        "guid": "21009a1465281ee7",
+        "title": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
+        "url": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
+        "source": "The Record",
+        "category": "Éditorial",
+        "cve": [],
+        "tags": [
+          "breach"
+        ],
+        "summary": "Un hacker a utilisé des agents IA autonomes pour pirater plusieurs systèmes en Uzbekistan en environ 16 heures.",
+        "published_at": "2026-12-30T13:00:00",
+        "score": 35,
+        "rank": 1
+      },
+      {
+        "guid": "ee00c05ba12361fa",
+        "title": "Apache Software Foundation discloses breach, resets credentials",
+        "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+        "source": "Bleeping Computer",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach"
+        ],
+        "summary": "La fondation Apache Software Foundation a divulgué une faille de sécurité après que des pirates ont accédé à ses systèmes internes et réserves en décembre.",
+        "published_at": "2026-12-30T08:58:29",
+        "score": 25,
+        "rank": 2
+      },
+      {
+        "guid": "1efc64a9287ae31e",
+        "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+        "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+        "source": "Bleeping Computer",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach"
+        ],
+        "summary": "Coinbase indique que l'attaque de Noël sur son site n'a pas affecté les fonds des clients.",
+        "published_at": "2026-12-30T04:16:32",
+        "score": 25,
+        "rank": 3
+      }
+    ]
+  },
+  "meta": {
+    "items_analyzed": 75,
+    "items_selected": 13,
+    "window_hours": 24,
+    "sources_active": 23,
+    "cves_total": 8,
+    "llm_provider": "ollama",
+    "llm_rejected": 0,
+    "argos_version": "2.0.0"
+  }
+}
