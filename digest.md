@@ -1,94 +1,101 @@
-# 🛡️ ARGOS CTI Digest — 30 décembre 2026
+# 🛡️ ARGOS CTI Digest — 31 décembre 2026
 
-> Généré le 30/12/2026 à 03:00 UTC  ·  130 items analysés  ·  12 sélectionnés  ·  23 sources actives
+> Généré le 31/12/2026 à 03:01 UTC  ·  75 items analysés  ·  13 sélectionnés  ·  23 sources actives
 
 ---
 
 ## 🔴 Vulnérabilités critiques
 
-### [New "BunkerBuster" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules](https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html)
-**Source :** The Hacker News  **Publié :** 29/12/2026 18:16 UTC  **CVE :** `CVE-2026-157642`
-`cve` `malware` `vulnerability`
-Une faille dans le noyau Linux permettrait aux attaquants d'accéder à un service SSH bloqué par les règles de pare-feu IPv6.
+### [CISA Adds Eight Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog)
+**Source :** CISA Advisories  **Publié :** 30/12/2026 12:00 UTC  **CVE :** `CVE-2026-13403`, `CVE-2026-107101`, `CVE-2026-107105`, `CVE-2026-94182`, `CVE-2026-149566`
+`cve` `vulnerability`
+CISA a ajouté huit nouvelles vulnérabilités à son catalogue de vulnérabilités exploitées, en raison d'une preuve d'exploitation active.
 
 ---
 
-### [Hackers exploit critical RCE flaw in ByteDance AI agent](https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/)
-**Source :** Bleeping Computer  **Publié :** 29/12/2026 14:17 UTC  **CVE :** `CVE-2026-81735`
+### [Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds](https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html)
+**Source :** The Hacker News  **Publié :** 30/12/2026 20:48 UTC  **CVE :** `CVE-2026-19490`
 `cve` `vulnerability`
-Une vulnérabilité critique (CVE-2026-81735) dans le projet UI-TARS d' ByteDance est exploitée pour exécuter des commandes sans authentification.
+Un hacker a exploité une faille d'authentification dans Citrix NetScaler pour obtenir 94 sessions non autorisées en 8 secondes.
 
 ---
 
-### [Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages](https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html)
-**Source :** The Hacker News  **Publié :** 29/12/2026 13:20 UTC  **CVE :** `CVE-2026-81735`
-`cve` `vulnerability`
-Une vulnérabilité de sécurité critique (CVE-2026-81735) dans UI-TARS d' ByteDance est exploitée malgré son statut non patché.
+### [Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls](https://thehackernews.com/2026/12/ubiquiti-patches-critical.html)
+**Source :** The Hacker News  **Publié :** 30/12/2026 20:37 UTC  **CVE :** `CVE-2026-162355`
+`cve` `patch` `vulnerability`
+Ubiquiti a corrigé des bugs critiques dans UniFi OS, dont une faille d'authentification qui pouvait révéler des informations sensibles.
+
+---
+
+### [CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach](https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html)
+**Source :** The Hacker News  **Publié :** 30/12/2026 10:48 UTC  **CVE :** `CVE-2020-15175`
+`breach` `cve` `vulnerability`
+CISA a ajouté quatre vulnérabilités actuellement exploitées à son catalogue de KEV, touchant GLPI, CAREL et Nu.Validator.
 
 ---
 
 ## 🟠 Campagnes & groupes actifs
 
-### [🏴‍☠️ N0n has just published a new victim : Blue Cross Blue Shield of Arizona](https://www.ransomware.live/id/Qmx1ZSBDcm9zcyBCbHVlIFNoaWVsZCBvZiBBcml6b25hQE4wbg)
-**Source :** Ransomware.live News  **Publié :** 30/12/2026 00:25 UTC
-`apt`
-Des informations sensibles de Blue Cross Blue Shield of Arizona ont été exposées, y compris des données de membres et des identifiants de portail membre.
+### [🏴‍☠️ Cuckleaks has just published a new victim : Sotheby's](https://www.ransomware.live/id/U290aGVieSdzQEN1Y2tMZWFrcw)
+**Source :** Ransomware.live News  **Publié :** 30/12/2026 22:31 UTC
+`malware`
+Sotheby's a été victime d'une leak d'informations personnelles et financières de clients et employés.
 
 ---
 
-### [🏴‍☠️ N0n has just published a new victim : Blue Cross and Blue Shield of Texas](https://www.ransomware.live/id/Qmx1ZSBDcm9zcyBhbmQgQmx1ZSBTaGllbGQgb2YgVGV4YXNATjBu)
-**Source :** Ransomware.live News  **Publié :** 30/12/2026 00:25 UTC
-`apt`
-Des informations sensibles de Blue Cross and Blue Shield of Texas ont été exposées, incluant les contacts préférés et les documents médicaux.
+### [🏴‍☠️ Braincipher has just published a new victim : arnamarketing.com](https://www.ransomware.live/id/YXJuYW1hcmtldGluZy5jb21AQnJhaW5DaXBoZXI)
+**Source :** Ransomware.live News  **Publié :** 30/12/2026 20:51 UTC
+`malware`
+Aucune information fiable disponible concernant arnamarketing.com.
 
 ---
 
-### [🏴‍☠️ N0n has just published a new victim : Blue Cross Blue Shield of Oklahoma](https://www.ransomware.live/id/Qmx1ZSBDcm9zcyBCbHVlIFNoaWVsZCBvZiBPa2xhaG9tYUBOMG4)
-**Source :** Ransomware.live News  **Publié :** 30/12/2026 00:24 UTC
-`apt`
-Des informations sensibles de Blue Cross Blue Shield of Oklahoma ont été exposées, y compris des données de membres et historiques médicaux.
+### [🏴‍☠️ Rhysida has just published a new victim : US Conec](https://www.ransomware.live/id/VVMgQ29uZWNAcmh5c2lkYQ)
+**Source :** Ransomware.live News  **Publié :** 30/12/2026 20:39 UTC
+`malware` `ransomware`
+US Conec a été victime d'une violée, révélant des données personnelles et financières de milliers d'employés.
 
 ---
 
-### [🏴‍☠️ N0n has just published a new victim : Blue Cross and Blue Shield of Montana](https://www.ransomware.live/id/Qmx1ZSBDcm9zcyBhbmQgQmx1ZSBTaGllbGQgb2YgTW9udGFuYUBOMG4)
-**Source :** Ransomware.live News  **Publié :** 30/12/2026 00:24 UTC
-`apt`
-2,9 millions d'adresses e-mail associées à Crypto.com sont proposées pour les campagnes de phishing.
+### [Rhode Island cancels New Year court dates after cyberattack](https://therecord.media/rhode-island-cancels-court-dates-after-incident)
+**Source :** The Record  **Publié :** 30/12/2026 19:55 UTC
+`breach` `cve` `malware`
+Le tribunal du Rhode Island a annulé les audiences en janvier après un cyberattaque.
 
 ---
 
-### [Crypto.com, 2,9 millions d’adresses électroniques à vendre](https://www.zataz.com/crypto-com-29-millions-dadresses-electroniques-a-vendre/)
-**Source :** ZATAZ  **Publié :** 30/12/2026 00:06 UTC
-`malware` `phishing`
-Lockbit5 a publié une nouvelle victime : studiodechiara.eu, un studio de conseils fiscaux et d'autres services.
+### [Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand](https://therecord.media/singapore-cyberattacks-hiv-ai)
+**Source :** The Record  **Publié :** 30/12/2026 18:30 UTC
+`breach` `malware`
+La Singapore nonzero a reçu une demande de rançon après une attaque informatique, dans le contexte d'un pic d'attaques dans le pays.
 
 ---
 
-### [🏴‍☠️ Lockbit5 has just published a new victim : studiodechiara.eu](https://www.ransomware.live/id/c3R1ZGlvZGVjaGlhcmEuZXVAbG9ja2JpdDU)
-**Source :** Ransomware.live News  **Publié :** 29/12/2026 23:52 UTC
-`ransomware`
-Yale New Haven Health doit payer 7 millions de dollars pour des failles en cybersécurité causant une fuite de données en 2025.
+### [Ville de Paris](https://frenchbreaches.com/alertes/ville-paris-piratage-decider-paris-budget-participatif-fuite-donnees-myadi1agogclbnqzdt)
+**Source :** FrenchBreaches  **Publié :** 30/12/2026 17:51 UTC
+`malware`
+La Ville de Paris a été visée par une revendication de piratage concernant la plateforme Décider pour Paris.
 
 ---
 
 ## 📖 Top 3 à lire
 
-### 1. [Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach](https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach)
-**Source :** The Record  **Publié :** 29/12/2026 13:27 UTC  **Score :** 35
+### 1. [AI agents breached dozens of systems in Uzbekistan hacking campaign](https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan)
+**Source :** The Record  **Publié :** 30/12/2026 13:00 UTC  **Score :** 35
 `breach`
-The attorneys general of New York, Connecticut and Massachusetts alleged that a hacker gained access to the academic health system — and data for about 5.83 million patients — after a firewall engineer temporarily turned off multifactor identification protocols that protected its virtual private net
+Un hacker a utilisé des agents IA autonomes pour pirater plusieurs systèmes en Uzbekistan en environ 16 heures.
 
-### 2. [FIP Syndic alerte ses clients après le vol de données chez son prestataire informatique](https://frenchbreaches.com/alertes/fip-syndic-cyberattaque-fuite-donnees-my8u93zoxlncfozz)
-**Source :** FrenchBreaches  **Publié :** 29/12/2026 16:01 UTC  **Score :** 25
+### 2. [Apache Software Foundation discloses breach, resets credentials](https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/)
+**Source :** Bleeping Computer  **Publié :** 30/12/2026 08:58 UTC  **Score :** 25
 `breach`
-FIP Syndic alerte ses copropriétaires après un incident de cybersécurité chez son prestataire informatique.
+La fondation Apache Software Foundation a divulgué une faille de sécurité après que des pirates ont accédé à ses systèmes internes et réserves en décembre.
 
-### 3. [TAMA Hôtel (via Experience CRM)](https://frenchbreaches.com/alertes/tama-hotel-reunion-fuite-donnees-clients-experience-crm-my8p2bjeef3r9slv2z8)
-**Source :** FrenchBreaches  **Publié :** 29/12/2026 13:37 UTC  **Score :** 25
+### 3. [Coinbase says Christmas Day hack didn't affect customer funds](https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/)
+**Source :** Bleeping Computer  **Publié :** 30/12/2026 04:16 UTC  **Score :** 25
 `breach`
-TAMA Hôtel informe ses clients d'une fuite de données personnelles suite à un incident chez l'un de ses fournisseurs.
+Coinbase indique que l'attaque de Noël sur son site n'a pas affecté les fonds des clients.
 
 ---
 
 *ARGOS CTI Digest · Defence Intelligence · [defintelligence.fr](https://defintelligence.fr)*  
-*Archivé dans `/archive/2026-12/digest-2026-12-30.md`*
+*Archivé dans `/archive/2026-12/digest-2026-12-31.md`*
