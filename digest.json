@@ -1,204 +1,229 @@
 {
   "schema_version": "1.0",
-  "date": "2026-12-30",
-  "generated_at": "2026-12-30T03:00:58.009607+00:00",
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T03:01:14.310816+00:00",
   "github": {},
   "sections": {
     "vulnerabilities": [
       {
-        "guid": "fa2b0a9de322841f",
-        "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
-        "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+        "guid": "2436dc471bfb5d82",
+        "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+        "source": "CISA Advisories",
+        "category": "Vulnérabilités",
+        "cve": [
+          "CVE-2026-13403",
+          "CVE-2026-107101",
+          "CVE-2026-107105",
+          "CVE-2026-94182",
+          "CVE-2026-149566"
+        ],
+        "tags": [
+          "cve",
+          "vulnerability"
+        ],
+        "summary": "CISA a ajouté huit nouvelles vulnérabilités à son catalogue de vulnérabilités exploitées, en raison d'une preuve d'exploitation active.",
+        "published_at": "2026-12-30T12:00:00",
+        "score": 15
+      },
+      {
+        "guid": "ff34192308034f1e",
+        "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+        "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
         "source": "The Hacker News",
         "category": "Général",
         "cve": [
-          "CVE-2026-157642"
-        ],
-        "tags": [
-          "cve",
-          "malware",
-          "vulnerability"
-        ],
-        "summary": "Une faille dans le noyau Linux permettrait aux attaquants d'accéder à un service SSH bloqué par les règles de pare-feu IPv6.",
-        "published_at": "2026-12-29T18:16:39",
-        "score": 32
-      },
-      {
-        "guid": "1f384a4e75153c42",
-        "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
-        "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
-        "source": "Bleeping Computer",
-        "category": "Général",
-        "cve": [
-          "CVE-2026-81735"
+          "CVE-2026-19490"
         ],
         "tags": [
           "cve",
           "vulnerability"
         ],
-        "summary": "Une vulnérabilité critique (CVE-2026-81735) dans le projet UI-TARS d' ByteDance est exploitée pour exécuter des commandes sans authentification.",
-        "published_at": "2026-12-29T14:17:32",
+        "summary": "Un hacker a exploité une faille d'authentification dans Citrix NetScaler pour obtenir 94 sessions non autorisées en 8 secondes.",
+        "published_at": "2026-12-30T20:48:58",
         "score": 20
       },
       {
-        "guid": "770b13dbb6b520d0",
-        "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-        "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+        "guid": "49aa17a81e85c0f2",
+        "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+        "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
         "source": "The Hacker News",
         "category": "Général",
         "cve": [
-          "CVE-2026-81735"
+          "CVE-2026-162355"
         ],
         "tags": [
           "cve",
+          "patch",
           "vulnerability"
         ],
-        "summary": "Une vulnérabilité de sécurité critique (CVE-2026-81735) dans UI-TARS d' ByteDance est exploitée malgré son statut non patché.",
-        "published_at": "2026-12-29T13:20:25",
+        "summary": "Ubiquiti a corrigé des bugs critiques dans UniFi OS, dont une faille d'authentification qui pouvait révéler des informations sensibles.",
+        "published_at": "2026-12-30T20:37:26",
         "score": 20
+      },
+      {
+        "guid": "e73d03ba786ca448",
+        "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+        "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [
+          "CVE-2020-15175"
+        ],
+        "tags": [
+          "breach",
+          "cve",
+          "vulnerability"
+        ],
+        "summary": "CISA a ajouté quatre vulnérabilités actuellement exploitées à son catalogue de KEV, touchant GLPI, CAREL et Nu.Validator.",
+        "published_at": "2026-12-30T10:48:45",
+        "score": 40
       }
     ],
     "campaigns": [
       {
-        "guid": "58ff237a99b62fe4",
-        "title": "🏴‍☠️ N0n has just published a new victim : Blue Cross Blue Shield of Arizona",
-        "url": "https://www.ransomware.live/id/Qmx1ZSBDcm9zcyBCbHVlIFNoaWVsZCBvZiBBcml6b25hQE4wbg",
+        "guid": "89fc6f9715cb4616",
+        "title": "🏴‍☠️ Cuckleaks has just published a new victim : Sotheby's",
+        "url": "https://www.ransomware.live/id/U290aGVieSdzQEN1Y2tMZWFrcw",
         "source": "Ransomware.live News",
         "category": "Ransomware",
         "cve": [],
         "tags": [
-          "apt"
+          "malware"
         ],
-        "summary": "Des informations sensibles de Blue Cross Blue Shield of Arizona ont été exposées, y compris des données de membres et des identifiants de portail membre.",
-        "published_at": "2026-12-30T00:25:51",
-        "score": 0
+        "summary": "Sotheby's a été victime d'une leak d'informations personnelles et financières de clients et employés.",
+        "published_at": "2026-12-30T22:31:01",
+        "score": 12
       },
       {
-        "guid": "cf1a731f7ebae7ca",
-        "title": "🏴‍☠️ N0n has just published a new victim : Blue Cross and Blue Shield of Texas",
-        "url": "https://www.ransomware.live/id/Qmx1ZSBDcm9zcyBhbmQgQmx1ZSBTaGllbGQgb2YgVGV4YXNATjBu",
+        "guid": "53b27cfb71019df1",
+        "title": "🏴‍☠️ Braincipher has just published a new victim : arnamarketing.com",
+        "url": "https://www.ransomware.live/id/YXJuYW1hcmtldGluZy5jb21AQnJhaW5DaXBoZXI",
         "source": "Ransomware.live News",
         "category": "Ransomware",
         "cve": [],
         "tags": [
-          "apt"
+          "malware"
         ],
-        "summary": "Des informations sensibles de Blue Cross and Blue Shield of Texas ont été exposées, incluant les contacts préférés et les documents médicaux.",
-        "published_at": "2026-12-30T00:25:11",
-        "score": 0
+        "summary": "Aucune information fiable disponible concernant arnamarketing.com.",
+        "published_at": "2026-12-30T20:51:20",
+        "score": 12
       },
       {
-        "guid": "c845d1bc6cf40559",
-        "title": "🏴‍☠️ N0n has just published a new victim : Blue Cross Blue Shield of Oklahoma",
-        "url": "https://www.ransomware.live/id/Qmx1ZSBDcm9zcyBCbHVlIFNoaWVsZCBvZiBPa2xhaG9tYUBOMG4",
+        "guid": "ef6092baa2137564",
+        "title": "🏴‍☠️ Rhysida has just published a new victim : US Conec",
+        "url": "https://www.ransomware.live/id/VVMgQ29uZWNAcmh5c2lkYQ",
         "source": "Ransomware.live News",
         "category": "Ransomware",
-        "cve": [],
-        "tags": [
-          "apt"
-        ],
-        "summary": "Des informations sensibles de Blue Cross Blue Shield of Oklahoma ont été exposées, y compris des données de membres et historiques médicaux.",
-        "published_at": "2026-12-30T00:24:36",
-        "score": 0
-      },
-      {
-        "guid": "c69138b3a0195f48",
-        "title": "🏴‍☠️ N0n has just published a new victim : Blue Cross and Blue Shield of Montana",
-        "url": "https://www.ransomware.live/id/Qmx1ZSBDcm9zcyBhbmQgQmx1ZSBTaGllbGQgb2YgTW9udGFuYUBOMG4",
-        "source": "Ransomware.live News",
-        "category": "Ransomware",
-        "cve": [],
-        "tags": [
-          "apt"
-        ],
-        "summary": "2,9 millions d'adresses e-mail associées à Crypto.com sont proposées pour les campagnes de phishing.",
-        "published_at": "2026-12-30T00:24:00",
-        "score": 0
-      },
-      {
-        "guid": "d21cec83811e9cac",
-        "title": "Crypto.com, 2,9 millions d’adresses électroniques à vendre",
-        "url": "https://www.zataz.com/crypto-com-29-millions-dadresses-electroniques-a-vendre/",
-        "source": "ZATAZ",
-        "category": "Général",
         "cve": [],
         "tags": [
           "malware",
-          "phishing"
-        ],
-        "summary": "Lockbit5 a publié une nouvelle victime : studiodechiara.eu, un studio de conseils fiscaux et d'autres services.",
-        "published_at": "2026-12-30T00:06:24",
-        "score": 27
-      },
-      {
-        "guid": "580e0ab88f21d637",
-        "title": "🏴‍☠️ Lockbit5 has just published a new victim : studiodechiara.eu",
-        "url": "https://www.ransomware.live/id/c3R1ZGlvZGVjaGlhcmEuZXVAbG9ja2JpdDU",
-        "source": "Ransomware.live News",
-        "category": "Ransomware",
-        "cve": [],
-        "tags": [
           "ransomware"
         ],
-        "summary": "Yale New Haven Health doit payer 7 millions de dollars pour des failles en cybersécurité causant une fuite de données en 2025.",
-        "published_at": "2026-12-29T23:52:02",
-        "score": 0
+        "summary": "US Conec a été victime d'une violée, révélant des données personnelles et financières de milliers d'employés.",
+        "published_at": "2026-12-30T20:39:46",
+        "score": 12
+      },
+      {
+        "guid": "763d4b94ca231936",
+        "title": "Rhode Island cancels New Year court dates after cyberattack",
+        "url": "https://therecord.media/rhode-island-cancels-court-dates-after-incident",
+        "source": "The Record",
+        "category": "Éditorial",
+        "cve": [],
+        "tags": [
+          "breach",
+          "cve",
+          "malware"
+        ],
+        "summary": "Le tribunal du Rhode Island a annulé les audiences en janvier après un cyberattaque.",
+        "published_at": "2026-12-30T19:55:00",
+        "score": 47
+      },
+      {
+        "guid": "e59b40efaeb4067c",
+        "title": "Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand",
+        "url": "https://therecord.media/singapore-cyberattacks-hiv-ai",
+        "source": "The Record",
+        "category": "Éditorial",
+        "cve": [],
+        "tags": [
+          "breach",
+          "malware"
+        ],
+        "summary": "La Singapore nonzero a reçu une demande de rançon après une attaque informatique, dans le contexte d'un pic d'attaques dans le pays.",
+        "published_at": "2026-12-30T18:30:00",
+        "score": 47
+      },
+      {
+        "guid": "ef7043c023cfa7d6",
+        "title": "Ville de Paris",
+        "url": "https://frenchbreaches.com/alertes/ville-paris-piratage-decider-paris-budget-participatif-fuite-donnees-myadi1agogclbnqzdt",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "La Ville de Paris a été visée par une revendication de piratage concernant la plateforme Décider pour Paris.",
+        "published_at": "2026-12-30T17:51:00",
+        "score": 17
       }
     ],
     "top_reads": [
       {
-        "guid": "b3456d4e494f4acd",
-        "title": "Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach",
-        "url": "https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach",
+        "guid": "21009a1465281ee7",
+        "title": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
+        "url": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
         "source": "The Record",
         "category": "Éditorial",
         "cve": [],
         "tags": [
           "breach"
         ],
-        "summary": "The attorneys general of New York, Connecticut and Massachusetts alleged that a hacker gained access to the academic health system — and data for about 5.83 million patients — after a firewall engineer temporarily turned off multifactor identification protocols that protected its virtual private network in October 2024.",
-        "published_at": "2026-12-29T13:27:00",
+        "summary": "Un hacker a utilisé des agents IA autonomes pour pirater plusieurs systèmes en Uzbekistan en environ 16 heures.",
+        "published_at": "2026-12-30T13:00:00",
         "score": 35,
         "rank": 1
       },
       {
-        "guid": "fd87ab2030e4d1b9",
-        "title": "FIP Syndic alerte ses clients après le vol de données chez son prestataire informatique",
-        "url": "https://frenchbreaches.com/alertes/fip-syndic-cyberattaque-fuite-donnees-my8u93zoxlncfozz",
-        "source": "FrenchBreaches",
+        "guid": "ee00c05ba12361fa",
+        "title": "Apache Software Foundation discloses breach, resets credentials",
+        "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+        "source": "Bleeping Computer",
         "category": "Général",
         "cve": [],
         "tags": [
           "breach"
         ],
-        "summary": "FIP Syndic alerte ses copropriétaires après un incident de cybersécurité chez son prestataire informatique.",
-        "published_at": "2026-12-29T16:01:00",
+        "summary": "La fondation Apache Software Foundation a divulgué une faille de sécurité après que des pirates ont accédé à ses systèmes internes et réserves en décembre.",
+        "published_at": "2026-12-30T08:58:29",
         "score": 25,
         "rank": 2
       },
       {
-        "guid": "ac1e73506e572e50",
-        "title": "TAMA Hôtel (via Experience CRM)",
-        "url": "https://frenchbreaches.com/alertes/tama-hotel-reunion-fuite-donnees-clients-experience-crm-my8p2bjeef3r9slv2z8",
-        "source": "FrenchBreaches",
+        "guid": "1efc64a9287ae31e",
+        "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+        "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+        "source": "Bleeping Computer",
         "category": "Général",
         "cve": [],
         "tags": [
           "breach"
         ],
-        "summary": "TAMA Hôtel informe ses clients d'une fuite de données personnelles suite à un incident chez l'un de ses fournisseurs.",
-        "published_at": "2026-12-29T13:37:00",
+        "summary": "Coinbase indique que l'attaque de Noël sur son site n'a pas affecté les fonds des clients.",
+        "published_at": "2026-12-30T04:16:32",
         "score": 25,
         "rank": 3
       }
     ]
   },
   "meta": {
-    "items_analyzed": 130,
-    "items_selected": 12,
+    "items_analyzed": 75,
+    "items_selected": 13,
     "window_hours": 24,
     "sources_active": 23,
-    "cves_total": 3,
+    "cves_total": 8,
     "llm_provider": "ollama",
     "llm_rejected": 0,
     "argos_version": "2.0.0"
