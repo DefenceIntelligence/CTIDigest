@@ -1,101 +1,80 @@
-# 🛡️ ARGOS CTI Digest — 31 décembre 2026
+# 🛡️ ARGOS CTI Digest — 1 janvier 2027
 
-> Généré le 31/12/2026 à 03:01 UTC  ·  75 items analysés  ·  13 sélectionnés  ·  23 sources actives
+> Généré le 01/01/2027 à 03:00 UTC  ·  48 items analysés  ·  10 sélectionnés  ·  23 sources actives
 
 ---
 
 ## 🔴 Vulnérabilités critiques
 
-### [CISA Adds Eight Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog)
-**Source :** CISA Advisories  **Publié :** 30/12/2026 12:00 UTC  **CVE :** `CVE-2026-13403`, `CVE-2026-107101`, `CVE-2026-107105`, `CVE-2026-94182`, `CVE-2026-149566`
+### [CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut](https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html)
+**Source :** The Hacker News  **Publié :** 31/12/2026 14:18 UTC  **CVE :** `CVE-2026-107101`
 `cve` `vulnerability`
-CISA a ajouté huit nouvelles vulnérabilités à son catalogue de vulnérabilités exploitées, en raison d'une preuve d'exploitation active.
-
----
-
-### [Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds](https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html)
-**Source :** The Hacker News  **Publié :** 30/12/2026 20:48 UTC  **CVE :** `CVE-2026-19490`
-`cve` `vulnerability`
-Un hacker a exploité une faille d'authentification dans Citrix NetScaler pour obtenir 94 sessions non autorisées en 8 secondes.
-
----
-
-### [Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls](https://thehackernews.com/2026/12/ubiquiti-patches-critical.html)
-**Source :** The Hacker News  **Publié :** 30/12/2026 20:37 UTC  **CVE :** `CVE-2026-162355`
-`cve` `patch` `vulnerability`
-Ubiquiti a corrigé des bugs critiques dans UniFi OS, dont une faille d'authentification qui pouvait révéler des informations sensibles.
-
----
-
-### [CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach](https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html)
-**Source :** The Hacker News  **Publié :** 30/12/2026 10:48 UTC  **CVE :** `CVE-2020-15175`
-`breach` `cve` `vulnerability`
-CISA a ajouté quatre vulnérabilités actuellement exploitées à son catalogue de KEV, touchant GLPI, CAREL et Nu.Validator.
+La CISA a ajouté huit vulnérabilités exploitées activement concernant Trellix HX Console, VMware vCenter et PaperCut NG & MF à sa liste des vulnérabilités connues et exploitées.
 
 ---
 
 ## 🟠 Campagnes & groupes actifs
 
-### [🏴‍☠️ Cuckleaks has just published a new victim : Sotheby's](https://www.ransomware.live/id/U290aGVieSdzQEN1Y2tMZWFrcw)
-**Source :** Ransomware.live News  **Publié :** 30/12/2026 22:31 UTC
+### [Goudwisselkantoor](https://frenchbreaches.com/alertes/goudwisselkantoor-piratage-acheteurs-or-adresses-cambriolage-myc8d8ds6x3oo0mc2dl)
+**Source :** FrenchBreaches  **Publié :** 01/01/2027 01:03 UTC
 `malware`
-Sotheby's a été victime d'une leak d'informations personnelles et financières de clients et employés.
+Des pirates ont volé les adresses de milliers de clients d'un revendeur d'or, posant des risques pour la sécurité physique et financière des acheteurs.
 
 ---
 
-### [🏴‍☠️ Braincipher has just published a new victim : arnamarketing.com](https://www.ransomware.live/id/YXJuYW1hcmtldGluZy5jb21AQnJhaW5DaXBoZXI)
-**Source :** Ransomware.live News  **Publié :** 30/12/2026 20:51 UTC
+### [🏴‍☠️ Wasp has just published a new victim : Volvo Car Retail Solutions (TACDIS)](https://www.ransomware.live/id/Vm9sdm8gQ2FyIFJldGFpbCBTb2x1dGlvbnMgKFRBQ0RJUylAV2FzcA)
+**Source :** Ransomware.live News  **Publié :** 01/01/2027 00:31 UTC
 `malware`
-Aucune information fiable disponible concernant arnamarketing.com.
+Wasp a révélé qu'une nouvelle victime de l'attaque est Volvo Car Retail Solutions (TACDIS), mais plus de détails n'étaient pas fournis.
 
 ---
 
-### [🏴‍☠️ Rhysida has just published a new victim : US Conec](https://www.ransomware.live/id/VVMgQ29uZWNAcmh5c2lkYQ)
-**Source :** Ransomware.live News  **Publié :** 30/12/2026 20:39 UTC
-`malware` `ransomware`
-US Conec a été victime d'une violée, révélant des données personnelles et financières de milliers d'employés.
-
----
-
-### [Rhode Island cancels New Year court dates after cyberattack](https://therecord.media/rhode-island-cancels-court-dates-after-incident)
-**Source :** The Record  **Publié :** 30/12/2026 19:55 UTC
-`breach` `cve` `malware`
-Le tribunal du Rhode Island a annulé les audiences en janvier après un cyberattaque.
-
----
-
-### [Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand](https://therecord.media/singapore-cyberattacks-hiv-ai)
-**Source :** The Record  **Publié :** 30/12/2026 18:30 UTC
-`breach` `malware`
-La Singapore nonzero a reçu une demande de rançon après une attaque informatique, dans le contexte d'un pic d'attaques dans le pays.
-
----
-
-### [Ville de Paris](https://frenchbreaches.com/alertes/ville-paris-piratage-decider-paris-budget-participatif-fuite-donnees-myadi1agogclbnqzdt)
-**Source :** FrenchBreaches  **Publié :** 30/12/2026 17:51 UTC
+### [🏴‍☠️ Wasp has just published a new victim : Cabrini Health](https://www.ransomware.live/id/Q2FicmluaSBIZWFsdGhAV2FzcA)
+**Source :** Ransomware.live News  **Publié :** 01/01/2027 00:31 UTC
 `malware`
-La Ville de Paris a été visée par une revendication de piratage concernant la plateforme Décider pour Paris.
+Thrustmaster, fabricant de manettes et de volants pour jeux vidéo, a été victime d'une rançonware et des données de milliers de joueurs seraient menacées.
+
+---
+
+### [Thrustmaster (Guillemot Corporation)](https://frenchbreaches.com/alertes/thrustmaster-piratage-67462-comptes-clients-rancon-myc58mkwxjvxdbff35a)
+**Source :** FrenchBreaches  **Publié :** 31/12/2026 23:34 UTC
+`malware`
+Le site de la ville de Bourges a été défiguré par un cyberattaquant, qui avait déjà ciblé d'autres institutions françaises récemment.
+
+---
+
+### [Ville de Bourges](https://frenchbreaches.com/alertes/bourges-cyberattaque-site-mairie-laurent-nunez-myc4h9nmkr9ijcdclch)
+**Source :** FrenchBreaches  **Publié :** 31/12/2026 23:05 UTC
+`malware`
+Le site de la ville de Bourges défacé, le pirate provoque Laurent Nuñez La ville de Bourges, dans le Cher, serait à son tour victime d'une cyberattaque ce jeudi 31 décembre 2026. L'auteur présumé des récents piratages visant plusieurs institutions françaises s'en prend désormais…
+
+---
+
+### [GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions](https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html)
+**Source :** The Hacker News  **Publié :** 31/12/2026 17:24 UTC
+`apt` `breach` `vulnerability`
+Zoho a dévoilé un vol de données après une attaque par ingénierie sociale compromettant les comptes professionnels de deux employés.
 
 ---
 
 ## 📖 Top 3 à lire
 
-### 1. [AI agents breached dozens of systems in Uzbekistan hacking campaign](https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan)
-**Source :** The Record  **Publié :** 30/12/2026 13:00 UTC  **Score :** 35
-`breach`
-Un hacker a utilisé des agents IA autonomes pour pirater plusieurs systèmes en Uzbekistan en environ 16 heures.
+### 1. [Zoho confirms data breach after hackers compromise employee accounts](https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/)
+**Source :** Bleeping Computer  **Publié :** 31/12/2026 09:45 UTC  **Score :** 35
+`breach` `phishing`
+Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]
 
-### 2. [Apache Software Foundation discloses breach, resets credentials](https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/)
-**Source :** Bleeping Computer  **Publié :** 30/12/2026 08:58 UTC  **Score :** 25
-`breach`
-La fondation Apache Software Foundation a divulgué une faille de sécurité après que des pirates ont accédé à ses systèmes internes et réserves en décembre.
+### 2. [ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks](https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html)
+**Source :** The Hacker News  **Publié :** 31/12/2026 20:47 UTC  **Score :** 25
+`breach` `cve` `vulnerability`
+ZeroTier a annoncé la découverte d'une violation de sécurité liée à une vulnérabilité potentiellement non exploitée, recommandant aux utilisateurs de récréer leurs réseaux.
 
-### 3. [Coinbase says Christmas Day hack didn't affect customer funds](https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/)
-**Source :** Bleeping Computer  **Publié :** 30/12/2026 04:16 UTC  **Score :** 25
+### 3. [Galeries Lafayette](https://frenchbreaches.com/alertes/galeries-lafayette-incident-securite-donnees-clients-mybhlcbo478erbfd)
+**Source :** FrenchBreaches  **Publié :** 31/12/2026 12:31 UTC  **Score :** 25
 `breach`
-Coinbase indique que l'attaque de Noël sur son site n'a pas affecté les fonds des clients.
+Galeries Lafayette a informé ses clients d'un incident de sécurité touchant des données personnelles et financières liées à certains achats.
 
 ---
 
 *ARGOS CTI Digest · Defence Intelligence · [defintelligence.fr](https://defintelligence.fr)*  
-*Archivé dans `/archive/2026-12/digest-2026-12-31.md`*
+*Archivé dans `/archive/2027-01/digest-2027-01-01.md`*
