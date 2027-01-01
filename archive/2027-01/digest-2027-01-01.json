@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T03:00:49.209532+00:00",
+  "github": {},
+  "sections": {
+    "vulnerabilities": [
+      {
+        "guid": "db4669536f29e178",
+        "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+        "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [
+          "CVE-2026-107101"
+        ],
+        "tags": [
+          "cve",
+          "vulnerability"
+        ],
+        "summary": "La CISA a ajouté huit vulnérabilités exploitées activement concernant Trellix HX Console, VMware vCenter et PaperCut NG & MF à sa liste des vulnérabilités connues et exploitées.",
+        "published_at": "2026-12-31T14:18:35",
+        "score": 20
+      }
+    ],
+    "campaigns": [
+      {
+        "guid": "5720dc4996a286ce",
+        "title": "Goudwisselkantoor",
+        "url": "https://frenchbreaches.com/alertes/goudwisselkantoor-piratage-acheteurs-or-adresses-cambriolage-myc8d8ds6x3oo0mc2dl",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "Des pirates ont volé les adresses de milliers de clients d'un revendeur d'or, posant des risques pour la sécurité physique et financière des acheteurs.",
+        "published_at": "2027-01-01T01:03:00",
+        "score": 17
+      },
+      {
+        "guid": "8450ed7d7e8b1963",
+        "title": "🏴‍☠️ Wasp has just published a new victim : Volvo Car Retail Solutions (TACDIS)",
+        "url": "https://www.ransomware.live/id/Vm9sdm8gQ2FyIFJldGFpbCBTb2x1dGlvbnMgKFRBQ0RJUylAV2FzcA",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "Wasp a révélé qu'une nouvelle victime de l'attaque est Volvo Car Retail Solutions (TACDIS), mais plus de détails n'étaient pas fournis.",
+        "published_at": "2027-01-01T00:31:36",
+        "score": 12
+      },
+      {
+        "guid": "30d3242ad7d18feb",
+        "title": "🏴‍☠️ Wasp has just published a new victim : Cabrini Health",
+        "url": "https://www.ransomware.live/id/Q2FicmluaSBIZWFsdGhAV2FzcA",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "Thrustmaster, fabricant de manettes et de volants pour jeux vidéo, a été victime d'une rançonware et des données de milliers de joueurs seraient menacées.",
+        "published_at": "2027-01-01T00:31:02",
+        "score": 12
+      },
+      {
+        "guid": "33521e3af2436b1d",
+        "title": "Thrustmaster (Guillemot Corporation)",
+        "url": "https://frenchbreaches.com/alertes/thrustmaster-piratage-67462-comptes-clients-rancon-myc58mkwxjvxdbff35a",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "Le site de la ville de Bourges a été défiguré par un cyberattaquant, qui avait déjà ciblé d'autres institutions françaises récemment.",
+        "published_at": "2026-12-31T23:34:00",
+        "score": 17
+      },
+      {
+        "guid": "837669609a545d7e",
+        "title": "Ville de Bourges",
+        "url": "https://frenchbreaches.com/alertes/bourges-cyberattaque-site-mairie-laurent-nunez-myc4h9nmkr9ijcdclch",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "Le site de la ville de Bourges défacé, le pirate provoque Laurent Nuñez La ville de Bourges, dans le Cher, serait à son tour victime d'une cyberattaque ce jeudi 31 décembre 2026. L'auteur présumé des récents piratages visant plusieurs institutions françaises s'en prend désormais…",
+        "published_at": "2026-12-31T23:05:00",
+        "score": 17
+      },
+      {
+        "guid": "cd53876cb4e4f89c",
+        "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+        "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "apt",
+          "breach",
+          "vulnerability"
+        ],
+        "summary": "Zoho a dévoilé un vol de données après une attaque par ingénierie sociale compromettant les comptes professionnels de deux employés.",
+        "published_at": "2026-12-31T17:24:01",
+        "score": 25
+      }
+    ],
+    "top_reads": [
+      {
+        "guid": "9bf973e2370d5148",
+        "title": "Zoho confirms data breach after hackers compromise employee accounts",
+        "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+        "source": "Bleeping Computer",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach",
+          "phishing"
+        ],
+        "summary": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]",
+        "published_at": "2026-12-31T09:45:30",
+        "score": 35,
+        "rank": 1
+      },
+      {
+        "guid": "03135b5682079078",
+        "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+        "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach",
+          "cve",
+          "vulnerability"
+        ],
+        "summary": "ZeroTier a annoncé la découverte d'une violation de sécurité liée à une vulnérabilité potentiellement non exploitée, recommandant aux utilisateurs de récréer leurs réseaux.",
+        "published_at": "2026-12-31T20:47:26",
+        "score": 25,
+        "rank": 2
+      },
+      {
+        "guid": "09b8510ec6eb0b71",
+        "title": "Galeries Lafayette",
+        "url": "https://frenchbreaches.com/alertes/galeries-lafayette-incident-securite-donnees-clients-mybhlcbo478erbfd",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach"
+        ],
+        "summary": "Galeries Lafayette a informé ses clients d'un incident de sécurité touchant des données personnelles et financières liées à certains achats.",
+        "published_at": "2026-12-31T12:31:00",
+        "score": 25,
+        "rank": 3
+      }
+    ]
+  },
+  "meta": {
+    "items_analyzed": 48,
+    "items_selected": 10,
+    "window_hours": 24,
+    "sources_active": 23,
+    "cves_total": 1,
+    "llm_provider": "ollama",
+    "llm_rejected": 1,
+    "argos_version": "2.0.0"
+  }
+}
