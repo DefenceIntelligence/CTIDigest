@@ -1,231 +1,175 @@
 {
   "schema_version": "1.0",
-  "date": "2026-12-31",
-  "generated_at": "2026-12-31T03:01:14.310816+00:00",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T03:00:49.209532+00:00",
   "github": {},
   "sections": {
     "vulnerabilities": [
       {
-        "guid": "2436dc471bfb5d82",
-        "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
-        "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
-        "source": "CISA Advisories",
-        "category": "Vulnérabilités",
-        "cve": [
-          "CVE-2026-13403",
-          "CVE-2026-107101",
-          "CVE-2026-107105",
-          "CVE-2026-94182",
-          "CVE-2026-149566"
-        ],
-        "tags": [
-          "cve",
-          "vulnerability"
-        ],
-        "summary": "CISA a ajouté huit nouvelles vulnérabilités à son catalogue de vulnérabilités exploitées, en raison d'une preuve d'exploitation active.",
-        "published_at": "2026-12-30T12:00:00",
-        "score": 15
-      },
-      {
-        "guid": "ff34192308034f1e",
-        "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
-        "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+        "guid": "db4669536f29e178",
+        "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+        "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
         "source": "The Hacker News",
         "category": "Général",
         "cve": [
-          "CVE-2026-19490"
+          "CVE-2026-107101"
         ],
         "tags": [
           "cve",
           "vulnerability"
         ],
-        "summary": "Un hacker a exploité une faille d'authentification dans Citrix NetScaler pour obtenir 94 sessions non autorisées en 8 secondes.",
-        "published_at": "2026-12-30T20:48:58",
+        "summary": "La CISA a ajouté huit vulnérabilités exploitées activement concernant Trellix HX Console, VMware vCenter et PaperCut NG & MF à sa liste des vulnérabilités connues et exploitées.",
+        "published_at": "2026-12-31T14:18:35",
         "score": 20
-      },
-      {
-        "guid": "49aa17a81e85c0f2",
-        "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
-        "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
-        "source": "The Hacker News",
-        "category": "Général",
-        "cve": [
-          "CVE-2026-162355"
-        ],
-        "tags": [
-          "cve",
-          "patch",
-          "vulnerability"
-        ],
-        "summary": "Ubiquiti a corrigé des bugs critiques dans UniFi OS, dont une faille d'authentification qui pouvait révéler des informations sensibles.",
-        "published_at": "2026-12-30T20:37:26",
-        "score": 20
-      },
-      {
-        "guid": "e73d03ba786ca448",
-        "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
-        "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
-        "source": "The Hacker News",
-        "category": "Général",
-        "cve": [
-          "CVE-2020-15175"
-        ],
-        "tags": [
-          "breach",
-          "cve",
-          "vulnerability"
-        ],
-        "summary": "CISA a ajouté quatre vulnérabilités actuellement exploitées à son catalogue de KEV, touchant GLPI, CAREL et Nu.Validator.",
-        "published_at": "2026-12-30T10:48:45",
-        "score": 40
       }
     ],
     "campaigns": [
       {
-        "guid": "89fc6f9715cb4616",
-        "title": "🏴‍☠️ Cuckleaks has just published a new victim : Sotheby's",
-        "url": "https://www.ransomware.live/id/U290aGVieSdzQEN1Y2tMZWFrcw",
-        "source": "Ransomware.live News",
-        "category": "Ransomware",
-        "cve": [],
-        "tags": [
-          "malware"
-        ],
-        "summary": "Sotheby's a été victime d'une leak d'informations personnelles et financières de clients et employés.",
-        "published_at": "2026-12-30T22:31:01",
-        "score": 12
-      },
-      {
-        "guid": "53b27cfb71019df1",
-        "title": "🏴‍☠️ Braincipher has just published a new victim : arnamarketing.com",
-        "url": "https://www.ransomware.live/id/YXJuYW1hcmtldGluZy5jb21AQnJhaW5DaXBoZXI",
-        "source": "Ransomware.live News",
-        "category": "Ransomware",
-        "cve": [],
-        "tags": [
-          "malware"
-        ],
-        "summary": "Aucune information fiable disponible concernant arnamarketing.com.",
-        "published_at": "2026-12-30T20:51:20",
-        "score": 12
-      },
-      {
-        "guid": "ef6092baa2137564",
-        "title": "🏴‍☠️ Rhysida has just published a new victim : US Conec",
-        "url": "https://www.ransomware.live/id/VVMgQ29uZWNAcmh5c2lkYQ",
-        "source": "Ransomware.live News",
-        "category": "Ransomware",
-        "cve": [],
-        "tags": [
-          "malware",
-          "ransomware"
-        ],
-        "summary": "US Conec a été victime d'une violée, révélant des données personnelles et financières de milliers d'employés.",
-        "published_at": "2026-12-30T20:39:46",
-        "score": 12
-      },
-      {
-        "guid": "763d4b94ca231936",
-        "title": "Rhode Island cancels New Year court dates after cyberattack",
-        "url": "https://therecord.media/rhode-island-cancels-court-dates-after-incident",
-        "source": "The Record",
-        "category": "Éditorial",
-        "cve": [],
-        "tags": [
-          "breach",
-          "cve",
-          "malware"
-        ],
-        "summary": "Le tribunal du Rhode Island a annulé les audiences en janvier après un cyberattaque.",
-        "published_at": "2026-12-30T19:55:00",
-        "score": 47
-      },
-      {
-        "guid": "e59b40efaeb4067c",
-        "title": "Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand",
-        "url": "https://therecord.media/singapore-cyberattacks-hiv-ai",
-        "source": "The Record",
-        "category": "Éditorial",
-        "cve": [],
-        "tags": [
-          "breach",
-          "malware"
-        ],
-        "summary": "La Singapore nonzero a reçu une demande de rançon après une attaque informatique, dans le contexte d'un pic d'attaques dans le pays.",
-        "published_at": "2026-12-30T18:30:00",
-        "score": 47
-      },
-      {
-        "guid": "ef7043c023cfa7d6",
-        "title": "Ville de Paris",
-        "url": "https://frenchbreaches.com/alertes/ville-paris-piratage-decider-paris-budget-participatif-fuite-donnees-myadi1agogclbnqzdt",
+        "guid": "5720dc4996a286ce",
+        "title": "Goudwisselkantoor",
+        "url": "https://frenchbreaches.com/alertes/goudwisselkantoor-piratage-acheteurs-or-adresses-cambriolage-myc8d8ds6x3oo0mc2dl",
         "source": "FrenchBreaches",
         "category": "Général",
         "cve": [],
         "tags": [
           "malware"
         ],
-        "summary": "La Ville de Paris a été visée par une revendication de piratage concernant la plateforme Décider pour Paris.",
-        "published_at": "2026-12-30T17:51:00",
+        "summary": "Des pirates ont volé les adresses de milliers de clients d'un revendeur d'or, posant des risques pour la sécurité physique et financière des acheteurs.",
+        "published_at": "2027-01-01T01:03:00",
         "score": 17
+      },
+      {
+        "guid": "8450ed7d7e8b1963",
+        "title": "🏴‍☠️ Wasp has just published a new victim : Volvo Car Retail Solutions (TACDIS)",
+        "url": "https://www.ransomware.live/id/Vm9sdm8gQ2FyIFJldGFpbCBTb2x1dGlvbnMgKFRBQ0RJUylAV2FzcA",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "Wasp a révélé qu'une nouvelle victime de l'attaque est Volvo Car Retail Solutions (TACDIS), mais plus de détails n'étaient pas fournis.",
+        "published_at": "2027-01-01T00:31:36",
+        "score": 12
+      },
+      {
+        "guid": "30d3242ad7d18feb",
+        "title": "🏴‍☠️ Wasp has just published a new victim : Cabrini Health",
+        "url": "https://www.ransomware.live/id/Q2FicmluaSBIZWFsdGhAV2FzcA",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "Thrustmaster, fabricant de manettes et de volants pour jeux vidéo, a été victime d'une rançonware et des données de milliers de joueurs seraient menacées.",
+        "published_at": "2027-01-01T00:31:02",
+        "score": 12
+      },
+      {
+        "guid": "33521e3af2436b1d",
+        "title": "Thrustmaster (Guillemot Corporation)",
+        "url": "https://frenchbreaches.com/alertes/thrustmaster-piratage-67462-comptes-clients-rancon-myc58mkwxjvxdbff35a",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "Le site de la ville de Bourges a été défiguré par un cyberattaquant, qui avait déjà ciblé d'autres institutions françaises récemment.",
+        "published_at": "2026-12-31T23:34:00",
+        "score": 17
+      },
+      {
+        "guid": "837669609a545d7e",
+        "title": "Ville de Bourges",
+        "url": "https://frenchbreaches.com/alertes/bourges-cyberattaque-site-mairie-laurent-nunez-myc4h9nmkr9ijcdclch",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "Le site de la ville de Bourges défacé, le pirate provoque Laurent Nuñez La ville de Bourges, dans le Cher, serait à son tour victime d'une cyberattaque ce jeudi 31 décembre 2026. L'auteur présumé des récents piratages visant plusieurs institutions françaises s'en prend désormais…",
+        "published_at": "2026-12-31T23:05:00",
+        "score": 17
+      },
+      {
+        "guid": "cd53876cb4e4f89c",
+        "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+        "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "apt",
+          "breach",
+          "vulnerability"
+        ],
+        "summary": "Zoho a dévoilé un vol de données après une attaque par ingénierie sociale compromettant les comptes professionnels de deux employés.",
+        "published_at": "2026-12-31T17:24:01",
+        "score": 25
       }
     ],
     "top_reads": [
       {
-        "guid": "21009a1465281ee7",
-        "title": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
-        "url": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
-        "source": "The Record",
-        "category": "Éditorial",
+        "guid": "9bf973e2370d5148",
+        "title": "Zoho confirms data breach after hackers compromise employee accounts",
+        "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+        "source": "Bleeping Computer",
+        "category": "Général",
         "cve": [],
         "tags": [
-          "breach"
+          "breach",
+          "phishing"
         ],
-        "summary": "Un hacker a utilisé des agents IA autonomes pour pirater plusieurs systèmes en Uzbekistan en environ 16 heures.",
-        "published_at": "2026-12-30T13:00:00",
+        "summary": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]",
+        "published_at": "2026-12-31T09:45:30",
         "score": 35,
         "rank": 1
       },
       {
-        "guid": "ee00c05ba12361fa",
-        "title": "Apache Software Foundation discloses breach, resets credentials",
-        "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
-        "source": "Bleeping Computer",
+        "guid": "03135b5682079078",
+        "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+        "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+        "source": "The Hacker News",
         "category": "Général",
         "cve": [],
         "tags": [
-          "breach"
+          "breach",
+          "cve",
+          "vulnerability"
         ],
-        "summary": "La fondation Apache Software Foundation a divulgué une faille de sécurité après que des pirates ont accédé à ses systèmes internes et réserves en décembre.",
-        "published_at": "2026-12-30T08:58:29",
+        "summary": "ZeroTier a annoncé la découverte d'une violation de sécurité liée à une vulnérabilité potentiellement non exploitée, recommandant aux utilisateurs de récréer leurs réseaux.",
+        "published_at": "2026-12-31T20:47:26",
         "score": 25,
         "rank": 2
       },
       {
-        "guid": "1efc64a9287ae31e",
-        "title": "Coinbase says Christmas Day hack didn't affect customer funds",
-        "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
-        "source": "Bleeping Computer",
+        "guid": "09b8510ec6eb0b71",
+        "title": "Galeries Lafayette",
+        "url": "https://frenchbreaches.com/alertes/galeries-lafayette-incident-securite-donnees-clients-mybhlcbo478erbfd",
+        "source": "FrenchBreaches",
         "category": "Général",
         "cve": [],
         "tags": [
           "breach"
         ],
-        "summary": "Coinbase indique que l'attaque de Noël sur son site n'a pas affecté les fonds des clients.",
-        "published_at": "2026-12-30T04:16:32",
+        "summary": "Galeries Lafayette a informé ses clients d'un incident de sécurité touchant des données personnelles et financières liées à certains achats.",
+        "published_at": "2026-12-31T12:31:00",
         "score": 25,
         "rank": 3
       }
     ]
   },
   "meta": {
-    "items_analyzed": 75,
-    "items_selected": 13,
+    "items_analyzed": 48,
+    "items_selected": 10,
     "window_hours": 24,
     "sources_active": 23,
-    "cves_total": 8,
+    "cves_total": 1,
     "llm_provider": "ollama",
-    "llm_rejected": 0,
+    "llm_rejected": 1,
     "argos_version": "2.0.0"
   }
 }
