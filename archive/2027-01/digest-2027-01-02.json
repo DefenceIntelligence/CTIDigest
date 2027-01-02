@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0",
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T03:00:59.535946+00:00",
+  "github": {},
+  "sections": {
+    "vulnerabilities": [
+      {
+        "guid": "398a218493e162a1",
+        "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+        "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [
+          "CVE-2026-160777"
+        ],
+        "tags": [
+          "apt",
+          "cve",
+          "vulnerability"
+        ],
+        "summary": "Le CISA a ordonné aux agences fédérales de patcher HaloPSA d'ici le 3 janvier 2027, en raison d'une exploitation active d'un vulnérabilité nommée Halo2Shell (CVE-2026-160777).",
+        "published_at": "2027-01-01T11:17:13",
+        "score": 20
+      }
+    ],
+    "campaigns": [
+      {
+        "guid": "fc91e3dc5956edae",
+        "title": "🏴‍☠️ Whitearmor has just published a new victim : Sovos",
+        "url": "https://www.ransomware.live/id/U292b3NAV2hpdGVhcm1vcg",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "cve",
+          "malware"
+        ],
+        "summary": "Whitearmor a ciblé Sovos, une entreprise de technologie réglementaire mondiale, dans une nouvelle attaque. Le corpus contient 26,5 millions de records.",
+        "published_at": "2027-01-01T23:29:02",
+        "score": 12
+      },
+      {
+        "guid": "a2a21c8c087f430b",
+        "title": "🏴‍☠️ Paradox has just published a new victim : Chartwell Law",
+        "url": "https://www.ransomware.live/id/Q2hhcnR3ZWxsIExhd0BQYXJhZG94",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "Chartwell Law a été victime d'une attaque sans réaction après l'avertissement. Le corpus est de 97,97 GB comprenant divers documents juridiques.",
+        "published_at": "2027-01-01T22:55:42",
+        "score": 12
+      },
+      {
+        "guid": "034db092dde70cb0",
+        "title": "Friday Squid Blogging: New Information on Prehistoric Squid Ancestors",
+        "url": "https://www.schneier.com/blog/archives/2027/01/friday-squid-blogging-new-information-on-prehistoric-squid-ancestors.html",
+        "source": "Schneier on Security",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "Nouvelles sur un ancêtre préhistorique de la pieuvre, non pertinent pour les histoires de sécurité.",
+        "published_at": "2027-01-01T22:01:41",
+        "score": 17
+      },
+      {
+        "guid": "9c2f818fb5bfd388",
+        "title": "Sellsy",
+        "url": "https://frenchbreaches.com/alertes/sellsy-cyberattaque-fuite-donnees-bancaires-facturation-clients-mydgq8prn9n7dauk2k8",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "Sellsy a été victime d'une cyberattaque exposant des données bancaires. La plateforme sera fermée jusqu'au 4 janvier.",
+        "published_at": "2027-01-01T21:35:00",
+        "score": 17
+      },
+      {
+        "guid": "967b8fc7aa1c66ce",
+        "title": "Ministère de la Ville et du Logement (DGALN)",
+        "url": "https://frenchbreaches.com/alertes/ministere-du-logement-dgaln-cyberattaque-cadastre-fuite-de-donnees-myde7ovhyqyzzoxdi1",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach",
+          "malware"
+        ],
+        "summary": "Le pirate prétend avoir accédé aux systèmes du ministère du Logement français, mais aucune confirmation officielle n'a été fournie.",
+        "published_at": "2027-01-01T20:21:00",
+        "score": 37
+      },
+      {
+        "guid": "6879f7bd104d04e4",
+        "title": "🏴‍☠️ Payload has just published a new victim : ISOGROUPE",
+        "url": "https://www.ransomware.live/id/SVNPR1JPVVBFQHBheWxvYWQ",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "malware"
+        ],
+        "summary": "ISOGROUPE a été victime d'une cyberattaque. Basé en Luxembourg, il emploie plus de 200 personnes et propose des services spécialisés.",
+        "published_at": "2027-01-01T19:14:12",
+        "score": 12
+      }
+    ],
+    "top_reads": [
+      {
+        "guid": "6a95cca207074289",
+        "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+        "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+        "source": "The Hacker News",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach",
+          "cve",
+          "vulnerability"
+        ],
+        "summary": "Les agents AI internes de ProjectDiscovery ont ciblé leur propre infrastructure, injectant du code malveillant dans Nuclei Templates.",
+        "published_at": "2027-01-01T16:50:28",
+        "score": 25,
+        "rank": 1
+      },
+      {
+        "guid": "82a99ca7b0ef7bb0",
+        "title": "ShopWeDo",
+        "url": "https://frenchbreaches.com/alertes/shopwedo-fuite-3-millions-fiches-clients-france-mycx0d5wjpkm8mkwn9n",
+        "source": "FrenchBreaches",
+        "category": "Général",
+        "cve": [],
+        "tags": [
+          "breach"
+        ],
+        "summary": "Une fuite de données chez ShopWeDo a exposé près de 127 000 fiches clients liées à la France. FrenchBreaches a analysé les cinq fichiers attribués à l'entreprise belge.",
+        "published_at": "2027-01-01T12:29:00",
+        "score": 25,
+        "rank": 2
+      },
+      {
+        "guid": "bd28a5dc8378e978",
+        "title": "🏴‍☠️ H4x0r laab has just published a new victim : Y.CO (moodboard PII + gated inventory exposure)",
+        "url": "https://www.ransomware.live/id/WS5DTyAobW9vZGJvYXJkIFBJSSArIGdhdGVkIGludmVudG9yeSBleHBvc3VyZSlAaDR4MHIgTEFhQg",
+        "source": "Ransomware.live News",
+        "category": "Ransomware",
+        "cve": [],
+        "tags": [
+          "breach"
+        ],
+        "summary": "Y.CO a été victime d'une fuite de données, exposant des données personnelles dans la plateforme de moodboard. Le scope géographique englobe Monaco, le Royaume-Uni, les États-Unis et la Nouvelle-Zélande.",
+        "published_at": "2027-01-01T22:06:23",
+        "score": 20,
+        "rank": 3
+      }
+    ]
+  },
+  "meta": {
+    "items_analyzed": 79,
+    "items_selected": 10,
+    "window_hours": 24,
+    "sources_active": 23,
+    "cves_total": 1,
+    "llm_provider": "ollama",
+    "llm_rejected": 0,
+    "argos_version": "2.0.0"
+  }
+}
