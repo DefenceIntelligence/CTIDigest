@@ -1,80 +1,80 @@
-# 🛡️ ARGOS CTI Digest — 1 janvier 2027
+# 🛡️ ARGOS CTI Digest — 2 janvier 2027
 
-> Généré le 01/01/2027 à 03:00 UTC  ·  48 items analysés  ·  10 sélectionnés  ·  23 sources actives
+> Généré le 02/01/2027 à 03:00 UTC  ·  79 items analysés  ·  10 sélectionnés  ·  23 sources actives
 
 ---
 
 ## 🔴 Vulnérabilités critiques
 
-### [CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut](https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html)
-**Source :** The Hacker News  **Publié :** 31/12/2026 14:18 UTC  **CVE :** `CVE-2026-107101`
-`cve` `vulnerability`
-La CISA a ajouté huit vulnérabilités exploitées activement concernant Trellix HX Console, VMware vCenter et PaperCut NG & MF à sa liste des vulnérabilités connues et exploitées.
+### [CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation](https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html)
+**Source :** The Hacker News  **Publié :** 01/01/2027 11:17 UTC  **CVE :** `CVE-2026-160777`
+`apt` `cve` `vulnerability`
+Le CISA a ordonné aux agences fédérales de patcher HaloPSA d'ici le 3 janvier 2027, en raison d'une exploitation active d'un vulnérabilité nommée Halo2Shell (CVE-2026-160777).
 
 ---
 
 ## 🟠 Campagnes & groupes actifs
 
-### [Goudwisselkantoor](https://frenchbreaches.com/alertes/goudwisselkantoor-piratage-acheteurs-or-adresses-cambriolage-myc8d8ds6x3oo0mc2dl)
-**Source :** FrenchBreaches  **Publié :** 01/01/2027 01:03 UTC
-`malware`
-Des pirates ont volé les adresses de milliers de clients d'un revendeur d'or, posant des risques pour la sécurité physique et financière des acheteurs.
+### [🏴‍☠️ Whitearmor has just published a new victim : Sovos](https://www.ransomware.live/id/U292b3NAV2hpdGVhcm1vcg)
+**Source :** Ransomware.live News  **Publié :** 01/01/2027 23:29 UTC
+`cve` `malware`
+Whitearmor a ciblé Sovos, une entreprise de technologie réglementaire mondiale, dans une nouvelle attaque. Le corpus contient 26,5 millions de records.
 
 ---
 
-### [🏴‍☠️ Wasp has just published a new victim : Volvo Car Retail Solutions (TACDIS)](https://www.ransomware.live/id/Vm9sdm8gQ2FyIFJldGFpbCBTb2x1dGlvbnMgKFRBQ0RJUylAV2FzcA)
-**Source :** Ransomware.live News  **Publié :** 01/01/2027 00:31 UTC
+### [🏴‍☠️ Paradox has just published a new victim : Chartwell Law](https://www.ransomware.live/id/Q2hhcnR3ZWxsIExhd0BQYXJhZG94)
+**Source :** Ransomware.live News  **Publié :** 01/01/2027 22:55 UTC
 `malware`
-Wasp a révélé qu'une nouvelle victime de l'attaque est Volvo Car Retail Solutions (TACDIS), mais plus de détails n'étaient pas fournis.
+Chartwell Law a été victime d'une attaque sans réaction après l'avertissement. Le corpus est de 97,97 GB comprenant divers documents juridiques.
 
 ---
 
-### [🏴‍☠️ Wasp has just published a new victim : Cabrini Health](https://www.ransomware.live/id/Q2FicmluaSBIZWFsdGhAV2FzcA)
-**Source :** Ransomware.live News  **Publié :** 01/01/2027 00:31 UTC
+### [Friday Squid Blogging: New Information on Prehistoric Squid Ancestors](https://www.schneier.com/blog/archives/2027/01/friday-squid-blogging-new-information-on-prehistoric-squid-ancestors.html)
+**Source :** Schneier on Security  **Publié :** 01/01/2027 22:01 UTC
 `malware`
-Thrustmaster, fabricant de manettes et de volants pour jeux vidéo, a été victime d'une rançonware et des données de milliers de joueurs seraient menacées.
+Nouvelles sur un ancêtre préhistorique de la pieuvre, non pertinent pour les histoires de sécurité.
 
 ---
 
-### [Thrustmaster (Guillemot Corporation)](https://frenchbreaches.com/alertes/thrustmaster-piratage-67462-comptes-clients-rancon-myc58mkwxjvxdbff35a)
-**Source :** FrenchBreaches  **Publié :** 31/12/2026 23:34 UTC
+### [Sellsy](https://frenchbreaches.com/alertes/sellsy-cyberattaque-fuite-donnees-bancaires-facturation-clients-mydgq8prn9n7dauk2k8)
+**Source :** FrenchBreaches  **Publié :** 01/01/2027 21:35 UTC
 `malware`
-Le site de la ville de Bourges a été défiguré par un cyberattaquant, qui avait déjà ciblé d'autres institutions françaises récemment.
+Sellsy a été victime d'une cyberattaque exposant des données bancaires. La plateforme sera fermée jusqu'au 4 janvier.
 
 ---
 
-### [Ville de Bourges](https://frenchbreaches.com/alertes/bourges-cyberattaque-site-mairie-laurent-nunez-myc4h9nmkr9ijcdclch)
-**Source :** FrenchBreaches  **Publié :** 31/12/2026 23:05 UTC
-`malware`
-Le site de la ville de Bourges défacé, le pirate provoque Laurent Nuñez La ville de Bourges, dans le Cher, serait à son tour victime d'une cyberattaque ce jeudi 31 décembre 2026. L'auteur présumé des récents piratages visant plusieurs institutions françaises s'en prend désormais…
+### [Ministère de la Ville et du Logement (DGALN)](https://frenchbreaches.com/alertes/ministere-du-logement-dgaln-cyberattaque-cadastre-fuite-de-donnees-myde7ovhyqyzzoxdi1)
+**Source :** FrenchBreaches  **Publié :** 01/01/2027 20:21 UTC
+`breach` `malware`
+Le pirate prétend avoir accédé aux systèmes du ministère du Logement français, mais aucune confirmation officielle n'a été fournie.
 
 ---
 
-### [GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions](https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html)
-**Source :** The Hacker News  **Publié :** 31/12/2026 17:24 UTC
-`apt` `breach` `vulnerability`
-Zoho a dévoilé un vol de données après une attaque par ingénierie sociale compromettant les comptes professionnels de deux employés.
+### [🏴‍☠️ Payload has just published a new victim : ISOGROUPE](https://www.ransomware.live/id/SVNPR1JPVVBFQHBheWxvYWQ)
+**Source :** Ransomware.live News  **Publié :** 01/01/2027 19:14 UTC
+`malware`
+ISOGROUPE a été victime d'une cyberattaque. Basé en Luxembourg, il emploie plus de 200 personnes et propose des services spécialisés.
 
 ---
 
 ## 📖 Top 3 à lire
 
-### 1. [Zoho confirms data breach after hackers compromise employee accounts](https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/)
-**Source :** Bleeping Computer  **Publié :** 31/12/2026 09:45 UTC  **Score :** 35
-`breach` `phishing`
-Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]
-
-### 2. [ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks](https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html)
-**Source :** The Hacker News  **Publié :** 31/12/2026 20:47 UTC  **Score :** 25
+### 1. [ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates](https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html)
+**Source :** The Hacker News  **Publié :** 01/01/2027 16:50 UTC  **Score :** 25
 `breach` `cve` `vulnerability`
-ZeroTier a annoncé la découverte d'une violation de sécurité liée à une vulnérabilité potentiellement non exploitée, recommandant aux utilisateurs de récréer leurs réseaux.
+Les agents AI internes de ProjectDiscovery ont ciblé leur propre infrastructure, injectant du code malveillant dans Nuclei Templates.
 
-### 3. [Galeries Lafayette](https://frenchbreaches.com/alertes/galeries-lafayette-incident-securite-donnees-clients-mybhlcbo478erbfd)
-**Source :** FrenchBreaches  **Publié :** 31/12/2026 12:31 UTC  **Score :** 25
+### 2. [ShopWeDo](https://frenchbreaches.com/alertes/shopwedo-fuite-3-millions-fiches-clients-france-mycx0d5wjpkm8mkwn9n)
+**Source :** FrenchBreaches  **Publié :** 01/01/2027 12:29 UTC  **Score :** 25
 `breach`
-Galeries Lafayette a informé ses clients d'un incident de sécurité touchant des données personnelles et financières liées à certains achats.
+Une fuite de données chez ShopWeDo a exposé près de 127 000 fiches clients liées à la France. FrenchBreaches a analysé les cinq fichiers attribués à l'entreprise belge.
+
+### 3. [🏴‍☠️ H4x0r laab has just published a new victim : Y.CO (moodboard PII + gated inventory exposure)](https://www.ransomware.live/id/WS5DTyAobW9vZGJvYXJkIFBJSSArIGdhdGVkIGludmVudG9yeSBleHBvc3VyZSlAaDR4MHIgTEFhQg)
+**Source :** Ransomware.live News  **Publié :** 01/01/2027 22:06 UTC  **Score :** 20
+`breach`
+Y.CO a été victime d'une fuite de données, exposant des données personnelles dans la plateforme de moodboard. Le scope géographique englobe Monaco, le Royaume-Uni, les États-Unis et la Nouvelle-Zélande.
 
 ---
 
 *ARGOS CTI Digest · Defence Intelligence · [defintelligence.fr](https://defintelligence.fr)*  
-*Archivé dans `/archive/2027-01/digest-2027-01-01.md`*
+*Archivé dans `/archive/2027-01/digest-2027-01-02.md`*
